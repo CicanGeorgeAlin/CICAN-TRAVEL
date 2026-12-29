@@ -116,3 +116,11 @@ Stage 13: Added canonical URL, Open Graph title/description/site metadata and Tw
 - Updated the Dublin guide to distinguish visitor access from worship, advise checking variable booking hours, give EPIC's approximate visit duration, and separate Phoenix Park's 24-hour park access from facility hours.
 - Updated `docs/dublin-guide-review.md` and the freshness register. Dublin remains **partially reviewed**, not fully certified.
 - Full itinerary, transport fares/timetables, remaining attraction details, accessibility, live link checks and browser/device testing remain outstanding.
+
+
+### Stage 29 — Dublin transport and itinerary evidence review
+- Confirmed Stage 28 GitHub Pages deployment completed successfully before starting this stage.
+- Checked official TFI fare and Leap Card coverage pages, Dublin Airport bus information, Iarnród Éireann DART route/timetable pages and Fingal County Council Howth walking/safety guidance.
+- Clarified standard Leap Card versus Leap Visitor Card coverage, added live fare and route references, improved airport terminal/operator guidance, and qualified the Howth cliff-walk itinerary with route suitability and weather cautions.
+- Added the Stage 29 evidence record and updated the destination freshness register. Dublin remains **partially reviewed**; no complete guide certification is claimed.
+- Current live timetables, fares, service disruptions, trail closures, all itinerary timing, external link availability and browser/device rendering remain to be checked.
