@@ -16,7 +16,7 @@ This register records the current maintenance gap in the 12 destination guides. 
 
 | Destination | Official source links present | Freshness status |
 |---|---:|---|
-| Dublin | 21* | Partial review — see Stages 27–29 records |
+| Dublin | 28* | Partial review — see Stages 27–30 records |
 | Paris | 12 | Recheck required |
 | Rome | 13 | Recheck required |
 | Tokyo | 14 | Recheck required |
@@ -68,3 +68,6 @@ Stage 28 extended the partial review to six attraction/facility visitor-informat
 
 
 Stage 29 extended the Dublin partial review to TFI fare zones and Leap Card distinctions, airport terminal bus zones and operators, the DART/Howth rail connection, and Fingal County Council's Howth cliff-walk route and safety guidance. The guide links to current official information rather than embedding changeable fares or timetables. Dublin remains partially reviewed; itinerary and transport coverage is not comprehensive.
+
+
+Stage 30 expanded Dublin's partial review to six neighbourhood descriptions and the second-day itinerary. Official Visit Dublin, Dublin City Council, The Liberties, Fingal County Council and National Gallery sources were checked. The itinerary now makes Howth a substantial optional excursion and gives the published 7.8 km / approximately two-hour route information with conditions and suitability cautions. Dublin remains partially reviewed; this is not a full factual or live-service certification.
