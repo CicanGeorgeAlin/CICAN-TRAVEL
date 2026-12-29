@@ -95,3 +95,6 @@ Stage 38 (29 December 2026): editorially rechecked itinerary pacing, seasonal no
 
 
 Stage 39 (29 December 2026): Dublin visual-asset follow-up found one CSS hero background image and no inline HTML images in the Dublin guide. The Unsplash CDN photo identifier is recorded, but the original photo page, photographer, visual subject and applicable licence/permission evidence are absent from the repository. Dublin image rights and image-to-destination accuracy remain **unverified**; no rights clearance is claimed. See `docs/stage-39-dublin-image-rights-audit.md`.
+
+
+Stage 40 (29 December 2026): source-audited all 12 destination guide HTML pages and shared destination CSS. No inline HTML images were found. Eight non-Dublin destination hero background images are defined in the shared city-guide stylesheet, in addition to the Dublin hero recorded at Stage 39. The original source pages, photographer identities and applicable project-specific rights evidence are absent for the eight non-Dublin assets; image-to-destination accuracy was not visually checked. Bangkok, Paris and Rome have hero classes but no matching hero background rules in the inspected stylesheet. No image rights are marked cleared. See `docs/stage-40-destination-image-audit.md`.
