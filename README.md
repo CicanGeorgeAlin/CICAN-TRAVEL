@@ -157,3 +157,12 @@ Stage 13: Added canonical URL, Open Graph title/description/site metadata and Tw
 - Clarified Christ Church tour last admission, Saint Patrick's Cathedral's published wheelchair-accessibility information, Guinness Storehouse's December/January Saturday last-admission variation and Phoenix Park facility-hour differences.
 - Recorded EPIC's conflicting last-entry statements on its official page; the guide deliberately directs visitors to confirm the ticket slot instead of asserting one fixed time.
 - Updated the Stage 33 evidence record and freshness register. Dublin remains **partially reviewed**; live service conditions, browser/device and assistive-technology testing remain outstanding.
+
+
+### Stage 34 — Dublin visitor accessibility and practical journey audit
+- Confirmed the Stage 33 GitHub Pages deployment completed successfully before starting this stage.
+- Checked official accessibility information for Trinity / Book of Kells, Christ Church Cathedral, the National Gallery of Ireland, Saint Patrick’s Cathedral, TFI bus and Luas services, Irish Rail DART/commuter stations, the TFI Journey Planner and wheelchair-accessible taxi information.
+- Updated the Dublin guide with venue-specific access facilities and limitations, bus and tram access details, rail assistance notice requirements, and a dedicated accessible journey-planning note.
+- Explicitly distinguished access within a venue from the accessibility of the approach, street route, stop or complete itinerary. No continuous step-free route is claimed.
+- Added `docs/dublin-accessibility-journey-audit.md` and updated the Dublin review record and destination freshness register.
+- No on-site audit, real journey, live lift-status check, screen-reader test or physical-device test was performed. Dublin remains **partially reviewed**; live service and device testing remain outstanding.
