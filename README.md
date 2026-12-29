@@ -36,3 +36,9 @@
 - Researched two new Rio Sugarloaf/Guanabara Bay landscape candidate pages: Jonathan Borba and Gustavo Sánchez. Both pages identify the photographer and Rio subject and display the Unsplash License statement.
 - The image CDN files could not be inspected, so actual orientation, dimensions, pixels and responsive crops remain unverified. Both candidates are research leads only, not production-approved.
 - No production CSS URL or live attribution changed. Overall website readiness remains **66%**.
+
+
+### Stage 52 — Rio landscape candidate image-access and inspection attempt
+- Reopened both shortlisted Unsplash photo pages and confirmed their displayed creators, Rio/Sugarloaf descriptions and page-level Unsplash License statements.
+- Followed both image links and attempted both download links; the image CDN files and downloads were inaccessible. A direct container download attempt also failed. No local image pixels or dimensions could be inspected.
+- Both candidates remain source-page verified but pixel-inspection pending. No production image URL or live attribution changed. Overall website readiness remains **66%**.
