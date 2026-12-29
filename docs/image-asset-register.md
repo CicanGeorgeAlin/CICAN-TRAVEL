@@ -125,3 +125,12 @@
 - Rechecked the actual Rio guide and CSS. Its hero is content-driven, not a fixed 16:9 frame; mobile reduces vertical padding but does not define a separate image focal point.
 - Mathematical illustration only: source ratio is about 1.616:1; a hypothetical 16:9 cover frame crops about 9% of source height in total, while a hypothetical 4:5 frame displays about 49.5% of source width. These are not measurements of the rendered site.
 - Candidate remains promising but **not production-approved**: desktop crop plausible, mobile side-context loss risk, no browser preview. Existing Rio hero unchanged; no production URL changed. Overall website readiness remains **66%**. See `docs/stage-59-rio-cc0-retrieval-crop-feasibility.md`.
+
+
+## Stage 60 — Alternative Rio CC0 candidates (29 December 2026)
+
+- Reviewed two additional Commons CC0 1.0 files and opened their 1,280 px previews.
+- Candidate A: Wilfredor, [Misty bay with the Sugarloaf at dawn](https://commons.wikimedia.org/wiki/File:Misty_bay_with_the_Sugarloaf_at_dawn,_Rio_de_Janeiro.jpg), 2,500 × 1,667 px. Visually subdued misty bay/mountain scene; atmospheric but less city context.
+- Candidate B: Wilfredor, [Rio skyline and Cristo Redentor from Sugarloaf Mountain](https://commons.wikimedia.org/wiki/File:Rio_skyline_and_Cristo_Redentor_from_Sugarloaf_Mountain,_Brazil.jpg), 8,025 × 4,834 px. Visually inspected preview shows broad Rio city/bay panorama and strong destination context; preferred for next crop test.
+- Both pages identify the photographer's own work and CC0 1.0. Photographer credit and source link remain recommended good practice. CC0 is not a blanket clearance of all possible third-party rights.
+- Neither image was downloaded locally or tested in a browser against desktop/mobile CSS. No production URL changed. Both remain unapproved. Overall website readiness remains **66%**. See `docs/stage-60-rio-alternative-cc0-visual-review.md`.
