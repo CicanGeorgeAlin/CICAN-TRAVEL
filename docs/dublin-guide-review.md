@@ -122,3 +122,21 @@ A whole-page source review checked the Dublin guide's section structure, dated v
 ### Remaining limitations and status
 
 This is an editorial consistency audit, not a fresh source-by-source re-verification of every attraction, neighbourhood, fare, route, timetable, external link or live condition. The 29 December seasonal notice must be revisited after its stated period. No live browser rendering, screen-reader, mobile-device or HTTP link check was performed. Dublin therefore remains **partially reviewed**; it is not being promoted to fully verified.
+
+
+# Stage 32 — Dublin external-source and link verification
+
+**Review date:** 29 December 2026  
+**Scope:** External-link destination check for all 28 external-link occurrences (26 unique URLs) in `destinations/dublin/index.html`. This was a browser-accessibility/content check, not a full HTTP status-code crawl or a complete re-verification of every factual claim.
+
+## Link check results
+
+- All 26 unique destination URLs were opened or followed through the available web-checking environment; no destination returned an explicit 404/not-found page in these checks.
+- The Irish Rail route-timetable URL redirected to the current `/en-ie/train-timetables/timetables-by-route` page. The original link still resolves; consider updating it to the canonical destination in a later housekeeping pass.
+- Official pages were reachable for Trinity, Heritage Ireland/Dublin Castle, both cathedrals, Guinness Storehouse, EPIC, Phoenix Park, The Liberties, Visit Dublin, Fingal County Council, Leap Card, TFI, Dublin Airport and Irish Rail.
+- The Fingal County Council PDF is reachable and describes a 6 km Cliff Path route taking 1.5–2 hours. Visit Dublin’s Howth Cliff Path Loop page describes a separate 7.8 km loop taking about two hours. The guide now explicitly distinguishes these references so their distances are not conflated.
+- The seasonal Trinity and Dublin Castle notices remain date-sensitive and were still displayed by their official pages during this review.
+
+## Limits and outstanding checks
+
+A successful page open does not prove every embedded asset, booking flow, redirect chain, mobile rendering or user journey works. Some sites may block automated inspection or render dynamic content. This review does not certify live opening hours, fares, timetables, trail conditions, accessibility or all editorial claims. Dublin remains **partially reviewed**, not fully verified. Recheck date-sensitive notices after their stated period.
