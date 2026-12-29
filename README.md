@@ -124,3 +124,11 @@ Stage 13: Added canonical URL, Open Graph title/description/site metadata and Tw
 - Clarified standard Leap Card versus Leap Visitor Card coverage, added live fare and route references, improved airport terminal/operator guidance, and qualified the Howth cliff-walk itinerary with route suitability and weather cautions.
 - Added the Stage 29 evidence record and updated the destination freshness register. Dublin remains **partially reviewed**; no complete guide certification is claimed.
 - Current live timetables, fares, service disruptions, trail closures, all itinerary timing, external link availability and browser/device rendering remain to be checked.
+
+
+### Stage 30 — Dublin neighbourhood and itinerary evidence review
+- Confirmed Stage 29 deployment completed successfully before starting this stage.
+- Checked Visit Dublin neighbourhood guidance, Dublin City Council visitor transport/walking advice, The Liberties heritage sources, Fingal County Council Howth walking information and National Gallery visitor details.
+- Refined six neighbourhood descriptions and their source links; revised Day 2 to avoid overpacking and distinguish the Howth cliff loop from a short harbour visit; added the official 7.8 km / approximately two-hour route description and Gallery visit caveat.
+- Added the Stage 30 review record and updated the freshness register. Dublin remains **partially reviewed**, not fully certified.
+- Local venue details, all itinerary transfers, route conditions on the day, live link availability and browser/device testing remain outstanding.
