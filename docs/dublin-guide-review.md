@@ -79,3 +79,28 @@ This third partial review checked current official TFI, Dublin Airport, Iarnród
 ### Remaining limitations
 
 This review does not certify every route, timetable, fare, disruption, airport coach ticket condition, or real-time departure. It does not check all trail closures or the conditions on the day of a walk. The two-day itinerary has been reviewed for selected transport and coastal-walk assumptions, but not every attraction sequence, opening-time dependency, journey duration, meal stop or accessibility need. External link availability and live site rendering remain untested. Dublin therefore remains **partially reviewed**.
+
+
+## Stage 30 — Dublin neighbourhood and itinerary evidence review (29 December 2026)
+
+This fourth partial review checked official Visit Dublin, Dublin City Council, The Liberties, Fingal County Council and National Gallery of Ireland visitor information.
+
+### Supported editorial findings
+
+- Visit Dublin describes Dublin as a city of neighbourhood villages and provides specific visitor orientation for The Liberties, Smithfield, Stoneybatter, Portobello, Ranelagh and Rathmines. Dublin City Council independently describes the city centre as walkable for many major visitor attractions.
+- The Liberties' local visitor organisation documents the district's medieval, market, brewing and distilling history and its present-day heritage and cultural attractions.
+- Visit Dublin describes the Howth Cliff Path Loop as a moderate 7.8 km route of approximately two hours, beginning and ending at Howth DART station. Rough terrain is noted and walking boots are recommended.
+- Fingal County Council lists multiple waymarked Howth Head walks; route choice and conditions matter, so the guide retains weather, daylight, suitability and local-notice cautions.
+- The National Gallery publishes day-specific opening times, notes that gallery entry ends before closing, and distinguishes free permanent collection access from some chargeable temporary exhibitions.
+
+### Guide changes
+
+1. Reworked the six neighbourhood cards to make their descriptions more specific and less sweeping, adding relevant official or destination-organisation links.
+2. Improved the second-day plan so visitors choose one main morning activity and do not treat Howth as a quick add-on after multiple neighbourhood visits.
+3. Added the official 7.8 km / approximately two-hour Howth Cliff Path Loop description and made clear that it is a substantial walk rather than a short harbour stroll.
+4. Added a National Gallery reminder to check current hours and exhibition charges.
+5. Kept the itinerary flexible and avoided fixed journey durations or attraction opening claims not established for a visitor's exact date.
+
+### Remaining limitations
+
+This review does not certify every local business, street-level claim, neighbourhood boundary, event, exhibition, walking route closure, weather condition, or itinerary transfer. It does not test the journey on the day or calculate door-to-door travel times. The Dublin guide remains **partially reviewed**, not fully verified. External link availability, live browser rendering and assistive-technology/device behaviour remain untested.
