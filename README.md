@@ -75,3 +75,12 @@ Stage 13: Added canonical URL, Open Graph title/description/site metadata and Tw
 - Added `docs/destination-catalogue-audit.md` with scope, results, deployment verification and testing limitations.
 - Confirmed Stage 22 GitHub Pages deployment completed successfully for commit `b4b3ac04f4cd28cb18439a61a49195747459fd3f`; build, build-status and deploy jobs passed.
 - This stage is a source-level catalogue check, not a live browser, screen-reader or physical-device test.
+
+
+### Stage 24 — Image and visual-asset audit
+- Reviewed all 16 HTML pages and shared homepage/destination CSS for image references.
+- Found 3 HTML images, all with descriptive non-empty alt text and lazy loading, plus 12 CSS background image references.
+- Confirmed the current destination catalogue does not store image URLs.
+- Added `docs/image-asset-register.md` listing the 15 external image references and recording the licensing/attribution evidence still required.
+- Image URLs, visual accuracy and commercial-use permissions were not verified; this source inventory is not a rights clearance or browser test.
+- Confirmed Stage 23 GitHub Pages workflow completed successfully for commit `d848c4fe79f63b63670a64c3b8eeb5b963e2936e`.
