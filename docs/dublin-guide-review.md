@@ -54,3 +54,28 @@ The guide now distinguishes cathedral visitor access from worship schedules, dir
 ### Remaining limitations
 
 This is still not a full Dublin audit. It does not verify every exhibition, special closure, ticket type, tour availability, accessibility arrangement, public transport timetable, fare, neighbourhood claim or itinerary timing. The National Gallery is included in the itinerary and its official visitor page was checked, but no detailed gallery programme or temporary exhibition was assessed. All visitors should verify the official pages for their own date.
+
+
+## Stage 29 — Dublin transport and itinerary evidence review (29 December 2026)
+
+This third partial review checked current official TFI, Dublin Airport, Iarnród Éireann and Fingal County Council information relevant to public transport, airport arrival and the Howth section of the two-day itinerary.
+
+### Supported editorial findings
+
+- The TFI Leap Visitor Card has a defined Dublin City Bus, Luas, DART and commuter-rail scope within its stated zone. The standard TFI Leap Card has broader network coverage, including Bus Éireann and selected commercial operators. These products should not be described as interchangeable.
+- TFI publishes current fare-zone and fare information, including the Zone 1 TFI 90-minute fare and fare caps. Since fares and eligibility can change, the guide links to the current official fare pages rather than embedding prices.
+- Dublin Airport lists separate bus zones for Terminals 1 and 2, multiple TFI and commercial operators, and warns that services can change at short notice. The guide now points visitors to the airport route information and operator timetable.
+- Iarnród Éireann describes the DART as serving the coast between Howth or Malahide and Greystones. Its timetable page identifies the current route timetable and recommends using its journey planner for up-to-date times.
+- Fingal County Council lists four waymarked Howth Head walks. Its safety material describes exposed/steep cliff sections, uneven terrain, suitability and the need to avoid cliff paths in high winds or bad weather. The itinerary now qualifies the walk and directs visitors to official route and safety information.
+
+### Guide changes
+
+1. Clarified the difference between the TFI Leap Visitor Card and standard TFI Leap Card.
+2. Added current official TFI fare-zone and fare links without hardcoding potentially changeable fare amounts.
+3. Expanded airport guidance to distinguish terminal bus zones, TFI services and commercial operators, and to direct visitors to current operator information.
+4. Clarified the DART's coastal reach and linked to Iarnród Éireann's current route timetable page.
+5. Added Howth cliff-walk suitability and weather cautions to the itinerary and practical notes, with Fingal County Council route and safety links.
+
+### Remaining limitations
+
+This review does not certify every route, timetable, fare, disruption, airport coach ticket condition, or real-time departure. It does not check all trail closures or the conditions on the day of a walk. The two-day itinerary has been reviewed for selected transport and coastal-walk assumptions, but not every attraction sequence, opening-time dependency, journey duration, meal stop or accessibility need. External link availability and live site rendering remain untested. Dublin therefore remains **partially reviewed**.
