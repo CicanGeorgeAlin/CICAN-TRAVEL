@@ -86,3 +86,12 @@ Exact CDN-ID web searches produced two useful secondary-source trails among the 
 Exact-ID references for Tokyo, New York City and Rio de Janeiro appeared in unrelated third-party uses but did not establish original source or photographer. No reliable exact-ID provenance was recovered for Mexico City, Queenstown or Marrakech.
 
 **All eight assets remain RIGHTS UNVERIFIED for CICAN TRAVEL.** No original Unsplash page was directly verified, no project-specific licence/permission evidence was obtained, and no image was visually inspected or replaced. Third-party credit pages are research leads only. See `docs/stage-41-image-provenance-recovery.md` for the destination-by-destination record and limitations.
+
+
+## Stage 42 — Cape Town and Sydney source verification (29 December 2026)
+
+- Rechecked the Cape Town exact-ID lead. FitzUniverse and a 2022 image-credit publication both associate `photo-1580060839134-75a5edca2e99` with Tobias Reich and Unsplash page `1GgWbP74phY`; however, the original Unsplash page could not be opened. BackpackerAtlas lists the same ID but says the photographer/source page are not identified. Attribution remains a secondary-source lead, not a confirmed credit.
+- Rechecked Sydney `photo-1506973035872-a4ec16b8e8d9`: CPD Council describes it as Sydney Harbour, while BackpackerAtlas explicitly says the photographer and original source page are unknown. Subject label is secondary-source corroborated; provenance remains unresolved.
+- Reviewed Unsplash's official licence, terms, API documentation, attribution and hotlinking guidance. The licence permits commercial use subject to restrictions; depicted trademarks, recognisable people and copyrighted works may need separate permission. API-specific attribution requirements apply to API use; this repository does not establish that the static image URLs came from the API.
+- Added `docs/stage-42-cape-town-sydney-source-verification.md` and updated the image register. Both images remain **RIGHTS UNVERIFIED**. No live image credit was added, no asset was replaced, and no direct visual, metadata, browser or device test was performed.
+- Estimated overall website completion remains **66%**. Source trails improved, but rights, direct source verification and image suitability remain unresolved. This is a project-readiness estimate, not a measured score or production-readiness claim.
