@@ -52,7 +52,7 @@ A destination-by-destination source review should begin with a small pilot (for 
 
 ## Stage 27 — Dublin pilot review (29 December 2026)
 
-Dublin received a **partial, date-specific review**, not a full guide certification. The following claims were checked against current official sources:
+Dublin received a **partial, date-specific review**, not a full guide certification. Stage 28 expanded the checks to visitor conditions at the two cathedrals, Guinness Storehouse, EPIC, Phoenix Park and the National Gallery. The following claims were checked against current official sources:
 
 - Book of Kells Experience: official visitor ticket information currently shows a seasonal closure from 24 December 2026 to 3 January 2027, reopening 4 January 2027; timed entry is recommended.
 - Dublin Castle: the Office of Public Works currently lists the site as closed through 31 December 2026, with reopening scheduled for 4 January 2027. Access may change because it is a working government complex.
@@ -62,3 +62,6 @@ Dublin received a **partial, date-specific review**, not a full guide certificat
 The Dublin guide was updated with a dated notice, clearer Leap Visitor Card exclusions, and more precise airport-bus guidance. This review did **not** verify the current operating status, opening hours, admission terms or accessibility of every attraction, cathedral, museum, neighbourhood venue or coastal route. The remaining Dublin guide content therefore stays subject to further checks.
 
 *The source-link count increased by two because the guide now links directly to the current Trinity booking/notice page and the Heritage Ireland Dublin Castle notice. Link count is not a measure of verification completeness.
+
+
+Stage 28 extended the partial review to six attraction/facility visitor-information sources. Dublin remains marked **Partial review** because other attractions, transport details, itinerary timing, accessibility and full link checks remain outstanding.
