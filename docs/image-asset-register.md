@@ -27,3 +27,12 @@
 - All six candidates remain **PENDING VISUAL REVIEW**. No production CSS URL or live attribution changed.
 - Confirmed Stage 47 Pages deployment success: run 52622392103, commit `c9ac2b7e07155cdcbcf73360ac4b337e4a0f5097`.
 - Overall website readiness remains **66%**. See `docs/stage-48-candidate-image-inspection.md`.
+
+
+## Stage 49 — Alternative image acquisition and first pixel inspection (29 December 2026)
+
+- Retried embedded image links and Unsplash download links for the six replacement candidates. Five download/image routes remained inaccessible through the available inspection path.
+- The Rio de Janeiro candidate's Unsplash download route returned the actual image. Pixel inspection confirms a portrait-oriented composition with Sugarloaf Mountain above waterfront buildings and water in the foreground, consistent with the source-page subject.
+- The portrait format may crop poorly as a wide CSS hero background. Responsive crop, actual dimensions and depicted third-party elements have not been fully reviewed.
+- **Rio decision: conditionally suitable subject, not approved for production.** Five other candidates remain uninspected at pixel level.
+- No production CSS URL or live attribution changed. Overall website readiness remains **66%**. See `docs/stage-49-image-acquisition-and-first-inspection.md`.
