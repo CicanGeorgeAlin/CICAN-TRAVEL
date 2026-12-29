@@ -154,3 +154,12 @@
 - Rechecked actual hero CSS: content-driven height, desktop padding 105px 10vw 90px, mobile padding 80px 7vw 65px; existing image/gradient/center 48% cover unchanged.
 - Source-level assessment only: desktop panorama is plausible; centred mobile cover may omit either the left ridge/Christ the Redeemer or right bay/city context. Text contrast and real image delivery untested.
 - Candidate B remains preferred research candidate but **not production-approved**. No production URL changed. Overall website readiness remains **66%**. See `docs/stage-62-rio-responsive-preview-route-test.md`.
+
+
+## Stage 63 — Alternate Rio panorama acquisition and visual screening (29 December 2026)
+
+- Candidate C: [Panoramic view of Rio de Janeiro](https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Rio_de_Janeiro.jpg), Wilfredor own work, 22 June 2024, original 13,526 × 5,520 px, CC0 1.0. Page description identifies city, bay and Sugarloaf. Opened 3,840 × 1,567 px preview; it shows a very wide coastal city panorama, rocky mountain form, urban foreground and beach/bay. Its 2.45:1 ratio is a mobile crop risk.
+- Candidate D: [Panoramic view of Rio at dusk from Sugarloaf Mountain](https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Rio_de_Janeiro_at_dusk_from_Sugarloaf_Mountain,_Brazil.jpg), Wilfredor own work, 22 June 2024, original 11,687 × 5,050 px, CC0 1.0. Page describes Corcovado and Guanabara Bay; categories include Sugarloaf Mountain. Opened 3,840 × 1,659 px preview; it shows layered mountain silhouettes, city lights, bay and cable lines. Dark lower half is a contrast concern.
+- Both previews displayed in the web image viewer. Candidate C preferred for further crop work; D secondary.
+- Container download of C's 3,840 px preview failed. Special:Redirect/file and direct upload.wikimedia.org attempts failed because DNS resolution was unavailable in the runtime. No local files or responsive screenshots.
+- Neither candidate production-approved; no CSS/image URL changed. Overall website readiness remains **66%**. See `docs/stage-63-rio-alternate-panorama-acquisition.md`.
