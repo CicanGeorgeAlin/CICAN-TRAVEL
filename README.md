@@ -175,3 +175,12 @@ Stage 13: Added canonical URL, Open Graph title/description/site metadata and Tw
 - Attempted live GitHub Pages inspection for the homepage, directory, Dublin guide, sitemap and robots file; the host was not accessible through the available inspection route. This is recorded as unverified, not as evidence that the site is offline.
 - No real browser, physical mobile device, screen-reader, network-throttling or browser-console test is claimed. A detailed follow-up test plan is in `docs/stage-35-mobile-usability-audit.md`.
 - Estimated overall website completion: **61%**. This is a project-readiness estimate, not a stage count or a claim of production readiness. Evidence reviews for 11 destinations, legal/operator details, image permissions and live/device validation remain outstanding.
+
+
+### Stage 36 — Dublin final visitor-journey and content verification
+- Rechecked selected official visitor information for Trinity / Book of Kells, Dublin Castle, Christ Church, Saint Patrick's Cathedral, Guinness Storehouse, EPIC, Phoenix Park, Howth, Leap Visitor Card, TFI airport routes and National Gallery accessibility.
+- Identified and corrected a material visitor-expectation omission: most books have been removed from Trinity's Old Library Long Room during redevelopment, apart from the first four bays. This is now stated in the Trinity highlight card, seasonal visitor notice and Day 1 itinerary.
+- Reconfirmed Trinity's 24 December 2026–3 January 2027 closure and 4 January reopening; Dublin Castle's 4 January reopening and published hours; and selected attraction, transport, route and accessibility qualifications.
+- Retained EPIC's warning to confirm the ticket slot because its official page contains conflicting last-entry statements. Kept Leap Visitor Card exclusions and airport operator checks explicit.
+- Added `docs/stage-36-dublin-visitor-verification.md` and updated the Dublin review and destination freshness register. Dublin remains **partially reviewed**; no on-site itinerary, live transit, booking, browser/device or screen-reader test is claimed.
+- Estimated overall website completion: **62%**. This is a project-readiness estimate, not a measured score or production-readiness claim.
