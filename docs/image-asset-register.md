@@ -45,3 +45,11 @@
 - The proposed Jonathan Borba candidate (`photo-1777669212830-624abefb22f7`) is portrait-oriented, with Sugarloaf Mountain, waterfront buildings and water visible. This confirms subject relevance but introduces a likely crop risk in the existing wide hero treatment.
 - Exact image dimensions and rendered desktop/mobile crop were not available for verification. Third-party depicted elements and final rights review remain open.
 - **Decision:** candidate remains pending; no production CSS URL or live attribution changed. Other five candidates remain pending pixel review. Overall website readiness remains **66%**. See `docs/stage-50-rio-candidate-crop-assessment.md`.
+
+
+## Stage 51 — Rio landscape candidate research (29 December 2026)
+
+- Shortlisted two new landscape-oriented Rio hero source-page leads: Jonathan Borba, [Sugarloaf mountain and surrounding hills over bay](https://unsplash.com/photos/sugarloaf-mountain-and-surrounding-hills-over-bay-0o97vB72WAc), CDN ID `photo-1776722202235-3d5aa98461ba`; and Gustavo Sánchez, [Iconic Sugarloaf Mountain overlooking Guanabara Bay](https://unsplash.com/photos/iconic-sugarloaf-mountain-overlooking-guanabara-bay-rio-de-janeiro-7UrkmddRrAU), CDN ID `photo-1759968623753-f62b78634503`.
+- Both accessible source pages identify the photographer and Rio/Sugarloaf subject and display the Unsplash License statement. Actual image files could not be opened through the available inspection route, so landscape dimensions, pixels, crop, focal point and third-party elements remain unverified.
+- Neither candidate is approved for production. Existing Rio hero CSS remains unchanged; no live attribution added. See `docs/stage-51-rio-landscape-candidate-research.md`.
+- Overall website readiness remains **66%**.
