@@ -74,3 +74,15 @@ See `docs/stage-39-dublin-image-rights-audit.md`. This remains a source inventor
 - No new asset is marked cleared. No image was replaced without provenance evidence.
 
 See `docs/stage-40-destination-image-audit.md`. This remains a source inventory, not a rights clearance.
+
+
+## Stage 41 — External image provenance recovery (29 December 2026)
+
+Exact CDN-ID web searches produced two useful secondary-source trails among the eight non-Dublin destination heroes:
+
+- **Cape Town** (`photo-1580060839134-75a5edca2e99`): FitzUniverse's photo-credit page maps this exact ID to Tobias Reich and `https://unsplash.com/photos/1GgWbP74phY`, describing a Cape Town aerial view. This is a third-party credit lead; the original Unsplash page and licence were not independently verified in this stage.
+- **Sydney** (`photo-1506973035872-a4ec16b8e8d9`): BackpackerAtlas and CPD Council both list this exact CDN ID as Sydney imagery. BackpackerAtlas explicitly says the photographer and original source page are not identified.
+
+Exact-ID references for Tokyo, New York City and Rio de Janeiro appeared in unrelated third-party uses but did not establish original source or photographer. No reliable exact-ID provenance was recovered for Mexico City, Queenstown or Marrakech.
+
+**All eight assets remain RIGHTS UNVERIFIED for CICAN TRAVEL.** No original Unsplash page was directly verified, no project-specific licence/permission evidence was obtained, and no image was visually inspected or replaced. Third-party credit pages are research leads only. See `docs/stage-41-image-provenance-recovery.md` for the destination-by-destination record and limitations.
