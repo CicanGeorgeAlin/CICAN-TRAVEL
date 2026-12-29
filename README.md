@@ -166,3 +166,12 @@ Stage 13: Added canonical URL, Open Graph title/description/site metadata and Tw
 - Explicitly distinguished access within a venue from the accessibility of the approach, street route, stop or complete itinerary. No continuous step-free route is claimed.
 - Added `docs/dublin-accessibility-journey-audit.md` and updated the Dublin review record and destination freshness register.
 - No on-site audit, real journey, live lift-status check, screen-reader test or physical-device test was performed. Dublin remains **partially reviewed**; live service and device testing remain outstanding.
+
+
+### Stage 35 — Dublin live visitor experience and mobile usability audit
+- Reviewed the homepage, destination directory, shared CSS/JavaScript, Dublin guide styles and representative destination guides.
+- Improved mobile touch targets: homepage menu control, destination region-filter buttons and horizontal in-guide navigation links now have minimum 44 CSS-pixel heights (menu width 64 px). Added horizontal scroll snapping to mobile guide navigation while retaining native touch scrolling.
+- Rechecked all 16 HTML pages: viewport metadata, English language, exactly one H1 and one main landmark on every page; zero duplicate IDs and zero broken in-page anchors. All 12 destination guides contain the shared in-page navigation.
+- Attempted live GitHub Pages inspection for the homepage, directory, Dublin guide, sitemap and robots file; the host was not accessible through the available inspection route. This is recorded as unverified, not as evidence that the site is offline.
+- No real browser, physical mobile device, screen-reader, network-throttling or browser-console test is claimed. A detailed follow-up test plan is in `docs/stage-35-mobile-usability-audit.md`.
+- Estimated overall website completion: **61%**. This is a project-readiness estimate, not a stage count or a claim of production readiness. Evidence reviews for 11 destinations, legal/operator details, image permissions and live/device validation remain outstanding.
