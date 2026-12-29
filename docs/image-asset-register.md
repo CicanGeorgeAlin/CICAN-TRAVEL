@@ -173,3 +173,11 @@
 - Original upload and container download of the 1,280 px preview failed. No local image bytes or browser crops.
 - Crop geometry based on file-history ratio 2.45:1: hypothetical 16:9 cover shows ~72.6% of source width; 4:5 cover shows ~32.7%. These are not measurements of the content-driven live hero.
 - Candidate remains research-only, not production-approved. No CSS/image URL changed. Overall website readiness remains **66%**. See `docs/stage-64-rio-candidate-c-preview-and-crop-geometry.md`.
+
+
+## Stage 65 — Rio dusk CC0 candidate with mobile-friendlier framing (29 December 2026)
+
+- Candidate E: [Rio de Janeiro at dusk with the Sugarloaf](https://commons.wikimedia.org/wiki/File:Rio_de_Janeiro_at_dusk_with_the_Sugarloaf,_Rio_de_Janeiro.jpg), Wilfredor own work, 19 April 2015, original 4,149 × 2,377 px (6.54 MB), aspect ratio ~1.745:1, CC0 1.0.
+- Page describes city at dusk, Sugarloaf and bay; camera location -22.951920, -43.209932. Opened 1,280 × 733 px preview; visual shows illuminated Rio cityscape, bay, mountain forms and blue dusk sky.
+- Compared with Candidate C's 2.45:1 ratio, Candidate E is more conventional landscape and more practical for responsive testing. Hypothetical 16:9 cover shows ~98.2% of source width; 4:5 shows ~45.8%. These are not live CSS measurements.
+- Candidate E becomes preferred next crop/delivery test. It is not production-approved: original not downloaded, no responsive browser crops, contrast or delivery test. No production URL changed. Overall website readiness remains **66%**. See `docs/stage-65-rio-dusk-cc0-candidate.md`.
