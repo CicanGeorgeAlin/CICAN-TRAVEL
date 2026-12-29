@@ -61,3 +61,13 @@
 - Both CDN image requests and both Unsplash download links were inaccessible through the available inspection route; a direct container download attempt also failed. No actual image files were obtained.
 - Actual pixels, intrinsic dimensions, aspect ratios, crop suitability and third-party depicted elements remain unverified. Neither candidate is production-approved. Existing Rio hero unchanged; no live attribution added.
 - See `docs/stage-52-rio-landscape-image-inspection.md`. Overall website readiness remains **66%**.
+
+
+## Stage 53 — Pexels Rio landscape candidate review (29 December 2026)
+
+- Tested Pexels as an alternative image-host/source route after Unsplash image CDN access failed.
+- Preferred research lead: Jonathan Borba, [Scenic View of Sugarloaf Mountain in Rio de Janeiro](https://www.pexels.com/photo/scenic-view-of-sugarloaf-mountain-in-rio-de-janeiro-37022041/). The Pexels page identifies Rio/Botafogo Bay and lists 7670 × 5116 pixels (approximately 3:2) with a Free licence label.
+- Secondary source pages: [Sugarloaf Mountain and Bay](https://www.pexels.com/photo/scenic-view-of-sugarloaf-mountain-and-bay-36953266/) (4000 × 3000, 4:3) and [Sugarloaf Mountain/Guanabara Bay](https://www.pexels.com/photo/picturesque-view-of-sugarloaf-mountain-rio-de-janeiro-36953260/) (4000 × 3000, 4:3).
+- The preferred candidate's image-file URL remained inaccessible through the available inspection route. Dimensions and aspect ratio are source-page metadata only; no pixel or responsive-crop inspection was completed.
+- Pexels official licence summary allows free use and modification, with restrictions including unaltered resale, implied endorsement and stock-platform redistribution. Depicted third-party rights still require review.
+- No candidate is production-approved. Existing Rio hero unchanged; no live attribution added. See `docs/stage-53-pexels-rio-candidate-review.md`. Overall website readiness remains **66%**.
