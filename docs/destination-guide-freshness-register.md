@@ -92,3 +92,6 @@ Stage 37 (29 December 2026): opened official visitor and booking pages for Trini
 
 
 Stage 38 (29 December 2026): editorially rechecked itinerary pacing, seasonal notices, attraction caveats, Howth route references, transport-card wording and accessibility qualifications. Revised the two-day plan to recommend one cathedral on Day 1 and make Day 2 a clear choice between city neighbourhoods and a substantial Howth excursion. Added breathing-room and last-return-service advice. No live timetable, booking or on-site route test was performed. Dublin remains **partially reviewed**. See docs/stage-38-dublin-itinerary-content-audit.md.
+
+
+Stage 39 (29 December 2026): Dublin visual-asset follow-up found one CSS hero background image and no inline HTML images in the Dublin guide. The Unsplash CDN photo identifier is recorded, but the original photo page, photographer, visual subject and applicable licence/permission evidence are absent from the repository. Dublin image rights and image-to-destination accuracy remain **unverified**; no rights clearance is claimed. See `docs/stage-39-dublin-image-rights-audit.md`.
