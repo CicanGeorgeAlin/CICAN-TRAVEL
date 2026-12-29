@@ -203,3 +203,12 @@ Stage 13: Added canonical URL, Open Graph title/description/site metadata and Tw
 - Rechecked consistency of Trinity Long Room redevelopment, seasonal Trinity/Dublin Castle notices, EPIC last-entry ambiguity, Howth route references, accessibility qualifications and Leap Visitor Card exclusions.
 - Added docs/stage-38-dublin-itinerary-content-audit.md and updated the Dublin review and freshness register. Dublin remains **partially reviewed**; no live timetable, booking, physical-route or device test is claimed.
 - Estimated overall website completion: **64%**. This is a project-readiness estimate, not a measured score or production-readiness claim.
+
+
+### Stage 39 — Dublin visual asset and image-rights audit
+- Audited the Dublin guide HTML and its linked stylesheets: no inline `<img>` elements and one CSS hero background image from the Unsplash image CDN.
+- Confirmed the repository does not identify the original photo page, photographer, image subject, acquisition date/route or project-specific licence/permission evidence. The asset is explicitly **unverified**, not rights-cleared.
+- Updated `docs/image-asset-register.md`, `docs/dublin-guide-review.md` and the destination freshness register; added `docs/stage-39-dublin-image-rights-audit.md`.
+- Unsplash's published visual-search and attribution guidance was consulted as a route to further provenance research; it does not establish the rights status of this particular photo.
+- No remote image visual inspection, licence confirmation, browser/device test or legal review was performed. Dublin remains **partially reviewed**.
+- Estimated overall website completion: **65%**. This is a project-readiness estimate, not a measured score or production-readiness claim.
