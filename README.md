@@ -184,3 +184,13 @@ Stage 13: Added canonical URL, Open Graph title/description/site metadata and Tw
 - Retained EPIC's warning to confirm the ticket slot because its official page contains conflicting last-entry statements. Kept Leap Visitor Card exclusions and airport operator checks explicit.
 - Added `docs/stage-36-dublin-visitor-verification.md` and updated the Dublin review and destination freshness register. Dublin remains **partially reviewed**; no on-site itinerary, live transit, booking, browser/device or screen-reader test is claimed.
 - Estimated overall website completion: **62%**. This is a project-readiness estimate, not a measured score or production-readiness claim.
+
+
+### Stage 37 — Dublin final live-link, booking and external-service audit
+- Opened official visitor/ticket pages for Trinity / Book of Kells, Dublin Castle, Christ Church Cathedral, Saint Patrick's Cathedral, Guinness Storehouse and EPIC; also checked TFI Journey Planner, Leap Visitor Card and Phoenix Park opening information.
+- Replaced the Dublin Castle card's older link with the current Heritage Ireland official booking/visitor page; added direct official booking links for Christ Church Cathedral, Saint Patrick's Cathedral and Guinness Storehouse.
+- Verified Christ Church's TicketSolve portal URL from the cathedral's official page, although the ticket portal itself could not be rendered by the available inspection tool.
+- Confirmed the Dublin guide distinguishes booking links from visitor-hours and arrival guidance. No ticket was selected or purchased, no payment or login was attempted, and no live journey ETA is claimed.
+- EPIC's official page continues to show differing general and FAQ last-entry statements; the guide directs visitors to confirm the exact ticket slot.
+- Added docs/stage-37-dublin-booking-link-audit.md and updated the Dublin review and freshness register. Dublin remains **partially reviewed**.
+- Estimated overall website completion: **63%**. This is a project-readiness estimate, not a measured score or a production-readiness claim.
