@@ -66,3 +66,12 @@ Stage 13: Added canonical URL, Open Graph title/description/site metadata and Tw
 - Added `docs/external-link-audit.md` documenting the scope, findings and limits of this check.
 - External URL reachability, redirects, page freshness and third-party image rights remain unverified; this stage does not claim an HTTP availability test.
 - No Viator or Trip.com affiliate tracking links were activated.
+
+
+### Stage 23 — Destination catalogue integrity audit
+- Verified the destination catalogue contains 12 complete records and each slug maps to an existing guide page.
+- Confirmed the six directory region filters match the region values used by the catalogue.
+- Confirmed directory search covers destination name, country, region and tag; introductory text is not currently part of search matching.
+- Added `docs/destination-catalogue-audit.md` with scope, results, deployment verification and testing limitations.
+- Confirmed Stage 22 GitHub Pages deployment completed successfully for commit `b4b3ac04f4cd28cb18439a61a49195747459fd3f`; build, build-status and deploy jobs passed.
+- This stage is a source-level catalogue check, not a live browser, screen-reader or physical-device test.
