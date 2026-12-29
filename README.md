@@ -148,3 +148,12 @@ Stage 13: Added canonical URL, Open Graph title/description/site metadata and Tw
 - Confirmed official source pages are reachable for the linked Dublin attractions, visitor organisations, transport providers and local authorities.
 - Distinguished the 7.8 km Visit Dublin Howth Cliff Path Loop from Fingal County Council’s separately described 6 km Cliff Path map; updated the guide to prevent readers treating the route distances as interchangeable.
 - Added the Stage 32 review record and updated the destination freshness register. Dublin remains **partially reviewed**; link resolution does not certify all factual claims, live operating conditions, booking flows, mobile rendering or accessibility.
+
+
+### Stage 33 — Dublin final evidence and visitor-information review
+- Confirmed Stage 32 GitHub Pages deployment completed successfully before starting this stage.
+- Checked current official visitor pages for Dublin Castle, Christ Church Cathedral, Saint Patrick's Cathedral, Guinness Storehouse, Phoenix Park, the National Gallery of Ireland and EPIC, and revisited official TFI/Leap Card guidance.
+- Added Dublin Castle's published 4 January 2027 reopening hours and last admission with a changeability caveat; corrected its Heritage Ireland URL to the current canonical page.
+- Clarified Christ Church tour last admission, Saint Patrick's Cathedral's published wheelchair-accessibility information, Guinness Storehouse's December/January Saturday last-admission variation and Phoenix Park facility-hour differences.
+- Recorded EPIC's conflicting last-entry statements on its official page; the guide deliberately directs visitors to confirm the ticket slot instead of asserting one fixed time.
+- Updated the Stage 33 evidence record and freshness register. Dublin remains **partially reviewed**; live service conditions, browser/device and assistive-technology testing remain outstanding.
