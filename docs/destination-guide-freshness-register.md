@@ -16,7 +16,7 @@ This register records the current maintenance gap in the 12 destination guides. 
 
 | Destination | Official source links present | Freshness status |
 |---|---:|---|
-| Dublin | 13 | Recheck required |
+| Dublin | 15* | Partial review — see Stage 27 record |
 | Paris | 12 | Recheck required |
 | Rome | 13 | Recheck required |
 | Tokyo | 14 | Recheck required |
@@ -48,3 +48,17 @@ Do not add a "last reviewed" date to a destination guide until its content has a
 ## Next stage
 
 A destination-by-destination source review should begin with a small pilot (for example Dublin), recording current official information and revising only claims that can be supported. Then apply the same evidence-first process to the remaining destinations.
+
+
+## Stage 27 — Dublin pilot review (29 December 2026)
+
+Dublin received a **partial, date-specific review**, not a full guide certification. The following claims were checked against current official sources:
+
+- Book of Kells Experience: official visitor ticket information currently shows a seasonal closure from 24 December 2026 to 3 January 2027, reopening 4 January 2027; timed entry is recommended.
+- Dublin Castle: the Office of Public Works currently lists the site as closed through 31 December 2026, with reopening scheduled for 4 January 2027. Access may change because it is a working government complex.
+- TFI Leap Visitor Card: official Leap Card information confirms eligible Dublin City Bus services (Dublin Bus and Go-Ahead Ireland), Luas, DART and commuter rail within the stated zone; it excludes Bus Éireann and sightseeing tours. Commercial airport coach coverage should not be assumed.
+- Dublin Airport buses: the airport publishes current operator/route information and terminal bus-zone guidance; visitors should check the operator for current service changes.
+
+The Dublin guide was updated with a dated notice, clearer Leap Visitor Card exclusions, and more precise airport-bus guidance. This review did **not** verify the current operating status, opening hours, admission terms or accessibility of every attraction, cathedral, museum, neighbourhood venue or coastal route. The remaining Dublin guide content therefore stays subject to further checks.
+
+*The source-link count increased by two because the guide now links directly to the current Trinity booking/notice page and the Heritage Ireland Dublin Castle notice. Link count is not a measure of verification completeness.
