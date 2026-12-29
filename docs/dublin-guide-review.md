@@ -32,3 +32,25 @@
 ## Editorial conclusion
 
 The Dublin guide is **partially reviewed**, not fully verified. Its current-date notice and transport wording are improved, but the guide must not display a general “fully reviewed” or “current as of” claim. Further attraction-by-attraction and itinerary checks are required before the guide can be marked fully reviewed.
+
+
+## Stage 28 — Dublin attraction visitor-conditions review (29 December 2026)
+
+This second partial review checked official visitor pages for Christ Church Cathedral, Saint Patrick's Cathedral, Guinness Storehouse, EPIC The Irish Emigration Museum, Phoenix Park and the National Gallery of Ireland.
+
+### Supported editorial findings
+
+- Christ Church Cathedral publishes seasonal/monthly visitor hours, states that tour last admission is 45 minutes before closing, and recommends advance ticket booking while also allowing walk-ins. Service times are separate and visitors should check the events calendar.
+- Saint Patrick's Cathedral publishes visitor opening and last-admission information separately from worship. The current visitor page also lists admission categories and advance booking requirements for larger groups; prices and times should be checked on the live page, not copied into a static guide.
+- Guinness Storehouse describes its hours as indicative and explicitly advises checking at booking because hours can change. Saturday last admission has a seasonal December/January adjustment.
+- EPIC recommends allowing approximately 90 minutes for a self-guided visit and publishes its own opening/last-entry and ticket details. The current ticket page and FAQ show that last-entry wording can differ by ticket type; users should check their selected ticket conditions.
+- Phoenix Park itself is open 24 hours a day, year-round, with free park admission. Facilities within the park have separate hours and closures; the Visitor Centre, gardens and other facilities should not be assumed to share the park's all-day access.
+- The National Gallery publishes day-specific hours, notes holiday closures, and states that its permanent collection is free while some temporary exhibitions may charge.
+
+### Guide changes
+
+The guide now distinguishes cathedral visitor access from worship schedules, directs readers to official opening pages, warns that Guinness Storehouse hours can change, gives EPIC's approximate visit duration without hardcoding a ticket price, and distinguishes Phoenix Park access from facility opening hours.
+
+### Remaining limitations
+
+This is still not a full Dublin audit. It does not verify every exhibition, special closure, ticket type, tour availability, accessibility arrangement, public transport timetable, fare, neighbourhood claim or itinerary timing. The National Gallery is included in the itinerary and its official visitor page was checked, but no detailed gallery programme or temporary exhibition was assessed. All visitors should verify the official pages for their own date.
