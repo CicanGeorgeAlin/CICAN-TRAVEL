@@ -132,3 +132,11 @@ Stage 13: Added canonical URL, Open Graph title/description/site metadata and Tw
 - Refined six neighbourhood descriptions and their source links; revised Day 2 to avoid overpacking and distinguish the Howth cliff loop from a short harbour visit; added the official 7.8 km / approximately two-hour route description and Gallery visit caveat.
 - Added the Stage 30 review record and updated the freshness register. Dublin remains **partially reviewed**, not fully certified.
 - Local venue details, all itinerary transfers, route conditions on the day, live link availability and browser/device testing remain outstanding.
+
+
+### Stage 31 — Dublin guide consistency and editorial audit
+- Confirmed Stage 30 GitHub Pages deployment completed successfully before starting this stage.
+- Reviewed the complete Dublin guide for section structure, repeated advice, date-sensitive notices, attraction-access wording, neighbourhood descriptions and two-day itinerary sequencing.
+- Clarified the seasonal Trinity/Dublin Castle notice expiry and qualified the Dublin Castle itinerary stop so a closed site is not presented as an accessible visit.
+- Rechecked guide structure, IDs and source-link attributes; added the Stage 31 review record and updated the freshness register.
+- Dublin remains **partially reviewed**. This editorial pass is not a complete factual, legal, accessibility or live-link certification; the seasonal notice needs rechecking after its stated period.
