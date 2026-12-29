@@ -84,3 +84,10 @@
 - Found and visually inspected a new preferred candidate: Wilfredo Rodríguez, [Sugarloaf Mountain, Rio de Janeiro, Brazil](https://commons.wikimedia.org/wiki/File:Sugarloaf_Mountain,_Rio_de_Janeiro,_Brazil.jpg), original 7,482 × 4,629 px, CC0 1.0. Its 1,280 × 792 preview shows Sugarloaf on the right, with bay and distant city/hills on the left.
 - Also reviewed Luis Rizo's public-domain [Botafogo panorama](https://commons.wikimedia.org/wiki/File:Botafogo180o_M.jpg), 2,451 × 637 px. It depicts the bay, beach, city and Sugarloaf, but its shallow format is less flexible for mobile.
 - Candidate A is preferred for the next preview test, not yet approved for production. Original-file retrieval and real desktop/mobile crop validation remain outstanding. No production CSS or live attribution changed. Overall website readiness remains **66%**. See [Stage 58 report](docs/stage-58-rio-cc0-alternative-research.md).
+
+
+### Stage 59 — Rio CC0 original retrieval and crop feasibility test
+- Reverified the Wilfredor Commons source page: original 7,482 × 4,629 px JPEG, own work, 3 June 2023, CC0 1.0, marked Quality image.
+- Attempts to download the original upload and 3,840 px thumbnail both failed through the available route. No local crop images or browser screenshots were produced.
+- Rechecked the actual Rio guide and responsive CSS. Its hero is content-driven rather than fixed 16:9. The source ratio is approximately 1.616:1; hypothetical 16:9 and 4:5 cover calculations illustrate likely desktop feasibility and mobile side-crop risk, but are not rendered-site measurements.
+- Candidate remains pending; no production CSS or image URL changed. Overall website readiness remains **66%**. See [Stage 59 report](docs/stage-59-rio-cc0-retrieval-crop-feasibility.md).
