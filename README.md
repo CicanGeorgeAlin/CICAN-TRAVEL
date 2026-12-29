@@ -84,3 +84,11 @@ Stage 13: Added canonical URL, Open Graph title/description/site metadata and Tw
 - Added `docs/image-asset-register.md` listing the 15 external image references and recording the licensing/attribution evidence still required.
 - Image URLs, visual accuracy and commercial-use permissions were not verified; this source inventory is not a rights clearance or browser test.
 - Confirmed Stage 23 GitHub Pages workflow completed successfully for commit `d848c4fe79f63b63670a64c3b8eeb5b963e2936e`.
+
+
+### Stage 25 — Commercial launch and partner activation audit
+- Confirmed the Stage 24 documentation deployment completed successfully through GitHub Actions.
+- Reviewed the interim affiliate disclosure, privacy notice, partner integration plan, production readiness checklist and image asset register.
+- Removed an over-broad statement that a visitor's price cannot be increased by a provider's affiliate commission. The disclosure now says the provider sets prices and booking conditions and CICAN TRAVEL does not control them.
+- Added `docs/commercial-launch-activation-worksheet.md` to capture the operator identity/contact details, partner account approvals and terms, exact dashboard-generated tracking links, attribution tests, image-rights evidence, privacy/analytics review and final launch checks.
+- No owner identity, partner approval, tracking URL, image licence or legal compliance status has been invented or marked complete. Affiliate monetisation remains inactive. Browser/device testing and legal review remain outstanding.
