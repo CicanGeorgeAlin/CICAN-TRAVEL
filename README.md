@@ -23,3 +23,9 @@
 - Retried image and download links for all six candidates. The Rio de Janeiro Unsplash download link returned the actual portrait photograph; its visible subject matches Sugarloaf Mountain and the waterfront city.
 - The portrait format may crop poorly in a wide hero. Dimensions, responsive crop and depicted third-party elements remain to be checked. Rio is conditionally suitable by subject but not production-approved; the other five candidates remain uninspected.
 - No production image URL or live attribution changed. Overall website readiness remains **66%**.
+
+
+### Stage 50 — Rio candidate format and hero-crop assessment
+- Confirmed Stage 49 Pages deployment success (run 52623612000).
+- Reviewed the existing Rio hero CSS: current production image, dark gradient and `center 48%/cover`. The proposed Jonathan Borba candidate is portrait-oriented and shows Sugarloaf Mountain and the waterfront, but is likely to crop heavily in the wide hero.
+- Exact dimensions and actual desktop/mobile crop preview remain unverified. No production image URL or live attribution changed; Rio and the other five candidates remain pending approval. Overall website readiness remains **66%**.
