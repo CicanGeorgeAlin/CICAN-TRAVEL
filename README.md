@@ -92,3 +92,11 @@ Stage 13: Added canonical URL, Open Graph title/description/site metadata and Tw
 - Removed an over-broad statement that a visitor's price cannot be increased by a provider's affiliate commission. The disclosure now says the provider sets prices and booking conditions and CICAN TRAVEL does not control them.
 - Added `docs/commercial-launch-activation-worksheet.md` to capture the operator identity/contact details, partner account approvals and terms, exact dashboard-generated tracking links, attribution tests, image-rights evidence, privacy/analytics review and final launch checks.
 - No owner identity, partner approval, tracking URL, image licence or legal compliance status has been invented or marked complete. Affiliate monetisation remains inactive. Browser/device testing and legal review remain outstanding.
+
+
+### Stage 26 — Destination guide freshness and source-maintenance audit
+- Confirmed the Stage 25 commercial activation worksheet, affiliate disclosure correction and README were deployed successfully.
+- Fetched all 12 destination guides and counted their external source links. Each guide contains official or destination-information references, ranging from 11 to 14 links.
+- Identified that the guides do not have a consistent visible content-review date. This source inventory did not verify every external link or re-check every operational fact, fare, route, opening condition or itinerary detail.
+- Added `docs/destination-guide-freshness-register.md` with the per-destination source-link counts, explicit recheck status and an evidence-first editorial review procedure.
+- No guide has been marked freshly reviewed or currently accurate without a completed source-by-source check. A Dublin pilot review is a suitable next editorial milestone.
