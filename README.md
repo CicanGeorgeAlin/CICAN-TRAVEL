@@ -45,3 +45,9 @@ Stage 13: Added canonical URL, Open Graph title/description/site metadata and Tw
 - Functional source review identified and corrected escaped newline characters in the destination directory filter handler that would have prevented the script from parsing.
 - Re-fetched the corrected directory script and validated JavaScript syntax for the homepage, directory and destination catalogue scripts. All three passed syntax checks.
 - This confirms syntax only; interactive browser testing remains outstanding.
+
+
+### Stage 20 — Internal navigation and deployment audit
+- Confirmed the Stage 19 directory JavaScript correction and README update deployed successfully through GitHub Actions.
+- Audited local HTML links and script/stylesheet references across the homepage, destination directory, all 12 destination guides and both interim legal pages. All 16 pages had zero unresolved local targets against the repository file inventory.
+- This was a repository-source path audit, not a live HTTP status check. External URLs, image availability and rendered browser behaviour remain unverified.
