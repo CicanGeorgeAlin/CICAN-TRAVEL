@@ -36,3 +36,12 @@
 - The portrait format may crop poorly as a wide CSS hero background. Responsive crop, actual dimensions and depicted third-party elements have not been fully reviewed.
 - **Rio decision: conditionally suitable subject, not approved for production.** Five other candidates remain uninspected at pixel level.
 - No production CSS URL or live attribution changed. Overall website readiness remains **66%**. See `docs/stage-49-image-acquisition-and-first-inspection.md`.
+
+
+## Stage 50 — Rio candidate format and hero-crop assessment (29 December 2026)
+
+- Confirmed Stage 49 Pages deployment success: run 52623612000 for commit `77651c1671f5ec01d2c066bff0989e5f03dade27`.
+- Inspected the existing `.rio-hero` CSS rule in `assets/css/city-guides.css`: it currently uses the existing production image `photo-1483729558449-99ef09a8c325`, a dark gradient overlay and `center 48%/cover`.
+- The proposed Jonathan Borba candidate (`photo-1777669212830-624abefb22f7`) is portrait-oriented, with Sugarloaf Mountain, waterfront buildings and water visible. This confirms subject relevance but introduces a likely crop risk in the existing wide hero treatment.
+- Exact image dimensions and rendered desktop/mobile crop were not available for verification. Third-party depicted elements and final rights review remain open.
+- **Decision:** candidate remains pending; no production CSS URL or live attribution changed. Other five candidates remain pending pixel review. Overall website readiness remains **66%**. See `docs/stage-50-rio-candidate-crop-assessment.md`.
