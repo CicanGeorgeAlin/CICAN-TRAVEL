@@ -1,11 +1,10 @@
 
 
-## Stage 45 — Candidate source and suitability verification (29 December 2026)
+## Stage 46 — Actual image and hero-crop inspection (29 December 2026)
 
-- Directly opened all six original Unsplash candidate photo pages from Stage 44 and confirmed each page's named creator and destination/landmark description. Each page displayed a statement that the photo is free to use under the Unsplash License.
-- Queenstown: Sam Ferrara's page directly identifies the Remarkables mountain range in Queenstown, New Zealand. Tokyo: Rachel T's page identifies Tokyo Tower/Shibuya Sky, Tokyo. New York City: Branislav Rodman's page identifies the East River skyline in New York. Mexico City: Sofía Olmedo's page identifies the Metropolitan Cathedral/Zócalo historic-centre location. Rio: Jonathan Borba's page title/tags identify Rio and Sugarloaf Mountain. Marrakech: Val Vesa's page identifies Koutoubia Minaret, Marrakesh.
-- Opened the current Unsplash licence page. It permits free commercial and non-commercial use without required attribution, subject to restrictions including no sale without significant modification and no compilation to replicate a similar/competing service. Separate rights in depicted third-party elements may still matter.
-- Tried to open the actual image-file links from all six pages; the available inspection route returned inaccessible-image errors. Image pixels, hero crop, resolution, contrast, logos, people, artwork and other depicted third-party elements therefore remain uninspected.
-- **Decision:** all six candidates are verified as credible page-metadata/location matches, but none is fully approved for production. Queenstown is the strongest correction candidate because the original page specifically identifies the Remarkables in Queenstown.
-- No production CSS URL changed and no new live attribution was added. See `docs/stage-45-candidate-source-verification.md`.
-- Stage 44 GitHub Pages deployment was confirmed successful. Overall website readiness remains **66%**; actual image inspection and production replacement remain outstanding.
+- Opened all six candidate Unsplash photo pages and followed each page's actual image link. The image CDN links returned inaccessible-image errors through the available inspection route.
+- Recorded the image IDs surfaced by the pages: Queenstown `photo-1515253798720-22ee8c9e9f97`; Tokyo `photo-1791786647807-4c21369bf898`; New York City `photo-1791725248447-f40ab22c0ef5`; Mexico City `photo-1772049214534-8d3e8ae7d025`; Rio de Janeiro `photo-1777669212830-624abefb22f7`; Marrakech `photo-1771278486808-d091d89390d1`.
+- Attempted a direct Queenstown image download through the available container route; it was rejected. No local image files were obtained.
+- Actual pixels, image dimensions/metadata, desktop and mobile crops, sharpness, text contrast and depicted logos/people/artwork remain uninspected. Page text descriptions are not a substitute for pixel inspection.
+- **Decision:** no candidate is visually approved. No production CSS URL changed and no new credit was added. See `docs/stage-46-actual-image-inspection.md`.
+- Estimated overall website readiness remains **66%**. The visual inspection gate is still open; this is a project-readiness estimate, not a measured score or production-readiness claim.
