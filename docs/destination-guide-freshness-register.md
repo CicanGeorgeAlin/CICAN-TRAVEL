@@ -74,3 +74,6 @@ Stage 30 expanded Dublin's partial review to six neighbourhood descriptions and 
 
 
 Stage 31 performed a whole-page editorial consistency check. It clarified that the Trinity and Dublin Castle seasonal notice is time-limited, qualified the Day 1 castle visit during closures, and reviewed itinerary sequencing and repeated Howth safety advice. This is not a full source-by-source re-verification; Dublin remains partially reviewed.
+
+
+Stage 32 (29 December 2026): all 28 external-link occurrences across 26 unique Dublin guide URLs were opened/followed in the available web-checking environment; no explicit not-found page was observed. Irish Rail redirects to its current `/en-ie/` route-timetable path. The official Fingal PDF lists a 6 km Cliff Path (1.5–2 hours), distinct from Visit Dublin’s 7.8 km Howth Cliff Path Loop (about two hours); guide wording now distinguishes these routes. This is a link-resolution and selected-source check, not a complete factual, live-service, browser/device or accessibility certification. Dublin remains **partially reviewed**.
