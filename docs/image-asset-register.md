@@ -108,3 +108,11 @@
 - Desktop crop remains plausible but not browser-tested; mobile is likely to lose substantial side context. The 1,280 px preview supports composition review, but no original file was downloaded and no pixel-accurate local crop or browser screenshot was generated.
 - Creator credit, licence link, change indication and any ShareAlike adaptation obligations remain gates. No production CSS URL or live attribution changed. Existing Rio hero unchanged.
 - **Decision:** source/subject visually verified; responsive crop and production licence implementation not approved. Overall website readiness remains **66%**. See `docs/stage-57-rio-commons-responsive-preview-review.md`.
+
+
+## Stage 58 — Rio alternatives with simpler reuse terms (29 December 2026)
+
+- Preferred research candidate: Wilfredo Rodríguez (Wilfredor), [Sugarloaf Mountain, Rio de Janeiro, Brazil](https://commons.wikimedia.org/wiki/File:Sugarloaf_Mountain,_Rio_de_Janeiro,_Brazil.jpg). Commons records own work, 3 June 2023, 7,482 × 4,629 px, CC0 1.0. Opened and visually inspected the 1,280 × 792 px preview: Sugarloaf Mountain dominates the right side, with Guanabara Bay and distant city/hills to the left. CC0 is materially simpler than the previous CC BY-SA candidate.
+- Secondary candidate: Luis Rizo, [Botafogo180o M.jpg](https://commons.wikimedia.org/wiki/File:Botafogo180o_M.jpg), 2,451 × 637 px, public domain dedication by the author. Preview visually confirms Botafogo beach, bay, boats, city and Sugarloaf. The very wide, shallow format and 637 px height limit mobile and crop flexibility.
+- Candidate A is preferred for the next preview test, but neither candidate is production-approved. The original Candidate A file has not been downloaded and desktop/mobile CSS crops have not been rendered. No production CSS URL or attribution changed.
+- Existing Rio hero unchanged. Overall website readiness remains **66%**. See `docs/stage-58-rio-cc0-alternative-research.md`.
