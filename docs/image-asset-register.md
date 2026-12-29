@@ -163,3 +163,13 @@
 - Both previews displayed in the web image viewer. Candidate C preferred for further crop work; D secondary.
 - Container download of C's 3,840 px preview failed. Special:Redirect/file and direct upload.wikimedia.org attempts failed because DNS resolution was unavailable in the runtime. No local files or responsive screenshots.
 - Neither candidate production-approved; no CSS/image URL changed. Overall website readiness remains **66%**. See `docs/stage-63-rio-alternate-panorama-acquisition.md`.
+
+
+## Stage 64 — Rio Candidate C direct preview and crop geometry (29 December 2026)
+
+- Reopened [Panoramic view of Rio de Janeiro](https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Rio_de_Janeiro.jpg). Page states Wilfredor own work, 22 June 2024, city/bay/Sugarloaf description, and CC0 1.0.
+- Current file-history entry lists 13,526 × 5,520 px; EXIF metadata section separately displays 14,213 × 6,130 px. This discrepancy must be resolved from actual file bytes before production.
+- Opened 960 px and 1,280 px thumbnails directly. Visual inspection confirms a very wide coastal city panorama, dense urban foreground, central rocky mountain form, bay/water and beach/sea to the right.
+- Original upload and container download of the 1,280 px preview failed. No local image bytes or browser crops.
+- Crop geometry based on file-history ratio 2.45:1: hypothetical 16:9 cover shows ~72.6% of source width; 4:5 cover shows ~32.7%. These are not measurements of the content-driven live hero.
+- Candidate remains research-only, not production-approved. No CSS/image URL changed. Overall website readiness remains **66%**. See `docs/stage-64-rio-candidate-c-preview-and-crop-geometry.md`.
