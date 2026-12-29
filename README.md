@@ -63,3 +63,11 @@
 - The 3:2 landscape source is plausible for desktop, but the actual 16:9 CSS crop and mobile viewport crop were not rendered. A narrow mobile cover crop will remove substantial side context; overlay contrast remains untested.
 - CC BY-SA 4.0 attribution and share-alike obligations remain an approval gate. No production image URL or live attribution changed; the existing Rio hero remains unchanged.
 - Overall website readiness remains **66%**.
+
+
+### Stage 56 — Rio Commons licence implications and adoption decision
+- Rechecked the Commons file page and official Creative Commons BY-SA 4.0 deed/FAQ. Commercial reuse is permitted with attribution; ShareAlike applies to adaptations, and an unmodified image included in a collection does not automatically relicense the entire collection.
+- Whether a crop or presentation is an adaptation depends on copyright law and the facts. CSS cover cropping is not classified conclusively here.
+- Prepared, but did not publish, a creator/source/licence/change attribution line.
+- The image is not rejected on licence grounds, but remains **not production-approved** pending real desktop/mobile crop validation, attribution implementation and review of any adaptation. No production CSS URL changed; existing Rio hero remains unchanged.
+- Overall website readiness remains **66%**. See `docs/stage-56-rio-commons-licence-decision.md`.
