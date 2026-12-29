@@ -140,3 +140,29 @@ This is an editorial consistency audit, not a fresh source-by-source re-verifica
 ## Limits and outstanding checks
 
 A successful page open does not prove every embedded asset, booking flow, redirect chain, mobile rendering or user journey works. Some sites may block automated inspection or render dynamic content. This review does not certify live opening hours, fares, timetables, trail conditions, accessibility or all editorial claims. Dublin remains **partially reviewed**, not fully verified. Recheck date-sensitive notices after their stated period.
+
+
+## Stage 33 — Dublin final evidence and visitor-information review (29 December 2026)
+
+### Official source checks
+
+- **Dublin Castle:** Heritage Ireland's current official page confirms reopening on 4 January 2027 and publishes daily opening 09:45–17:45, last admission 17:15, with a warning that security and access may change. The guide's castle notice now includes these published hours as a dated, conditional schedule. The old Heritage Ireland URL was replaced with the current canonical page path.
+- **Christ Church Cathedral:** its official visitor page lists day-specific opening times and says last admission for tours is 45 minutes before closing. The guide now states that qualification rather than a vague reference to last admission.
+- **Saint Patrick's Cathedral:** its official visitor page publishes day-specific hours and states that the cathedral is wheelchair accessible. The guide now includes this verified venue-specific information while retaining the advice to check services and special-event arrangements.
+- **Guinness Storehouse:** its official arrival/visitor page calls published hours indicative and notes a December/January Saturday last-admission variation. The guide now makes that seasonal variation explicit without hardcoding a general opening schedule.
+- **Phoenix Park:** the official park page confirms 24-hour park access but separately lists facility hours, including People’s Flower Gardens (8am to dusk) and seasonal Visitor Centre closures on Mondays and Tuesdays from January to end of April. The guide now gives these practical distinctions.
+- **National Gallery of Ireland:** the official hours page confirms day-specific opening times, gallery closure beginning before the building closes, and free permanent collection access with some chargeable temporary exhibitions. Existing guide wording remains appropriately qualified.
+- **EPIC:** the official ticket page recommends allowing 90 minutes. Its page displays a 5pm last-admission statement in one section and a 4:30pm last-entry statement in its FAQ. Because the official page is internally inconsistent, the guide correctly avoids asserting one fixed last-admission time and tells visitors to confirm the selected ticket/time slot.
+- **Transport:** current official TFI and Leap Card pages confirm the visitor-card eligible services and exclusions, and distinguish visitor card coverage from the wider standard Leap Card network. The guide continues to avoid promising airport-coach coverage and directs visitors to verify the exact operator and ticket.
+
+### Changes made
+
+1. Added the published Dublin Castle reopening hours and last-admission time, explicitly subject to official updates.
+2. Replaced the Dublin Castle Heritage Ireland link with the current canonical page path.
+3. Clarified Christ Church's 45-minute tour last-admission rule and Saint Patrick's Cathedral's published wheelchair-accessibility statement.
+4. Added the Guinness Storehouse December/January Saturday last-admission caveat.
+5. Added useful Phoenix Park facility-hour distinctions without implying all facilities share the park's 24-hour access.
+
+### Remaining limitations
+
+This review is based on official pages checked on 29 December 2026. Opening hours, ticket prices, last admissions, access, service schedules and visitor arrangements can change. EPIC's official page currently contains conflicting last-entry statements, so the guide deliberately avoids repeating a fixed time. No live reservation transaction, on-site visit, real-time transport journey, browser rendering, screen-reader or physical-device test was performed. Dublin remains **partially reviewed**, not fully certified.
