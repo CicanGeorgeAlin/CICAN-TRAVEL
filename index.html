@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101510">
+  <meta name="description" content="Discover destinations, find memorable experiences and plan your next journey with CICAN TRAVEL.">
+  <title>CICAN TRAVEL — See the world differently</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="CICAN TRAVEL home">CICAN <span>TRAVEL</span></a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+    <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+      <a href="#discover">Discover</a><a href="#experiences">Experiences</a><a href="#stays">Stays</a><a href="#journal">Travel guides</a>
+    </nav>
+    <a class="header-cta" href="#discover">Start exploring <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span></span> A WORLD OF POSSIBILITIES</p>
+        <h1>See the world.<br><em>Find your somewhere.</em></h1>
+        <p class="hero-copy">Discover remarkable places, meaningful experiences and stays worth travelling for.</p>
+        <form class="search-panel" id="destination-search" role="search">
+          <label for="destination">Where would you like to go?</label>
+          <div class="search-row">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <input id="destination" name="destination" type="search" placeholder="Search a city, country or region" autocomplete="off">
+            <button type="submit">Explore <span aria-hidden="true">→</span></button>
+          </div>
+          <p class="search-feedback" id="search-feedback" aria-live="polite"></p>
+        </form>
+        <div class="hero-foot"><span>CURIOUS BY NATURE</span><span>WORLDWIDE DISCOVERY · CICAN</span></div>
+      </div>
+      <div class="hero-location"><span class="location-dot"></span> Your next story starts anywhere</div>
+    </section>
+
+    <section class="intro section-wrap" id="discover">
+      <div><p class="eyebrow dark">THE WORLD IS OPEN</p><h2>Go beyond the<br><em>usual itinerary.</em></h2></div>
+      <p class="intro-copy">A better trip starts with good discovery. Explore places, uncover experiences and bring the pieces together — all in one place.</p>
+    </section>
+
+    <section class="discovery-grid section-wrap" aria-label="Explore travel">
+      <a class="feature-card feature-large" href="#experiences">
+        <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=1400&q=85" alt="Colourful coastal villages along the Italian Riviera" loading="lazy">
+        <span class="card-overlay"></span><span class="card-kicker">01 / FIND YOUR PLACE</span><span class="feature-title">Discover<br>destinations <b>↗</b></span>
+      </a>
+      <a class="feature-card" id="experiences" href="#partner-experiences">
+        <img src="https://images.unsplash.com/photo-1530789253388-582c481c54b0?auto=format&fit=crop&w=1000&q=85" alt="Traveller looking across a dramatic mountain landscape" loading="lazy">
+        <span class="card-overlay"></span><span class="card-kicker">02 / MAKE IT MEMORABLE</span><span class="feature-title">Explore<br>experiences <b>↗</b></span>
+      </a>
+      <a class="feature-card" id="stays" href="#partner-stays">
+        <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=1000&q=85" alt="Welcoming contemporary hotel room" loading="lazy">
+        <span class="card-overlay"></span><span class="card-kicker">03 / STAY SOMEWHERE SPECIAL</span><span class="feature-title">Find your<br>stay <b>↗</b></span>
+      </a>
+    </section>
+
+    <section class="partner-section" id="partner-experiences">
+      <div class="section-wrap partner-inner">
+        <div><p class="eyebrow dark">MAKE EVERY DAY COUNT</p><h2>Experiences that<br><em>stay with you.</em></h2><p class="body-copy">From local discoveries to unforgettable day trips, find things to do wherever the journey takes you.</p><a class="text-link" href="#partner-note">Discover experiences <span>↗</span></a></div>
+        <div class="partner-visual experience-visual"><span>EXPLORE</span><strong>Go out<br>and feel it.</strong></div>
+      </div>
+    </section>
+
+    <section class="stay-section" id="partner-stays">
+      <div class="section-wrap stay-inner">
+        <div class="stay-visual"><span>STAY</span><strong>Make room<br>for wonder.</strong></div>
+        <div><p class="eyebrow dark">A PLACE TO CALL YOUR OWN</p><h2>Find a stay<br><em>that feels right.</em></h2><p class="body-copy">From city hideaways to peaceful escapes, explore accommodation options for your next destination.</p><a class="text-link" href="#partner-note">Explore places to stay <span>↗</span></a></div>
+      </div>
+    </section>
+
+    <section class="journal section-wrap" id="journal">
+      <div><p class="eyebrow dark">THE CICAN TRAVEL JOURNAL</p><h2>Plan with a little<br><em>more perspective.</em></h2></div>
+      <p class="journal-copy">Useful destination guides, thoughtful itineraries and practical details to help you travel with confidence. Our first guides are coming soon.</p>
+    </section>
+
+    <section class="partner-note section-wrap" id="partner-note">
+      <p class="eyebrow">DISCOVER · PLAN · GO</p><h2>The world is waiting.</h2><p>CICAN TRAVEL is building a more thoughtful way to discover your next journey.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="./">CICAN <span>TRAVEL</span></a>
+    <p>See the world differently.</p>
+    <div class="footer-links"><a href="#journal">Travel guides</a><a href="affiliate-disclosure.html">Affiliate disclosure</a><a href="privacy.html">Privacy</a></div>
+    <small>© <span id="year"></span> CICAN TRAVEL. Independent travel discovery.</small>
+  </footer>
+</body>
+</html>
