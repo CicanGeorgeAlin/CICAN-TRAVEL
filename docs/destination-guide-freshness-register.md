@@ -16,7 +16,7 @@ This register records the current maintenance gap in the 12 destination guides. 
 
 | Destination | Official source links present | Freshness status |
 |---|---:|---|
-| Dublin | 15* | Partial review — see Stage 27 record |
+| Dublin | 21* | Partial review — see Stages 27–29 records |
 | Paris | 12 | Recheck required |
 | Rome | 13 | Recheck required |
 | Tokyo | 14 | Recheck required |
@@ -65,3 +65,6 @@ The Dublin guide was updated with a dated notice, clearer Leap Visitor Card excl
 
 
 Stage 28 extended the partial review to six attraction/facility visitor-information sources. Dublin remains marked **Partial review** because other attractions, transport details, itinerary timing, accessibility and full link checks remain outstanding.
+
+
+Stage 29 extended the Dublin partial review to TFI fare zones and Leap Card distinctions, airport terminal bus zones and operators, the DART/Howth rail connection, and Fingal County Council's Howth cliff-walk route and safety guidance. The guide links to current official information rather than embedding changeable fares or timetables. Dublin remains partially reviewed; itinerary and transport coverage is not comprehensive.
