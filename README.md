@@ -112,3 +112,9 @@
 - Direct thumbnail open and both container downloads failed. The live Rio guide also could not be opened through the available inspection route; this does not prove the site is offline.
 - Rechecked actual content-driven hero CSS and mobile padding. Desktop composition remains plausible; centred mobile cover may lose left ridge or right bay/city context. No actual rendered crop, contrast or delivery test.
 - Candidate B remains preferred but not production-approved. No production URL changed. Overall website readiness remains **66%**. See [Stage 62 report](docs/stage-62-rio-responsive-preview-route-test.md).
+
+
+### Stage 63 — Alternate Rio panorama acquisition and visual screening
+- Candidate C: Wilfredor's [Panoramic view of Rio de Janeiro](https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Rio_de_Janeiro.jpg), 13,526 × 5,520 px, CC0 1.0; opened 3,840 px preview. Broad coastal city/bay panorama; very wide aspect ratio creates mobile crop risk.
+- Candidate D: Wilfredor's [Panoramic view at dusk from Sugarloaf Mountain](https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Rio_de_Janeiro_at_dusk_from_Sugarloaf_Mountain,_Brazil.jpg), 11,687 × 5,050 px, CC0 1.0; opened 3,840 px preview. Strong dusk mountain/bay scene, but dark lower half is a contrast concern.
+- Candidate C preferred for further crop work; D secondary. Preview links worked in the web image viewer, but local download and direct upload routes failed due to runtime DNS/network access. No local image or browser crop test. No production change. Overall website readiness remains **66%**. See [Stage 63 report](docs/stage-63-rio-alternate-panorama-acquisition.md).
