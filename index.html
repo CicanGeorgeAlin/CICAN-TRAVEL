@@ -25,7 +25,7 @@
 <body>
   <header class="site-header">
     <a class="brand" href="./" aria-label="CICAN TRAVEL home">CICAN <span>TRAVEL</span></a>
-    <button class="menu-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+    <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-nav">Menu</button>
     <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
       <a href="destinations/">Destinations</a><a href="#partner-experiences">Experiences</a><a href="#partner-stays">Stays</a><a href="#journal">Travel guides</a>
     </nav>
@@ -46,7 +46,7 @@
             <input id="destination" name="destination" type="search" placeholder="Search a city, country or region" autocomplete="off">
             <button type="submit">Explore <span aria-hidden="true">→</span></button>
           </div>
-          <p class="search-feedback" id="search-feedback" aria-live="polite"></p>
+          <p class="search-feedback" id="search-feedback" role="status" aria-live="polite" aria-atomic="true"></p>
         </form>
         <div class="hero-foot"><span>CURIOUS BY NATURE</span><span>WORLDWIDE DISCOVERY · CICAN</span></div>
       </div>
