@@ -34,4 +34,4 @@ Affiliate links will only be added after the exact tracking URL and the applicab
 
 ## Status
 
-Stage 1: worldwide homepage and static front-end foundation created. Stage 2: worldwide destination directory, regional filters, destination search handoff and 12 destination page foundations created. These are starter pages, not fully researched travel guides. Partner tracking links, verified destination content, legal pages, analytics, sitemap and GitHub Pages publishing remain to be completed and verified.
+Stage 1: worldwide homepage and static front-end foundation created. Stage 2: worldwide destination directory, regional filters, destination search handoff and 12 destination page foundations created. Stage 3: Dublin upgraded to a researched editorial guide with city highlights, neighbourhood orientation, transport guidance, practical planning notes, a two-day itinerary and links to official visitor sources. Other destination pages remain foundations. Partner tracking links, verified destination content, legal pages, analytics, sitemap and GitHub Pages publishing remain to be completed and verified.
