@@ -63,3 +63,14 @@ This was a source-level inventory. It did not fetch or visually inspect the remo
 - Required before commercial launch: identify and record the original source page and photographer, retain the applicable licence/permission evidence, add any required credit/links, or replace it with a documented rights-cleared image.
 
 See `docs/stage-39-dublin-image-rights-audit.md`. This remains a source inventory and provenance follow-up, not a rights clearance.
+
+
+## Stage 40 — Destination-wide visual asset and provenance follow-up (29 December 2026)
+
+- Inspected all 12 destination guide HTML pages and the shared city-guide CSS. No inline HTML `<img>` elements were found in any destination guide.
+- Found eight non-Dublin destination hero backgrounds in `assets/css/city-guides.css`: Tokyo, New York City, Mexico City, Sydney, Queenstown, Rio de Janeiro, Cape Town and Marrakech. Together with Dublin's separately defined hero background, the destination guide set has nine CSS hero image references.
+- Bangkok, Paris and Rome have hero class names in HTML but no matching hero-image background rules in the inspected shared city-guide CSS; no hero asset is recorded for them.
+- For all eight non-Dublin image URLs, the original photo page, photographer and project-specific licence/permission evidence are absent from the repository. **Rights unverified; destination-image accuracy not visually checked.**
+- No new asset is marked cleared. No image was replaced without provenance evidence.
+
+See `docs/stage-40-destination-image-audit.md`. This remains a source inventory, not a rights clearance.
