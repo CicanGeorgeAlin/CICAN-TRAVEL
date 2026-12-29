@@ -80,3 +80,13 @@
 - Source preview visibly shows Botafogo shoreline, bay/boats, urban foreground and Sugarloaf Mountain. Landscape 3:2 format is promising for the existing wide hero, but actual website desktop/mobile crop has not been tested.
 - CC BY-SA requires appropriate attribution, licence link and change indication; adaptations must remain under the same or compatible licence. Licence compliance must be assessed before use.
 - **Not production-approved.** Existing Rio CSS unchanged; no live credit added. See `docs/stage-54-wikimedia-rio-image-review.md`. Overall website readiness remains **66%**.
+
+
+## Stage 55 — Rio Commons hero crop assessment (29 December 2026)
+
+- Reopened the Commons file page and followed the original-file link. The image rendered successfully in the web inspection view; it clearly shows Botafogo Bay/beach, the city foreground, boats and Sugarloaf Mountain.
+- Source: [Donatas Dabravolskas — Botafogo Beach Aerial View and Sugarloaf Mountain](https://commons.wikimedia.org/wiki/File:Botafogo_Beach_Aerial_View_and_Sugarloaf_Mountain.jpg), 3,709 × 2,473 px, CC BY-SA 4.0.
+- The 3:2 landscape image is a plausible desktop hero source. A 16:9 crop should retain the broad bay and mountain, but the mountain peak is relatively high in frame and the actual CSS crop has not been rendered/tested.
+- A narrow mobile cover crop will discard substantial left/right context. The focal result and overlay contrast remain unverified at actual viewport sizes. Container download failed, so no local responsive crop preview was created.
+- CC BY-SA 4.0 credit, licence-link, change-indication and share-alike requirements remain an unresolved project approval gate. No production CSS URL or live attribution changed. Existing Rio hero unchanged.
+- **Decision:** source and subject visually verified; desktop crop plausible but untested; mobile crop and licence compliance not approved. See `docs/stage-55-rio-commons-hero-crop-assessment.md`. Overall website readiness remains **66%**.
