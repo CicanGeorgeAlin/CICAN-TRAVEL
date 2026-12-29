@@ -98,3 +98,10 @@
 - Candidate A: Wilfredor's *Misty bay with the Sugarloaf at dawn*, 2,500 × 1,667 px; atmospheric but subdued and with less city context.
 - Candidate B: Wilfredor's *Rio skyline and Cristo Redentor from Sugarloaf Mountain*, 8,025 × 4,834 px; the preview shows a broad city/bay panorama and is the preferred next crop-test candidate.
 - Both source pages identify own work and CC0 1.0. No local original file, browser crop or production change yet. Neither candidate is approved for production. Overall website readiness remains **66%**. See [Stage 60 report](docs/stage-60-rio-alternative-cc0-visual-review.md).
+
+
+### Stage 61 — Rio Candidate B high-resolution preview
+- Reopened Wilfredor's Commons file page: own work, 3 June 2023, 8,025 × 4,834 px original, CC0 1.0, Featured Picture and Quality image classifications.
+- Opened its 3,840 × 2,313 px preview. The wide panorama includes Christ the Redeemer on the upper-left ridge, sunset, city, bay, boats and forested foreground.
+- Original and preview download routes failed; no local image bytes or rendered desktop/mobile crop screenshots. Rechecked actual content-driven Rio hero CSS (desktop 105px 10vw 90px padding; mobile 80px 7vw 65px); no fixed aspect ratio.
+- Candidate B remains preferred but is not production-approved. Existing image URL unchanged. Overall website readiness remains **66%**. See [Stage 61 report](docs/stage-61-rio-candidate-b-high-resolution-preview.md).
