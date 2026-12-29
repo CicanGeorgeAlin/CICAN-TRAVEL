@@ -116,3 +116,12 @@
 - Secondary candidate: Luis Rizo, [Botafogo180o M.jpg](https://commons.wikimedia.org/wiki/File:Botafogo180o_M.jpg), 2,451 × 637 px, public domain dedication by the author. Preview visually confirms Botafogo beach, bay, boats, city and Sugarloaf. The very wide, shallow format and 637 px height limit mobile and crop flexibility.
 - Candidate A is preferred for the next preview test, but neither candidate is production-approved. The original Candidate A file has not been downloaded and desktop/mobile CSS crops have not been rendered. No production CSS URL or attribution changed.
 - Existing Rio hero unchanged. Overall website readiness remains **66%**. See `docs/stage-58-rio-cc0-alternative-research.md`.
+
+
+## Stage 59 — Rio CC0 original retrieval and crop feasibility test (29 December 2026)
+
+- Reopened the Wilfredor Commons file page. It records own work, 3 June 2023, original 7,482 × 4,629 px JPEG, and CC0 1.0; the page identifies it as a Quality image.
+- Tried the exact original upload URL and 3,840 px thumbnail URL using the available download route. Both failed; no local image bytes or responsive crop screenshots were obtained.
+- Rechecked the actual Rio guide and CSS. Its hero is content-driven, not a fixed 16:9 frame; mobile reduces vertical padding but does not define a separate image focal point.
+- Mathematical illustration only: source ratio is about 1.616:1; a hypothetical 16:9 cover frame crops about 9% of source height in total, while a hypothetical 4:5 frame displays about 49.5% of source width. These are not measurements of the rendered site.
+- Candidate remains promising but **not production-approved**: desktop crop plausible, mobile side-context loss risk, no browser preview. Existing Rio hero unchanged; no production URL changed. Overall website readiness remains **66%**. See `docs/stage-59-rio-cc0-retrieval-crop-feasibility.md`.
