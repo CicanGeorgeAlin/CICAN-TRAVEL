@@ -194,3 +194,12 @@ Stage 13: Added canonical URL, Open Graph title/description/site metadata and Tw
 - EPIC's official page continues to show differing general and FAQ last-entry statements; the guide directs visitors to confirm the exact ticket slot.
 - Added docs/stage-37-dublin-booking-link-audit.md and updated the Dublin review and freshness register. Dublin remains **partially reviewed**.
 - Estimated overall website completion: **63%**. This is a project-readiness estimate, not a measured score or a production-readiness claim.
+
+
+### Stage 38 — Dublin visitor experience, itinerary consistency and final content audit
+- Reworked the two-day itinerary as a flexible plan rather than a timed checklist; added explicit time buffers for queues, meals, walking and transfers.
+- Clarified Day 1 to choose one cathedral and treat a Storehouse/distillery visit as an optional timed-entry addition.
+- Reworked Day 2 into a choice between a city-neighbourhood day and a substantial Howth coastal excursion; explicitly warns against squeezing both into one afternoon and reminds visitors to check the return service.
+- Rechecked consistency of Trinity Long Room redevelopment, seasonal Trinity/Dublin Castle notices, EPIC last-entry ambiguity, Howth route references, accessibility qualifications and Leap Visitor Card exclusions.
+- Added docs/stage-38-dublin-itinerary-content-audit.md and updated the Dublin review and freshness register. Dublin remains **partially reviewed**; no live timetable, booking, physical-route or device test is claimed.
+- Estimated overall website completion: **64%**. This is a project-readiness estimate, not a measured score or production-readiness claim.
