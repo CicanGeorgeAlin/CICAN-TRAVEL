@@ -212,3 +212,13 @@ Stage 13: Added canonical URL, Open Graph title/description/site metadata and Tw
 - Unsplash's published visual-search and attribution guidance was consulted as a route to further provenance research; it does not establish the rights status of this particular photo.
 - No remote image visual inspection, licence confirmation, browser/device test or legal review was performed. Dublin remains **partially reviewed**.
 - Estimated overall website completion: **65%**. This is a project-readiness estimate, not a measured score or production-readiness claim.
+
+
+### Stage 40 — Destination-wide visual asset and provenance audit
+- Inspected all 12 destination guide HTML pages and shared destination CSS. No inline HTML `<img>` elements were found in the destination guides.
+- Identified eight non-Dublin destination hero image references in `assets/css/city-guides.css`; together with the Dublin hero, nine destination guide hero images are recorded.
+- Bangkok, Paris and Rome contain hero classes but have no matching hero-image background rule in the inspected shared city-guide stylesheet.
+- Recorded the missing original photo pages, photographer details and project-specific licence/permission evidence for the eight non-Dublin images. Rights and image-to-destination accuracy remain **unverified**; no image was marked cleared or replaced.
+- Added `docs/stage-40-destination-image-audit.md` and updated the image register and destination freshness register.
+- No remote image visual inspection, licence confirmation, browser/device or assistive-technology test was performed.
+- Estimated overall website completion: **66%**. This is a project-readiness estimate, not a measured score or production-readiness claim.
