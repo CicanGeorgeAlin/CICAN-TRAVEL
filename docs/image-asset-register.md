@@ -181,3 +181,12 @@
 - Page describes city at dusk, Sugarloaf and bay; camera location -22.951920, -43.209932. Opened 1,280 × 733 px preview; visual shows illuminated Rio cityscape, bay, mountain forms and blue dusk sky.
 - Compared with Candidate C's 2.45:1 ratio, Candidate E is more conventional landscape and more practical for responsive testing. Hypothetical 16:9 cover shows ~98.2% of source width; 4:5 shows ~45.8%. These are not live CSS measurements.
 - Candidate E becomes preferred next crop/delivery test. It is not production-approved: original not downloaded, no responsive browser crops, contrast or delivery test. No production URL changed. Overall website readiness remains **66%**. See `docs/stage-65-rio-dusk-cc0-candidate.md`.
+
+
+## Stage 65 — Less panoramic Rio CC0 candidate screening (29 December 2026)
+
+- Candidate E: [Sugarloaf Mountain above the waterfront](https://commons.wikimedia.org/wiki/File:Sugarloaf_Mountain_above_the_waterfront,_Rio_de_Janeiro,_Brazil.jpg), Wilfredor own work, 11 September 2023, original 8,088 × 5,392 px (3:2), CC0 1.0. Opened 1,280 × 853 px preview: prominent Sugarloaf, forested lower slopes, waterfront buildings and bay. Preferred next hero crop candidate.
+- Candidate F: [Sugarloaf Cable Car](https://commons.wikimedia.org/wiki/File:Sugarloaf_Cable_Car,_Rio_de_Janeiro,_Brazil_24.jpg), Wilfredor own work, 22 June 2024, original 6,174 × 3,798 px, CC0 1.0. Opened 3,840 px preview; close-up cable-car cabin with passengers, better suited to an attraction card than main city hero.
+- Candidate G: [Mountain silhouette at sunset](https://commons.wikimedia.org/wiki/File:Mountain_silhouette_at_sunset_in_Rio_de_Janeiro,_Brazil.jpg), Wilfredor own work, 18 June 2024, original 8,061 × 5,374 px, CC0 1.0. Opened 1,280 px preview; dark foreground and less obvious Rio identity make it secondary.
+- Candidate E is preferred for next crop testing due to 3:2 ratio, daylight, clear Sugarloaf subject and waterfront context. All three source pages identify own work and CC0 1.0; photographer credit remains recommended good practice.
+- No local files or browser crops; no production CSS/image URL changed. Candidate E is not production-approved. Overall website readiness remains **66%**. See `docs/stage-65-less-panoramic-rio-candidate-review.md`.
