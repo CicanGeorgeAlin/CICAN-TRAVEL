@@ -56,3 +56,10 @@
 - Found and visually inspected a Wikimedia Commons photograph by Donatas Dabravolskas showing Botafogo Beach, bay, boats, city and Sugarloaf Mountain. Original file is 3,709 × 2,473 px (landscape).
 - Commons file page records CC BY-SA 4.0. Credit, licence link and change indication are required; adaptations must remain under the same or compatible licence. This needs compatibility review before use.
 - The image is a candidate only: website desktop/mobile crop has not been tested. No production image URL or live attribution changed. Overall website readiness remains **66%**.
+
+
+### Stage 55 — Rio Commons hero crop assessment
+- Reopened the Wikimedia Commons original file and visually confirmed Botafogo Bay, the city foreground and Sugarloaf Mountain.
+- The 3:2 landscape source is plausible for desktop, but the actual 16:9 CSS crop and mobile viewport crop were not rendered. A narrow mobile cover crop will remove substantial side context; overlay contrast remains untested.
+- CC BY-SA 4.0 attribution and share-alike obligations remain an approval gate. No production image URL or live attribution changed; the existing Rio hero remains unchanged.
+- Overall website readiness remains **66%**.
