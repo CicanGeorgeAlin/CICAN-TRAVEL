@@ -132,3 +132,10 @@
 - Opened 1,280 × 733 px preview. It shows illuminated Rio cityscape, bay, mountain forms and blue dusk sky. Page confirms the description, camera location and CC0.
 - Its ~1.745:1 ratio is more practical for responsive testing than Candidate C's 2.45:1 panorama. Illustrative cover calculations: 16:9 retains ~98.2% width; 4:5 retains ~45.8%. Not live CSS measurements.
 - Candidate E is now preferred for the next delivery/crop test, not production-approved. No production URL changed. Overall website readiness remains **66%**. See [Stage 65 report](docs/stage-65-rio-dusk-cc0-candidate.md).
+
+
+### Stage 65 — Less panoramic Rio CC0 candidate screening
+- Candidate E: [Sugarloaf Mountain above the waterfront](https://commons.wikimedia.org/wiki/File:Sugarloaf_Mountain_above_the_waterfront,_Rio_de_Janeiro,_Brazil.jpg), Wilfredor own work, 8,088 × 5,392 px, 3:2, CC0 1.0. Opened 1,280 px preview; prominent Sugarloaf, forested slopes, waterfront and bay. Preferred next hero crop candidate.
+- Candidate F: [Sugarloaf Cable Car](https://commons.wikimedia.org/wiki/File:Sugarloaf_Cable_Car,_Rio_de_Janeiro,_Brazil_24.jpg), 6,174 × 3,798 px, CC0 1.0; close-up cable-car cabin with passengers, better for attraction card than main hero.
+- Candidate G: [Mountain silhouette at sunset](https://commons.wikimedia.org/wiki/File:Mountain_silhouette_at_sunset_in_Rio_de_Janeiro,_Brazil.jpg), 8,061 × 5,374 px, CC0 1.0; dark foreground, secondary only.
+- Candidate E preferred for next crop test. No local files or browser crops; no production URL changed. Overall website readiness remains **66%**. See [Stage 65 report](docs/stage-65-less-panoramic-rio-candidate-review.md).
