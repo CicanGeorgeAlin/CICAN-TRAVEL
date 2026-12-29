@@ -53,3 +53,11 @@
 - Both accessible source pages identify the photographer and Rio/Sugarloaf subject and display the Unsplash License statement. Actual image files could not be opened through the available inspection route, so landscape dimensions, pixels, crop, focal point and third-party elements remain unverified.
 - Neither candidate is approved for production. Existing Rio hero CSS remains unchanged; no live attribution added. See `docs/stage-51-rio-landscape-candidate-research.md`.
 - Overall website readiness remains **66%**.
+
+
+## Stage 52 — Rio landscape candidate image-access attempt (29 December 2026)
+
+- Reopened the Jonathan Borba and Gustavo Sánchez Unsplash source pages. Both still identify their creators and Rio/Sugarloaf subjects and display the Unsplash License statement. Their image links expose CDN IDs `photo-1776722202235-3d5aa98461ba` and `photo-1759968623753-f62b78634503`.
+- Both CDN image requests and both Unsplash download links were inaccessible through the available inspection route; a direct container download attempt also failed. No actual image files were obtained.
+- Actual pixels, intrinsic dimensions, aspect ratios, crop suitability and third-party depicted elements remain unverified. Neither candidate is production-approved. Existing Rio hero unchanged; no live attribution added.
+- See `docs/stage-52-rio-landscape-image-inspection.md`. Overall website readiness remains **66%**.
