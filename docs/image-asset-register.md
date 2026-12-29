@@ -99,3 +99,12 @@
 - Prepared an attribution line for possible future use, but did not publish it: “Botafogo Beach Aerial View and Sugarloaf Mountain” by Donatas Dabravolskas, via Wikimedia Commons, CC BY-SA 4.0; changes must be stated accurately.
 - **Decision:** candidate is not rejected on licence grounds, but is not production-approved. Actual responsive crop, live attribution and treatment of any adaptation remain unresolved. No production CSS URL changed; existing Rio hero remains unchanged.
 - See `docs/stage-56-rio-commons-licence-decision.md`. Overall website readiness remains **66%**.
+
+
+## Stage 57 — Rio Commons larger preview and responsive crop reassessment (29 December 2026)
+
+- Opened the 1,280 × 853 Wikimedia Commons preview and visually confirmed Botafogo Bay, the curved shoreline, boats, city and Sugarloaf Mountain. Commons records the original as 3,709 × 2,473 px by Donatas Dabravolskas, under CC BY-SA 4.0.
+- Located the actual guide at `destinations/rio-de-janeiro/index.html` and rechecked the shared hero CSS. Its content-driven desktop/mobile dimensions mean the 3:2 image will be cropped differently at each viewport.
+- Desktop crop remains plausible but not browser-tested; mobile is likely to lose substantial side context. The 1,280 px preview supports composition review, but no original file was downloaded and no pixel-accurate local crop or browser screenshot was generated.
+- Creator credit, licence link, change indication and any ShareAlike adaptation obligations remain gates. No production CSS URL or live attribution changed. Existing Rio hero unchanged.
+- **Decision:** source/subject visually verified; responsive crop and production licence implementation not approved. Overall website readiness remains **66%**. See `docs/stage-57-rio-commons-responsive-preview-review.md`.
