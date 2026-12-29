@@ -71,3 +71,10 @@
 - Prepared, but did not publish, a creator/source/licence/change attribution line.
 - The image is not rejected on licence grounds, but remains **not production-approved** pending real desktop/mobile crop validation, attribution implementation and review of any adaptation. No production CSS URL changed; existing Rio hero remains unchanged.
 - Overall website readiness remains **66%**. See `docs/stage-56-rio-commons-licence-decision.md`.
+
+
+### Stage 57 — Rio Commons larger preview and responsive crop reassessment
+- Reopened the 1,280 × 853 Commons preview and visually confirmed the Botafogo Bay shoreline, boats, city and Sugarloaf Mountain. The original file is 3,709 × 2,473 px by Donatas Dabravolskas, CC BY-SA 4.0.
+- Located the actual Rio guide and reviewed its content-driven hero layout. The 3:2 source is plausible for desktop, but actual desktop crop is not browser-tested; the narrow mobile layout is likely to lose substantial side context.
+- No local original file or rendered responsive screenshots were produced. Attribution, licence-link, change indication and ShareAlike adaptation review remain open.
+- No production image URL or live credit changed. Existing Rio hero unchanged. Overall website readiness remains **66%**. See [Stage 57 report](docs/stage-57-rio-commons-responsive-preview-review.md).
