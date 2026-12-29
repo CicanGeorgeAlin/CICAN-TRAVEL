@@ -29,3 +29,10 @@
 - Confirmed Stage 49 Pages deployment success (run 52623612000).
 - Reviewed the existing Rio hero CSS: current production image, dark gradient and `center 48%/cover`. The proposed Jonathan Borba candidate is portrait-oriented and shows Sugarloaf Mountain and the waterfront, but is likely to crop heavily in the wide hero.
 - Exact dimensions and actual desktop/mobile crop preview remain unverified. No production image URL or live attribution changed; Rio and the other five candidates remain pending approval. Overall website readiness remains **66%**.
+
+
+### Stage 51 — Rio landscape-oriented hero candidate research
+- Confirmed the Stage 50 README Pages run succeeded (run 52623878187). The Stage 50 image-register and report runs were cancelled by later Pages runs; do not treat those cancelled runs as successful individual deployments.
+- Researched two new Rio Sugarloaf/Guanabara Bay landscape candidate pages: Jonathan Borba and Gustavo Sánchez. Both pages identify the photographer and Rio subject and display the Unsplash License statement.
+- The image CDN files could not be inspected, so actual orientation, dimensions, pixels and responsive crops remain unverified. Both candidates are research leads only, not production-approved.
+- No production CSS URL or live attribution changed. Overall website readiness remains **66%**.
