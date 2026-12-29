@@ -100,3 +100,11 @@ Stage 13: Added canonical URL, Open Graph title/description/site metadata and Tw
 - Identified that the guides do not have a consistent visible content-review date. This source inventory did not verify every external link or re-check every operational fact, fare, route, opening condition or itinerary detail.
 - Added `docs/destination-guide-freshness-register.md` with the per-destination source-link counts, explicit recheck status and an evidence-first editorial review procedure.
 - No guide has been marked freshly reviewed or currently accurate without a completed source-by-source check. A Dublin pilot review is a suitable next editorial milestone.
+
+
+### Stage 27 — Dublin guide evidence review
+- Confirmed the Stage 26 freshness-register deployment completed successfully.
+- Checked selected Dublin visitor and transport claims against official Trinity, Heritage Ireland, Leap Card, TFI and Dublin Airport sources on 29 December 2026.
+- Updated the Dublin guide with current Book of Kells and Dublin Castle closure/reopening notices, clarified Leap Visitor Card coverage/exclusions, and improved airport bus guidance.
+- Added `docs/dublin-guide-review.md` and updated the freshness register to mark Dublin as **partially reviewed**, not fully verified.
+- Attraction access and visitor terms beyond the selected checks, complete transport timetables/fares, itinerary details, all external link availability, browser rendering and device testing remain outstanding.
