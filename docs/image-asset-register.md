@@ -90,3 +90,12 @@
 - A narrow mobile cover crop will discard substantial left/right context. The focal result and overlay contrast remain unverified at actual viewport sizes. Container download failed, so no local responsive crop preview was created.
 - CC BY-SA 4.0 credit, licence-link, change-indication and share-alike requirements remain an unresolved project approval gate. No production CSS URL or live attribution changed. Existing Rio hero unchanged.
 - **Decision:** source and subject visually verified; desktop crop plausible but untested; mobile crop and licence compliance not approved. See `docs/stage-55-rio-commons-hero-crop-assessment.md`. Overall website readiness remains **66%**.
+
+
+## Stage 56 — Rio Commons licence implications and adoption decision (29 December 2026)
+
+- Reopened the exact Commons file page and official Creative Commons BY-SA 4.0 deed/FAQ. Confirmed commercial reuse is permitted with attribution; ShareAlike applies to adaptations, while an unmodified work included in a collection does not automatically relicense the whole collection.
+- Whether a specific crop or presentation is an adaptation depends on copyright law and the facts. Do not assume CSS cover cropping is automatically exempt or automatically an adaptation.
+- Prepared an attribution line for possible future use, but did not publish it: “Botafogo Beach Aerial View and Sugarloaf Mountain” by Donatas Dabravolskas, via Wikimedia Commons, CC BY-SA 4.0; changes must be stated accurately.
+- **Decision:** candidate is not rejected on licence grounds, but is not production-approved. Actual responsive crop, live attribution and treatment of any adaptation remain unresolved. No production CSS URL changed; existing Rio hero remains unchanged.
+- See `docs/stage-56-rio-commons-licence-decision.md`. Overall website readiness remains **66%**.
