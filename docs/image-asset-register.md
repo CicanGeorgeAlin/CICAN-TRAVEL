@@ -134,3 +134,12 @@
 - Candidate B: Wilfredor, [Rio skyline and Cristo Redentor from Sugarloaf Mountain](https://commons.wikimedia.org/wiki/File:Rio_skyline_and_Cristo_Redentor_from_Sugarloaf_Mountain,_Brazil.jpg), 8,025 × 4,834 px. Visually inspected preview shows broad Rio city/bay panorama and strong destination context; preferred for next crop test.
 - Both pages identify the photographer's own work and CC0 1.0. Photographer credit and source link remain recommended good practice. CC0 is not a blanket clearance of all possible third-party rights.
 - Neither image was downloaded locally or tested in a browser against desktop/mobile CSS. No production URL changed. Both remain unapproved. Overall website readiness remains **66%**. See `docs/stage-60-rio-alternative-cc0-visual-review.md`.
+
+
+## Stage 61 — Rio Candidate B high-resolution preview (29 December 2026)
+
+- Reopened [Wilfredor's Rio skyline and Cristo Redentor from Sugarloaf Mountain](https://commons.wikimedia.org/wiki/File:Rio_skyline_and_Cristo_Redentor_from_Sugarloaf_Mountain,_Brazil.jpg). The page confirms own work, 3 June 2023, original 8,025 × 4,834 px, CC0 1.0, Featured Picture and Quality image classifications.
+- Opened the 3,840 × 2,313 px thumbnail in the web image viewer. It shows Christ the Redeemer on the upper-left ridge, sunset near centre, Rio city and bay, boats and forested foreground.
+- Attempted to download the 3,840 px preview; container download failed. Original upload host also inaccessible through web inspection. No local image bytes or browser crop screenshots.
+- Rechecked actual Rio hero: content-driven height with desktop padding 105px 10vw 90px, mobile padding 80px 7vw 65px; no fixed image aspect ratio. Existing background remains old Unsplash with dark left-to-right gradient and `center 48%/cover`.
+- Candidate B is the strongest candidate so far but **not production-approved**: desktop/mobile crops, focal placement, contrast and image delivery remain untested. No production URL changed. Overall website readiness remains **66%**. See `docs/stage-61-rio-candidate-b-high-resolution-preview.md`.
