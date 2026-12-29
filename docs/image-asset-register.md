@@ -143,3 +143,14 @@
 - Attempted to download the 3,840 px preview; container download failed. Original upload host also inaccessible through web inspection. No local image bytes or browser crop screenshots.
 - Rechecked actual Rio hero: content-driven height with desktop padding 105px 10vw 90px, mobile padding 80px 7vw 65px; no fixed image aspect ratio. Existing background remains old Unsplash with dark left-to-right gradient and `center 48%/cover`.
 - Candidate B is the strongest candidate so far but **not production-approved**: desktop/mobile crops, focal placement, contrast and image delivery remain untested. No production URL changed. Overall website readiness remains **66%**. See `docs/stage-61-rio-candidate-b-high-resolution-preview.md`.
+
+
+## Stage 62 — Rio Candidate B delivery and responsive-preview route test (29 December 2026)
+
+- Reopened the exact Commons page. It confirms Wilfredor own work, 3 June 2023, 8,025 × 4,834 px original, CC0 1.0, Featured Picture and Quality image status; 960, 1,280 and 3,840 px previews are listed.
+- Opened both 1,280 px and 3,840 px previews in the web image viewer. Both show the same wide Rio panorama.
+- Direct thumbnail open and container downloads of both sizes failed. No local image bytes obtained.
+- Attempted to open the live Rio guide; the available inspection route returned inaccessible-page error. This does not establish that the site is offline.
+- Rechecked actual hero CSS: content-driven height, desktop padding 105px 10vw 90px, mobile padding 80px 7vw 65px; existing image/gradient/center 48% cover unchanged.
+- Source-level assessment only: desktop panorama is plausible; centred mobile cover may omit either the left ridge/Christ the Redeemer or right bay/city context. Text contrast and real image delivery untested.
+- Candidate B remains preferred research candidate but **not production-approved**. No production URL changed. Overall website readiness remains **66%**. See `docs/stage-62-rio-responsive-preview-route-test.md`.
