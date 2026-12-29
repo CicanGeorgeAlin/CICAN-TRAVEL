@@ -17,3 +17,13 @@
 - Added `docs/stage-47-image-preview-workflow.md` with the six original photo-page links, a repeatable manual review procedure and a per-image evidence template.
 - All six candidates remain **PENDING VISUAL REVIEW**. No production CSS URL or live attribution was changed.
 - Overall website readiness remains **66%**; documenting a workflow does not close the image approval gate.
+
+
+## Stage 48 — Candidate source-page recheck and image-access result (29 December 2026)
+
+- Reopened all six original Unsplash photo pages. Creator names, destination/subject descriptions and page-level Unsplash License statements remain visible on those pages.
+- Followed each page's image link. All six `images.unsplash.com` image files returned inaccessible-image errors through the available inspection route.
+- The metadata recheck supports the candidate page descriptions, but does not establish actual pixel content, crop quality, resolution, third-party depicted-element clearance or project-specific approval.
+- All six candidates remain **PENDING VISUAL REVIEW**. No production CSS URL or live attribution changed.
+- Confirmed Stage 47 Pages deployment success: run 52622392103, commit `c9ac2b7e07155cdcbcf73360ac4b337e4a0f5097`.
+- Overall website readiness remains **66%**. See `docs/stage-48-candidate-image-inspection.md`.
