@@ -108,3 +108,11 @@ Stage 13: Added canonical URL, Open Graph title/description/site metadata and Tw
 - Updated the Dublin guide with current Book of Kells and Dublin Castle closure/reopening notices, clarified Leap Visitor Card coverage/exclusions, and improved airport bus guidance.
 - Added `docs/dublin-guide-review.md` and updated the freshness register to mark Dublin as **partially reviewed**, not fully verified.
 - Attraction access and visitor terms beyond the selected checks, complete transport timetables/fares, itinerary details, all external link availability, browser rendering and device testing remain outstanding.
+
+
+### Stage 28 — Dublin attraction visitor-conditions review
+- Confirmed Stage 27 deployment succeeded before starting this stage.
+- Checked official visitor guidance for Christ Church Cathedral, Saint Patrick's Cathedral, Guinness Storehouse, EPIC, Phoenix Park and the National Gallery of Ireland.
+- Updated the Dublin guide to distinguish visitor access from worship, advise checking variable booking hours, give EPIC's approximate visit duration, and separate Phoenix Park's 24-hour park access from facility hours.
+- Updated `docs/dublin-guide-review.md` and the freshness register. Dublin remains **partially reviewed**, not fully certified.
+- Full itinerary, transport fares/timetables, remaining attraction details, accessibility, live link checks and browser/device testing remain outstanding.
