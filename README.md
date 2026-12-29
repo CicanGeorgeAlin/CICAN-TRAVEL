@@ -78,3 +78,9 @@
 - Located the actual Rio guide and reviewed its content-driven hero layout. The 3:2 source is plausible for desktop, but actual desktop crop is not browser-tested; the narrow mobile layout is likely to lose substantial side context.
 - No local original file or rendered responsive screenshots were produced. Attribution, licence-link, change indication and ShareAlike adaptation review remain open.
 - No production image URL or live credit changed. Existing Rio hero unchanged. Overall website readiness remains **66%**. See [Stage 57 report](docs/stage-57-rio-commons-responsive-preview-review.md).
+
+
+### Stage 58 — Rio alternatives with simpler reuse terms
+- Found and visually inspected a new preferred candidate: Wilfredo Rodríguez, [Sugarloaf Mountain, Rio de Janeiro, Brazil](https://commons.wikimedia.org/wiki/File:Sugarloaf_Mountain,_Rio_de_Janeiro,_Brazil.jpg), original 7,482 × 4,629 px, CC0 1.0. Its 1,280 × 792 preview shows Sugarloaf on the right, with bay and distant city/hills on the left.
+- Also reviewed Luis Rizo's public-domain [Botafogo panorama](https://commons.wikimedia.org/wiki/File:Botafogo180o_M.jpg), 2,451 × 637 px. It depicts the bay, beach, city and Sugarloaf, but its shallow format is less flexible for mobile.
+- Candidate A is preferred for the next preview test, not yet approved for production. Original-file retrieval and real desktop/mobile crop validation remain outstanding. No production CSS or live attribution changed. Overall website readiness remains **66%**. See [Stage 58 report](docs/stage-58-rio-cc0-alternative-research.md).
