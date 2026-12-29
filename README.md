@@ -5,3 +5,9 @@
 - Recorded the six image IDs exposed by the photo pages in `docs/stage-46-actual-image-inspection.md`. No local image files were obtained, so pixels, metadata, resolution, desktop/mobile crops, contrast and depicted third-party elements remain uninspected.
 - No candidate is visually approved, no production CSS URL changed and no new live credit was added. Updated the image asset register and added the Stage 46 report.
 - Overall website readiness remains **66%** because the visual inspection and production image approval gate is unresolved.
+
+
+### Stage 47 — Alternative image-preview and manual review workflow
+- Confirmed the Stage 46 GitHub Pages deployment succeeded (run 52622163238).
+- The six actual candidate image files remained inaccessible through the available inspection/download route. Added a manual review workflow with original photo-page links and a checklist for destination accuracy, licence evidence, sharpness, desktop/mobile crops and third-party elements.
+- All six candidates remain pending visual review. No production image URL or live attribution changed. Overall website readiness remains **66%**.
