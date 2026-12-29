@@ -1,1 +1,37 @@
-# CICAN-TRAVEL
+# CICAN TRAVEL
+
+**See the world differently.**
+
+CICAN TRAVEL is a worldwide travel discovery and planning platform. Its hybrid experience combines destination discovery with original, practical travel guides.
+
+## Platform model
+
+- **Discover:** explore destinations worldwide.
+- **Experiences:** curated activities, tours and attractions, with approved Viator affiliate links when verified.
+- **Stays:** accommodation discovery, with approved Trip.com affiliate links when verified.
+- **Plan:** original destination guides, itineraries and useful visitor information.
+
+CICAN TRAVEL is a discovery and referral platform, not a travel agency or booking engine. Bookings, payments, availability and supplier terms remain with the relevant provider.
+
+## Technical foundation
+
+- Static HTML, CSS and JavaScript.
+- Designed for GitHub Pages.
+- No backend, account system, payment processing or inventory database.
+- Mobile-first, accessible navigation and lightweight interactions.
+
+## Publishing and partner integrity
+
+Affiliate links will only be added after the exact tracking URL and the applicable partner promotional rules have been checked. Affiliate relationships will be disclosed clearly. Do not invent prices, availability, ratings, discounts, commissions or booking status. Do not scrape partner inventory or reuse images/text without permission.
+
+## Project structure
+
+- `index.html` — homepage
+- `assets/css/styles.css` — responsive visual system
+- `assets/js/app.js` — navigation and destination search interaction
+- `destinations/` — future destination pages
+- `guides/` — future editorial guides
+
+## Status
+
+Stage 1: initial worldwide homepage and static front-end foundation created. Partner tracking links, destination content, legal pages, analytics, sitemap and GitHub Pages publishing remain to be completed and verified.
