@@ -140,3 +140,11 @@ Stage 13: Added canonical URL, Open Graph title/description/site metadata and Tw
 - Clarified the seasonal Trinity/Dublin Castle notice expiry and qualified the Dublin Castle itinerary stop so a closed site is not presented as an accessible visit.
 - Rechecked guide structure, IDs and source-link attributes; added the Stage 31 review record and updated the freshness register.
 - Dublin remains **partially reviewed**. This editorial pass is not a complete factual, legal, accessibility or live-link certification; the seasonal notice needs rechecking after its stated period.
+
+
+### Stage 32 — Dublin external-source and link verification
+- Confirmed the Stage 31 GitHub Pages workflow completed successfully before starting this stage.
+- Checked all 28 external-link occurrences across 26 unique URLs in the Dublin guide using the available web-checking environment. No explicit not-found page was observed; the Irish Rail route-timetable URL redirects to its current `/en-ie/` page.
+- Confirmed official source pages are reachable for the linked Dublin attractions, visitor organisations, transport providers and local authorities.
+- Distinguished the 7.8 km Visit Dublin Howth Cliff Path Loop from Fingal County Council’s separately described 6 km Cliff Path map; updated the guide to prevent readers treating the route distances as interchangeable.
+- Added the Stage 32 review record and updated the destination freshness register. Dublin remains **partially reviewed**; link resolution does not certify all factual claims, live operating conditions, booking flows, mobile rendering or accessibility.
