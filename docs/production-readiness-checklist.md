@@ -47,3 +47,12 @@ Status: pre-launch review. This checklist records repository evidence and remain
 ## Launch decision
 
 The source repository and automated GitHub Pages deployment have passed the checks listed above. The website is **not yet certified production-ready**: legal identity/contact details, actual image permissions, external-link validation and live browser/device/accessibility testing remain open. Affiliate monetisation remains intentionally inactive until the activation gate in `docs/affiliate-integration-plan.md` is satisfied.
+
+
+## Stage 35 source-level mobile refinements
+
+- [x] Increased mobile homepage menu, destination region-filter and destination-guide navigation touch targets to at least 44 CSS pixels in height.
+- [x] Added horizontal scroll snapping to mobile destination-guide navigation while preserving touch scrolling.
+- [x] Rechecked all 16 HTML pages for viewport metadata, English document language, exactly one H1, a main landmark, duplicate IDs and broken in-page anchors; all source checks passed.
+- [ ] Live mobile browser and physical-device rendering/interaction remains unverified.
+- [ ] Screen-reader, keyboard-only, network-throttling, image-loading and browser-console tests remain outstanding.
