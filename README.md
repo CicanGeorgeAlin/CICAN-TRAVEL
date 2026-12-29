@@ -105,3 +105,10 @@
 - Opened its 3,840 × 2,313 px preview. The wide panorama includes Christ the Redeemer on the upper-left ridge, sunset, city, bay, boats and forested foreground.
 - Original and preview download routes failed; no local image bytes or rendered desktop/mobile crop screenshots. Rechecked actual content-driven Rio hero CSS (desktop 105px 10vw 90px padding; mobile 80px 7vw 65px); no fixed aspect ratio.
 - Candidate B remains preferred but is not production-approved. Existing image URL unchanged. Overall website readiness remains **66%**. See [Stage 61 report](docs/stage-61-rio-candidate-b-high-resolution-preview.md).
+
+
+### Stage 62 — Rio Candidate B delivery and responsive-preview route test
+- Reopened the Commons page and opened its 1,280 px and 3,840 px previews in the web image viewer. Both show the wide Rio panorama; the page confirms 8,025 × 4,834 px original, Wilfredor own work and CC0 1.0.
+- Direct thumbnail open and both container downloads failed. The live Rio guide also could not be opened through the available inspection route; this does not prove the site is offline.
+- Rechecked actual content-driven hero CSS and mobile padding. Desktop composition remains plausible; centred mobile cover may lose left ridge or right bay/city context. No actual rendered crop, contrast or delivery test.
+- Candidate B remains preferred but not production-approved. No production URL changed. Overall website readiness remains **66%**. See [Stage 62 report](docs/stage-62-rio-responsive-preview-route-test.md).
