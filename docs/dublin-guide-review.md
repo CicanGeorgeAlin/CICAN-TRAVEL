@@ -166,3 +166,8 @@ A successful page open does not prove every embedded asset, booking flow, redire
 ### Remaining limitations
 
 This review is based on official pages checked on 29 December 2026. Opening hours, ticket prices, last admissions, access, service schedules and visitor arrangements can change. EPIC's official page currently contains conflicting last-entry statements, so the guide deliberately avoids repeating a fixed time. No live reservation transaction, on-site visit, real-time transport journey, browser rendering, screen-reader or physical-device test was performed. Dublin remains **partially reviewed**, not fully certified.
+
+
+## Stage 34 — Dublin visitor accessibility and practical journey audit (29 December 2026)
+
+Checked official accessibility information for Trinity / the Book of Kells Experience, Christ Church Cathedral, the National Gallery of Ireland, Saint Patrick’s Cathedral, TFI bus and Luas services, Irish Rail DART/commuter stations, the TFI Journey Planner and wheelchair-accessible taxi information. Updated the Dublin guide with venue-specific access limitations and facilities, public-transport access qualifications, rail assistance notice requirements and a practical accessible journey-planning note. The audit explicitly avoids treating venue access as proof of a continuous accessible route between venues. No on-site measurements, real journey, live lift-status check, live timetable test, screen-reader or physical-device test was performed. Dublin remains **partially reviewed**, not fully certified.
