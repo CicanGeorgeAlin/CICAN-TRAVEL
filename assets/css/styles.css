@@ -13,3 +13,8 @@
   border-radius:2px;
 }
 .menu-toggle{cursor:pointer}
+
+/* Stage 35 — mobile touch-target refinement */
+@media(max-width:760px){
+  .menu-toggle{min-width:64px;min-height:44px;padding:10px 14px;}
+}
