@@ -49,3 +49,17 @@ The image host alone is not proof that each image has been cleared for this proj
 ## Verification limits
 
 This was a source-level inventory. It did not fetch or visually inspect the remote image files, test image response status, verify image-to-destination accuracy, or establish licensing. Live browser rendering and device checks remain outstanding.
+
+
+## Stage 39 — Dublin asset provenance follow-up (29 December 2026)
+
+### Dublin guide asset
+
+- CSS hero background in `assets/css/dublin-guide.css`: `https://images.unsplash.com/photo-1590089415225-401ed6f9db8e?auto=format&fit=crop&w=2200&q=88`.
+- Dublin guide HTML contains no inline `<img>` elements; this is one decorative CSS background image.
+- Exact original photo-page URL, photographer, description, capture context, acquisition date and project-specific licence/permission evidence are not present in the repository.
+- **Rights status: UNVERIFIED.** The CDN host and image ID are not a substitute for the original source page and applicable rights evidence.
+- The photograph has not been visually inspected in this stage, so its depiction of Dublin is also unverified.
+- Required before commercial launch: identify and record the original source page and photographer, retain the applicable licence/permission evidence, add any required credit/links, or replace it with a documented rights-cleared image.
+
+See `docs/stage-39-dublin-image-rights-audit.md`. This remains a source inventory and provenance follow-up, not a rights clearance.
