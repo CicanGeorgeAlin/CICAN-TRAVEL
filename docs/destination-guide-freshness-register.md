@@ -71,3 +71,6 @@ Stage 29 extended the Dublin partial review to TFI fare zones and Leap Card dist
 
 
 Stage 30 expanded Dublin's partial review to six neighbourhood descriptions and the second-day itinerary. Official Visit Dublin, Dublin City Council, The Liberties, Fingal County Council and National Gallery sources were checked. The itinerary now makes Howth a substantial optional excursion and gives the published 7.8 km / approximately two-hour route information with conditions and suitability cautions. Dublin remains partially reviewed; this is not a full factual or live-service certification.
+
+
+Stage 31 performed a whole-page editorial consistency check. It clarified that the Trinity and Dublin Castle seasonal notice is time-limited, qualified the Day 1 castle visit during closures, and reviewed itinerary sequencing and repeated Howth safety advice. This is not a full source-by-source re-verification; Dublin remains partially reviewed.
