@@ -104,3 +104,21 @@ This fourth partial review checked official Visit Dublin, Dublin City Council, T
 ### Remaining limitations
 
 This review does not certify every local business, street-level claim, neighbourhood boundary, event, exhibition, walking route closure, weather condition, or itinerary transfer. It does not test the journey on the day or calculate door-to-door travel times. The Dublin guide remains **partially reviewed**, not fully verified. External link availability, live browser rendering and assistive-technology/device behaviour remain untested.
+
+
+## Stage 31 — Dublin guide consistency and editorial audit (29 December 2026)
+
+A whole-page source review checked the Dublin guide's section structure, dated visitor notice, attraction descriptions, neighbourhood cards, transport advice, two-day itinerary and practical notes for internal consistency.
+
+### Checks and corrections
+
+- Confirmed one H1, one main landmark, the expected guide sections and no duplicate HTML IDs.
+- Checked the dated Trinity and Dublin Castle seasonal notice against the guide's attraction and itinerary wording. Added an explicit statement that the notice is time-limited and must not be treated as standing opening-hours information after early January 2027.
+- Qualified the Day 1 Dublin Castle walk so visitors are not led to assume that the castle buildings or campus are accessible during a closure.
+- Reviewed the two-day plan for overpacked sequencing. Day 2 now clearly offers alternative morning activities and treats Howth as a substantial optional excursion.
+- Compared repeated Howth safety advice across the itinerary and practical notes. Kept the route-specific detail in the itinerary and the general weather/suitability reminder in practical notes.
+- Checked the page's heading/section structure, internal anchors and external-link security attributes at source level.
+
+### Remaining limitations and status
+
+This is an editorial consistency audit, not a fresh source-by-source re-verification of every attraction, neighbourhood, fare, route, timetable, external link or live condition. The 29 December seasonal notice must be revisited after its stated period. No live browser rendering, screen-reader, mobile-device or HTTP link check was performed. Dublin therefore remains **partially reviewed**; it is not being promoted to fully verified.
