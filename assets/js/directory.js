@@ -2,7 +2,7 @@ const grid=document.querySelector("#destination-grid");
 const search=document.querySelector("#directory-search");
 const count=document.querySelector("#result-count");
 const buttons=[...document.querySelectorAll("[data-region]")];
-let region="All";
+let region="All";\nconst initialQuery=new URLSearchParams(location.search).get("q");\nif(initialQuery&&search)search.value=initialQuery;
 const destinations=window.CICAN_DESTINATIONS||[];
 function render(){
  const term=(search?.value||"").trim().toLowerCase();
