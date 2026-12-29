@@ -58,3 +58,11 @@ Stage 13: Added canonical URL, Open Graph title/description/site metadata and Tw
 - Added `docs/production-readiness-checklist.md`, separating repository/deployment checks already evidenced from legal, partner, image-rights, external-link and live browser/device checks still outstanding.
 - The checklist explicitly keeps Viator and Trip.com monetisation inactive until account-specific links, current terms, disclosure and tracking are verified.
 - No live browser, mobile-device or screen-reader test is claimed in this stage.
+
+
+### Stage 22 — External link hygiene audit
+- Reviewed anchor links across all 16 HTML pages at source level.
+- Found no plain-HTTP anchor destinations, placeholder `#`/JavaScript links, or external new-tab links missing `rel="noopener"`.
+- Added `docs/external-link-audit.md` documenting the scope, findings and limits of this check.
+- External URL reachability, redirects, page freshness and third-party image rights remain unverified; this stage does not claim an HTTP availability test.
+- No Viator or Trip.com affiliate tracking links were activated.
