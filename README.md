@@ -17,3 +17,9 @@
 - Reopened all six original Unsplash photo pages and re-confirmed their displayed creator, destination/subject and page-level licence statements.
 - Following each image link again produced inaccessible-image errors. Actual pixels, crop, resolution and depicted third-party elements remain uninspected.
 - All six candidates remain pending visual review. No production image URL or live attribution changed. Stage 47 deployment was confirmed successful (run 52622392103). Overall website readiness remains **66%**.
+
+
+### Stage 49 — Alternative image acquisition and first pixel inspection
+- Retried image and download links for all six candidates. The Rio de Janeiro Unsplash download link returned the actual portrait photograph; its visible subject matches Sugarloaf Mountain and the waterfront city.
+- The portrait format may crop poorly in a wide hero. Dimensions, responsive crop and depicted third-party elements remain to be checked. Rio is conditionally suitable by subject but not production-approved; the other five candidates remain uninspected.
+- No production image URL or live attribution changed. Overall website readiness remains **66%**.
