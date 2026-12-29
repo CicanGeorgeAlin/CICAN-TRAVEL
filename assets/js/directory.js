@@ -13,7 +13,7 @@ function render(){
  count.textContent=`${matches.length} ${matches.length===1?"destination":"destinations"}`;
  if(!matches.length)grid.innerHTML='<p class="empty-state">No destinations match that search. Try another place or region.</p>';
 }
-buttons.forEach(button=>button.addEventListener("click",()=>{region=button.dataset.region;buttons.forEach(b=>b.classList.toggle("active",b===button));render()}));
+buttons.forEach(button=>{\n button.setAttribute("aria-pressed",String(button.dataset.region==="All"));\n button.addEventListener("click",()=>{region=button.dataset.region;buttons.forEach(b=>{const active=b===button;b.classList.toggle("active",active);b.setAttribute("aria-pressed",String(active));});render();});\n});
 search?.addEventListener("input",render);
 const year=document.querySelector("#year");if(year)year.textContent=new Date().getFullYear();
 render();
