@@ -49,3 +49,10 @@
 - Found a strong metadata lead from Jonathan Borba: Rio/Botafogo Bay, 7670 × 5116 pixels (approximately 3:2), with a Free licence label on the Pexels page. Two 4:3 alternatives were also recorded.
 - Pexels' official licence page permits free use and modification subject to restrictions; depicted third-party rights still require review.
 - The preferred image-file URL also remained inaccessible. Actual pixels, crop, sharpness and depicted elements are unverified. No production image URL or live attribution changed. Overall website readiness remains **66%**.
+
+
+### Stage 54 — Wikimedia Commons Rio image retrieval and licence review
+- Retried direct Pexels CDN retrieval for photo 37022041; the image remained inaccessible.
+- Found and visually inspected a Wikimedia Commons photograph by Donatas Dabravolskas showing Botafogo Beach, bay, boats, city and Sugarloaf Mountain. Original file is 3,709 × 2,473 px (landscape).
+- Commons file page records CC BY-SA 4.0. Credit, licence link and change indication are required; adaptations must remain under the same or compatible licence. This needs compatibility review before use.
+- The image is a candidate only: website desktop/mobile crop has not been tested. No production image URL or live attribution changed. Overall website readiness remains **66%**.
