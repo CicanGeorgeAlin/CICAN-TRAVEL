@@ -230,3 +230,12 @@ Stage 13: Added canonical URL, Open Graph title/description/site metadata and Tw
 - Other search hits for Tokyo, New York City and Rio were unrelated third-party uses and did not establish original provenance; no reliable exact-ID record was recovered for Mexico City, Queenstown or Marrakech.
 - Added `docs/stage-41-image-provenance-recovery.md` and updated the image asset register. All eight images remain **rights unverified**; no original Unsplash page was independently confirmed, no project-specific rights evidence was obtained, and no image was visually inspected or replaced.
 - Estimated overall website completion remains **66%**. The research narrowed two leads but did not resolve image rights or visual accuracy, so the percentage is intentionally unchanged. This is a project-readiness estimate, not a measured score or production-readiness claim.
+
+
+## Stage 42 — Cape Town and Sydney source verification (29 December 2026)
+
+- Rechecked the Cape Town exact-ID lead. FitzUniverse and a 2022 image-credit publication both associate `photo-1580060839134-75a5edca2e99` with Tobias Reich and Unsplash page `1GgWbP74phY`; however, the original Unsplash page could not be opened. BackpackerAtlas lists the same ID but says the photographer/source page are not identified. Attribution remains a secondary-source lead, not a confirmed credit.
+- Rechecked Sydney `photo-1506973035872-a4ec16b8e8d9`: CPD Council describes it as Sydney Harbour, while BackpackerAtlas explicitly says the photographer and original source page are unknown. Subject label is secondary-source corroborated; provenance remains unresolved.
+- Reviewed Unsplash's official licence, terms, API documentation, attribution and hotlinking guidance. The licence permits commercial use subject to restrictions; depicted trademarks, recognisable people and copyrighted works may need separate permission. API-specific attribution requirements apply to API use; this repository does not establish that the static image URLs came from the API.
+- Added `docs/stage-42-cape-town-sydney-source-verification.md` and updated the image register. Both images remain **RIGHTS UNVERIFIED**. No live image credit was added, no asset was replaced, and no direct visual, metadata, browser or device test was performed.
+- Estimated overall website completion remains **66%**. Source trails improved, but rights, direct source verification and image suitability remain unresolved. This is a project-readiness estimate, not a measured score or production-readiness claim.
