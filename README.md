@@ -118,3 +118,10 @@
 - Candidate C: Wilfredor's [Panoramic view of Rio de Janeiro](https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Rio_de_Janeiro.jpg), 13,526 × 5,520 px, CC0 1.0; opened 3,840 px preview. Broad coastal city/bay panorama; very wide aspect ratio creates mobile crop risk.
 - Candidate D: Wilfredor's [Panoramic view at dusk from Sugarloaf Mountain](https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Rio_de_Janeiro_at_dusk_from_Sugarloaf_Mountain,_Brazil.jpg), 11,687 × 5,050 px, CC0 1.0; opened 3,840 px preview. Strong dusk mountain/bay scene, but dark lower half is a contrast concern.
 - Candidate C preferred for further crop work; D secondary. Preview links worked in the web image viewer, but local download and direct upload routes failed due to runtime DNS/network access. No local image or browser crop test. No production change. Overall website readiness remains **66%**. See [Stage 63 report](docs/stage-63-rio-alternate-panorama-acquisition.md).
+
+
+### Stage 64 — Rio Candidate C direct preview and crop geometry
+- Opened the 960 px and 1,280 px Commons previews for [Panoramic view of Rio de Janeiro](https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Rio_de_Janeiro.jpg). The preview shows a very wide coastal city panorama with dense urban foreground, a prominent rocky mountain form, bay/water and beach/sea.
+- Source page confirms Wilfredor own work, 22 June 2024, Rio city/bay/Sugarloaf description and CC0 1.0. Note: file-history dimensions 13,526 × 5,520 differ from EXIF metadata section 14,213 × 6,130; actual bytes needed to resolve.
+- Original upload and local thumbnail download failed. Crop calculations on 2.45:1 ratio show hypothetical 16:9 retains ~72.6% width, while 4:5 retains ~32.7%. Not actual site screenshots.
+- Candidate remains research-only; no production URL changed. Overall website readiness remains **66%**. See [Stage 64 report](docs/stage-64-rio-candidate-c-preview-and-crop-geometry.md).
