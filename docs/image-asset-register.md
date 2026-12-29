@@ -71,3 +71,12 @@
 - The preferred candidate's image-file URL remained inaccessible through the available inspection route. Dimensions and aspect ratio are source-page metadata only; no pixel or responsive-crop inspection was completed.
 - Pexels official licence summary allows free use and modification, with restrictions including unaltered resale, implied endorsement and stock-platform redistribution. Depicted third-party rights still require review.
 - No candidate is production-approved. Existing Rio hero unchanged; no live attribution added. See `docs/stage-53-pexels-rio-candidate-review.md`. Overall website readiness remains **66%**.
+
+
+## Stage 54 — Wikimedia Commons Rio image candidate (29 December 2026)
+
+- Pexels 37022041 CDN retry failed; image pixels remain unavailable through the current route.
+- Added a visually inspected alternative: Donatas Dabravolskas, [Botafogo Beach Aerial View and Sugarloaf Mountain](https://commons.wikimedia.org/wiki/File:Botafogo_Beach_Aerial_View_and_Sugarloaf_Mountain.jpg). Commons records original dimensions 3,709 × 2,473 px, own-work source, Rio location and CC BY-SA 4.0 licence.
+- Source preview visibly shows Botafogo shoreline, bay/boats, urban foreground and Sugarloaf Mountain. Landscape 3:2 format is promising for the existing wide hero, but actual website desktop/mobile crop has not been tested.
+- CC BY-SA requires appropriate attribution, licence link and change indication; adaptations must remain under the same or compatible licence. Licence compliance must be assessed before use.
+- **Not production-approved.** Existing Rio CSS unchanged; no live credit added. See `docs/stage-54-wikimedia-rio-image-review.md`. Overall website readiness remains **66%**.
