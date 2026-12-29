@@ -51,3 +51,10 @@ Stage 13: Added canonical URL, Open Graph title/description/site metadata and Tw
 - Confirmed the Stage 19 directory JavaScript correction and README update deployed successfully through GitHub Actions.
 - Audited local HTML links and script/stylesheet references across the homepage, destination directory, all 12 destination guides and both interim legal pages. All 16 pages had zero unresolved local targets against the repository file inventory.
 - This was a repository-source path audit, not a live HTTP status check. External URLs, image availability and rendered browser behaviour remain unverified.
+
+
+### Stage 21 — Production readiness checklist
+- Confirmed the Stage 20 GitHub Pages workflow completed successfully: build, build-status report and deployment jobs all passed for commit `9729b25dd08b0f743ba4f00aa19177082d478a5c`.
+- Added `docs/production-readiness-checklist.md`, separating repository/deployment checks already evidenced from legal, partner, image-rights, external-link and live browser/device checks still outstanding.
+- The checklist explicitly keeps Viator and Trip.com monetisation inactive until account-specific links, current terms, disclosure and tracking are verified.
+- No live browser, mobile-device or screen-reader test is claimed in this stage.
