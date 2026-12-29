@@ -1,0 +1,51 @@
+# Stage 24 — Image and visual-asset register
+
+## Scope
+
+Reviewed all 16 HTML pages and the shared homepage, directory and destination-guide stylesheets on the `main` branch. Also checked the destination catalogue JavaScript for image fields.
+
+## Inventory
+
+The current source contains 15 distinct external image URL references:
+
+### Homepage HTML images (3)
+
+- `https://images.unsplash.com/photo-1516483638261-f4dbaf036963` — descriptive alt text: colourful coastal villages along the Italian Riviera.
+- `https://images.unsplash.com/photo-1530789253388-582c481c54b0` — descriptive alt text: traveller looking across a dramatic mountain landscape.
+- `https://images.unsplash.com/photo-1611892440504-42a792e24d32` — descriptive alt text: welcoming contemporary hotel room.
+
+All three HTML images include `loading="lazy"` and non-empty alt text.
+
+### CSS background images (12)
+
+- `photo-1470770841072-f978cf4d019e` — homepage hero background.
+- `photo-1500530855697-b586d89ba3ee` — homepage discovery background.
+- `photo-1571896349842-33c89424de2d` — homepage stay/feature background.
+- `photo-1542051841857-5f90071e7989` — Tokyo guide hero.
+- `photo-1534430480872-3498386e7856` — New York City guide hero.
+- `photo-1518105779142-d975f22f1b0a` — Bangkok guide hero.
+- `photo-1506973035872-a4ec16b8e8d9` — Sydney guide hero.
+- `photo-1507699622108-4be3abd695ad` — Queenstown guide hero.
+- `photo-1483729558449-99ef09a8c325` — Rio de Janeiro guide hero.
+- `photo-1580060839134-75a5edca2e99` — Cape Town guide hero.
+- `photo-1539020140153-e479b8c22e70` — Marrakech guide hero.
+- `photo-1590089415225-401ed6f9db8e` — Dublin guide hero.
+
+CSS background images are decorative in the current implementation and do not have HTML alt attributes. Their associated page headings and content provide the textual destination context.
+
+## Findings
+
+- All 3 HTML `<img>` elements have non-empty alt text.
+- No missing-alt HTML image was found across the 16 reviewed pages.
+- Destination guide imagery is currently implemented through CSS backgrounds rather than content images.
+- The destination catalogue does not currently store per-destination image URLs.
+- The 15 external image references use the `images.unsplash.com` host.
+- No source file reviewed records the original photographer, original Unsplash photo page, licence evidence, download date, or project-specific permission record for each image.
+
+## Commercial-use gate
+
+The image host alone is not proof that each image has been cleared for this project's intended commercial use. Before monetisation or wider commercial promotion, record the original photo page and applicable licence/permission evidence for every image, confirm any required attribution, and replace any image whose rights cannot be established. Do not treat this register as a legal clearance.
+
+## Verification limits
+
+This was a source-level inventory. It did not fetch or visually inspect the remote image files, test image response status, verify image-to-destination accuracy, or establish licensing. Live browser rendering and device checks remain outstanding.
