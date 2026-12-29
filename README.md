@@ -42,3 +42,10 @@
 - Reopened both shortlisted Unsplash photo pages and confirmed their displayed creators, Rio/Sugarloaf descriptions and page-level Unsplash License statements.
 - Followed both image links and attempted both download links; the image CDN files and downloads were inaccessible. A direct container download attempt also failed. No local image pixels or dimensions could be inspected.
 - Both candidates remain source-page verified but pixel-inspection pending. No production image URL or live attribution changed. Overall website readiness remains **66%**.
+
+
+### Stage 53 — Alternative image-host route: Pexels Rio candidate review
+- Tested Pexels after the shortlisted Unsplash CDN image files remained inaccessible.
+- Found a strong metadata lead from Jonathan Borba: Rio/Botafogo Bay, 7670 × 5116 pixels (approximately 3:2), with a Free licence label on the Pexels page. Two 4:3 alternatives were also recorded.
+- Pexels' official licence page permits free use and modification subject to restrictions; depicted third-party rights still require review.
+- The preferred image-file URL also remained inaccessible. Actual pixels, crop, sharpness and depicted elements are unverified. No production image URL or live attribution changed. Overall website readiness remains **66%**.
