@@ -222,3 +222,11 @@ Stage 13: Added canonical URL, Open Graph title/description/site metadata and Tw
 - Added `docs/stage-40-destination-image-audit.md` and updated the image register and destination freshness register.
 - No remote image visual inspection, licence confirmation, browser/device or assistive-technology test was performed.
 - Estimated overall website completion: **66%**. This is a project-readiness estimate, not a measured score or production-readiness claim.
+
+
+### Stage 41 — External image provenance recovery
+- Confirmed the Stage 40 GitHub Pages deployment workflow completed successfully.
+- Searched for all eight exact non-Dublin Unsplash CDN photo identifiers. Found a Cape Town secondary-source lead naming Tobias Reich and linking an Unsplash photo page; found Sydney exact-ID cross-references, but the available credit register does not identify the photographer or original source page.
+- Other search hits for Tokyo, New York City and Rio were unrelated third-party uses and did not establish original provenance; no reliable exact-ID record was recovered for Mexico City, Queenstown or Marrakech.
+- Added `docs/stage-41-image-provenance-recovery.md` and updated the image asset register. All eight images remain **rights unverified**; no original Unsplash page was independently confirmed, no project-specific rights evidence was obtained, and no image was visually inspected or replaced.
+- Estimated overall website completion remains **66%**. The research narrowed two leads but did not resolve image rights or visual accuracy, so the percentage is intentionally unchanged. This is a project-readiness estimate, not a measured score or production-readiness claim.
