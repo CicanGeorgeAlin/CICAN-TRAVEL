@@ -27,7 +27,7 @@ This register records the current maintenance gap in the 12 destination guides. 
 | Queenstown | 13 | Recheck required |
 | Rio de Janeiro | 12 | Recheck required |
 | Cape Town | 11 | Recheck required |
-| Marrakech | 13 | Recheck required |
+| Marrakech | 13 | Partial review — Stage 95 (30 Dec 2026); transport and Jardin Majorelle visitor details checked |
 
 ## Priority for the next editorial review
 
@@ -98,3 +98,14 @@ Stage 39 (29 December 2026): Dublin visual-asset follow-up found one CSS hero ba
 
 
 Stage 40 (29 December 2026): source-audited all 12 destination guide HTML pages and shared destination CSS. No inline HTML images were found. Eight non-Dublin destination hero background images are defined in the shared city-guide stylesheet, in addition to the Dublin hero recorded at Stage 39. The original source pages, photographer identities and applicable project-specific rights evidence are absent for the eight non-Dublin assets; image-to-destination accuracy was not visually checked. Bangkok, Paris and Rome have hero classes but no matching hero background rules in the inspected stylesheet. No image rights are marked cleared. See `docs/stage-40-destination-image-audit.md`.
+
+
+## Stage 95 — Marrakech partial visitor-information review (30 December 2026)
+
+Checked the official Jardin Majorelle visitor notice and the official Visit Marrakech transport page. The Marrakech guide now records the garden's online-only official ticketing channel, published opening hours and last entry, the garden's stated accessibility information, and the published airport bus 19 timetable/fare and airport taxi fare bands. The 4 MAD ordinary city-bus fare is explicitly distinguished from the 30 MAD airport bus fare.
+
+This is a **partial review**, not a full guide certification. Other monument opening/access claims, all neighbourhood and itinerary claims, complete link/redirect checks, on-device rendering and real-world accessibility remain outstanding. See `docs/stage-95-marrakech-visitor-information-audit.md`.
+
+## Next review
+
+Stage 96 should continue with Sydney, using the same evidence-first sequence: official attraction access and booking, transit/payment and airport connections, safety/seasonal conditions, itinerary dependencies, then a clearly scoped report. Do not mark the destination fully reviewed merely because one topic has been checked.
