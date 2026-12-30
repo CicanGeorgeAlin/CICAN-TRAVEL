@@ -181,3 +181,10 @@ The repository includes a 16-URL sitemap, a robots.txt sitemap reference and can
 - Updated `destinations/sydney/index.html` with the standard Opera House tour's stair demands and stair-free alternative, the coastal walk's distance/time/terrain/accessibility limitations, Garden entry/hours/accessibility, current published adult Opal caps and airport station access fee plus bus alternatives.
 - Added `docs/stage-96-sydney-visitor-information-audit.md`. This is a focused partial review, not a full Sydney guide certification or browser/device test.
 - Overall website readiness remains **67%**; legal/commercial, image-rights, complete destination verification, Search Console and browser/device gates remain open.
+
+
+### Stage 97 — Queenstown visitor-information audit
+- Checked official Orbus fares/payment, Queenstown Airport public bus information, DOC Ben Lomond track guidance, Skyline redevelopment updates and Queenstown Lakes District Council winter road advice.
+- Updated `destinations/queenstown/index.html` with current published adult bus fares and accepted payment methods, airport bus fare/payment rules, Ben Lomond distance/duration/elevation and winter equipment warnings, Skyline upper-terminal redevelopment context, and winter road-safety advice.
+- Added `docs/stage-97-queenstown-visitor-information-audit.md`. This is a focused partial review, not a full Queenstown guide certification or browser/device test.
+- Overall website readiness remains **67%**; legal/commercial, image-rights, complete destination verification, Search Console and browser/device gates remain open.
