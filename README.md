@@ -202,3 +202,10 @@ The repository includes a 16-URL sitemap, a robots.txt sitemap reference and can
 - Updated `destinations/cape-town/index.html` with current published Cableway online adult fare and weather caveat, Robben Island non-South African ticket prices/seasonal departures/duration/early arrival, MyCiTi MyConnect payment requirements, airport authorised transport advice and specific beach/rip-current/hiking safety guidance.
 - Added `docs/stage-99-cape-town-visitor-information-audit.md`. This is a focused partial review, not a full Cape Town guide certification or browser/device test.
 - Overall website readiness remains **67%**; legal/commercial, image-rights, complete destination verification, Search Console and browser/device gates remain open.
+
+
+### Stage 100 — Paris visitor-information audit
+- Checked official Eiffel Tower date-specific ticket prices/access, Louvre opening/admission rules, Musée d'Orsay visitor arrangements, Île-de-France 2026/2027 transport fares and the dedicated CDG/Orly airport rail ticket.
+- Updated `destinations/paris/index.html` with the Eiffel Tower's 11 January 2027 fare-change warning and access caveat, Louvre EEA/non-EEA admission and booking guidance, Musée d'Orsay renovation/opening reminder, 2026/2027 Metro-Train-RER fare distinction, and €14 airport rail ticket scope.
+- Added `docs/stage-100-paris-visitor-information-audit.md`. This is a focused partial review, not a full Paris guide certification or browser/device test.
+- Overall website readiness remains **67%**; legal/commercial, image-rights, complete destination verification, Search Console and browser/device gates remain open.
