@@ -18,7 +18,7 @@ This register records the current maintenance gap in the 12 destination guides. 
 |---|---:|---|
 | Dublin | 28* | Partial review — see Stages 27–30 records |
 | Paris | 12 | Partial review — Stage 100 (30 Dec 2026); Eiffel Tower date-specific fares/access, Louvre admission/hours, Musée d'Orsay visitor notice, 2026/27 transit fares and CDG/Orly airport rail ticket checked |
-| Rome | 13 | Recheck required |
+| Rome | 13 | Partial review — Stage 101 (30 Dec 2026); Colosseum entry/fare/hours, Vatican Museums schedule/fare change, Trevi Fountain access fee, ATAC BIT/Tap & Go and airport connections checked |
 | Tokyo | 14 | Recheck required |
 | Bangkok | 13 | Recheck required |
 | New York City | 13 | Recheck required |
@@ -164,3 +164,10 @@ Paris remains **partially reviewed**. Notre-Dame/Sainte-Chapelle access, Montmar
 ## Next review
 
 Stage 101: Rome. Prioritise official attraction operating/access information and booking, public transport fares/payment and airport connections, visitor safety, accessibility and itinerary claims. Do not mark the guide fully reviewed until the wider checks are complete.
+
+
+### Stage 101 — Rome visitor-information audit
+- Checked official Colosseum Archaeological Park ticketing/hours, Vatican Museums hours/closure calendar/fares, Trevi Fountain visitor access, ATAC BIT and Tap & Go rules, Trenitalia Leonardo Express and Aeroporti di Roma airport guidance.
+- Updated `destinations/rome/index.html` with Colosseum timed-entry and seasonal-hour details, the Trevi Fountain non-resident basin fee, Vatican Museums' 2027 ticket-price change and closure guidance, urban contactless transport rules, and Fiumicino/Ciampino transfer distinctions.
+- Added `docs/stage-101-rome-visitor-information-audit.md`. This is a focused partial review, not full Rome guide certification or browser/device testing.
+- Overall website readiness remains **67%**; legal/commercial, image-rights, complete destination verification, Search Console and browser/device gates remain open.
