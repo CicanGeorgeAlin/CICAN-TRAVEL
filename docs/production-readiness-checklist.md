@@ -110,3 +110,15 @@ See `docs/google-search-console-readiness.md` for the submission gate and post-s
 - [ ] Add automated JS syntax and route/link checks to a repeatable validation workflow; manually inspect the homepage search's region/country matching behaviour and test edge cases.
 
 Stage 71 is a source-level audit only. No production code was changed. The next milestone is a repeatable automated validation pass (JavaScript syntax, catalogue-to-folder route consistency and internal-link resolution), followed by browser/device smoke tests when a reliable live-browser path is available.
+
+
+## Stage 72 automated source validation — 30 December 2026
+
+- [x] Parsed the three shared JavaScript files (`app.js`, `destinations.js`, `directory.js`) with a JavaScript engine; all three passed syntax validation.
+- [x] Compared all 12 destination catalogue slugs with the repository tree; every slug is unique and has a matching `destinations/<slug>/index.html` guide.
+- [x] Resolved every local `href` and `src` reference across all 16 HTML pages against the repository tree, including relative parent paths and directory index routes; zero unresolved local references.
+- [x] Confirmed 12 destination guide folders and 16 HTML pages in the checked repository tree.
+- [ ] This source validation does not test browser behaviour, runtime console errors, remote links, remote image loading, visual layout or assistive technology.
+- [ ] Convert these checks into a committed repeatable CI validation script/workflow in a later stage so future changes are checked automatically on every relevant push.
+
+Stage 72 completed as a source-validation pass. No production application code was changed.
