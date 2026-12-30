@@ -19,7 +19,7 @@ This register records the current maintenance gap in the 12 destination guides. 
 | Dublin | 28* | Partial review — see Stages 27–30 records |
 | Paris | 12 | Partial review — Stage 100 (30 Dec 2026); Eiffel Tower date-specific fares/access, Louvre admission/hours, Musée d'Orsay visitor notice, 2026/27 transit fares and CDG/Orly airport rail ticket checked |
 | Rome | 13 | Partial review — Stage 101 (30 Dec 2026); Colosseum entry/fare/hours, Vatican Museums schedule/fare change, Trevi Fountain access fee, ATAC BIT/Tap & Go and airport connections checked |
-| Tokyo | 14 | Recheck required |
+| Tokyo | 14 | Partial review — Stage 102 (30 Dec 2026); Tokyo National Museum admission/hours/holiday closure, Meiji Jingu seasonal opening, Tokyo Subway Ticket coverage/prices and IC/contactless payment exclusions checked |
 | Bangkok | 13 | Recheck required |
 | New York City | 13 | Recheck required |
 | Mexico City | 11 | Recheck required |
@@ -171,3 +171,14 @@ Stage 101: Rome. Prioritise official attraction operating/access information and
 - Updated `destinations/rome/index.html` with Colosseum timed-entry and seasonal-hour details, the Trevi Fountain non-resident basin fee, Vatican Museums' 2027 ticket-price change and closure guidance, urban contactless transport rules, and Fiumicino/Ciampino transfer distinctions.
 - Added `docs/stage-101-rome-visitor-information-audit.md`. This is a focused partial review, not full Rome guide certification or browser/device testing.
 - Overall website readiness remains **67%**; legal/commercial, image-rights, complete destination verification, Search Console and browser/device gates remain open.
+
+
+## Stage 102 — Tokyo partial visitor-information review (30 December 2026)
+
+Checked official Tokyo National Museum hours/admission/closure notices, Meiji Jingu opening information, Tokyo Metropolitan Bureau of Transportation ticket details, GO TOKYO subway/IC-card guidance and GO TOKYO airport overview. The guide now distinguishes Tokyo National Museum's standard and selected late hours, last admission, adult collection ticket and year-end/1 January 2027 schedule; records Meiji Jingu's free sunrise-to-sunset main grounds with seasonal hours; states Tokyo Subway Ticket prices and Metro/Toei-only coverage; and explains that contactless bank-card travel is not supported on every rail operator. A broad Tokyo Skytree last-entry claim was removed in favour of checking each venue's own date-specific conditions.
+
+Tokyo remains **partially reviewed**. Airport route/fare details, Tokyo Skytree current ticketing, Senso-ji and other attraction conditions, accessibility, itinerary timing, full external-link checks and live/browser/device testing remain outstanding. See `docs/stage-102-tokyo-visitor-information-audit.md`.
+
+## Next review
+
+Stage 103: Bangkok. Prioritise official attraction operating/access information, transit fares/payment, airport connections, heat/monsoon and visitor-safety guidance, and date-specific booking requirements. Do not mark the guide fully reviewed until wider checks are complete.
