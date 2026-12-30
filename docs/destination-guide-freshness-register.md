@@ -17,7 +17,7 @@ This register records the current maintenance gap in the 12 destination guides. 
 | Destination | Official source links present | Freshness status |
 |---|---:|---|
 | Dublin | 28* | Partial review — see Stages 27–30 records |
-| Paris | 12 | Recheck required |
+| Paris | 12 | Partial review — Stage 100 (30 Dec 2026); Eiffel Tower date-specific fares/access, Louvre admission/hours, Musée d'Orsay visitor notice, 2026/27 transit fares and CDG/Orly airport rail ticket checked |
 | Rome | 13 | Recheck required |
 | Tokyo | 14 | Recheck required |
 | Bangkok | 13 | Recheck required |
@@ -153,3 +153,14 @@ Cape Town remains **partially reviewed**. Kirstenbosch admission/access, V&A fac
 ## Next review
 
 Stage 100: Paris. Prioritise official attraction operating/access information and booking, public transport fares/payment and airport connections, visitor safety, accessibility and itinerary claims. Do not mark the guide fully reviewed until the wider checks are complete.
+
+
+## Stage 100 — Paris partial visitor-information review (30 December 2026)
+
+Checked official Eiffel Tower rates/opening information, Louvre admission and hours, Musée d'Orsay visitor information, Île-de-France Mobilités fare tables and airport ticket guidance, and RATP ticket rules. The guide now warns that Eiffel Tower 2027 rates apply from 11 January 2027; records Louvre EEA/non-EEA rates, opening days/hours and official-ticket warnings; retains the Musée d'Orsay renovation notice and adds its usual Monday closure/Thursday late opening; distinguishes the 2026 €2.55 Metro-Train-RER fare from the 2027 €2.60 fare and the separate bus/tram ticket; and explains the €14 airport rail ticket for CDG/Orly and its validity limits.
+
+Paris remains **partially reviewed**. Notre-Dame/Sainte-Chapelle access, Montmartre access, detailed accessibility across stations and venues, airport bus options, live disruption handling, complete link checks and full itinerary verification remain outstanding. See `docs/stage-100-paris-visitor-information-audit.md`.
+
+## Next review
+
+Stage 101: Rome. Prioritise official attraction operating/access information and booking, public transport fares/payment and airport connections, visitor safety, accessibility and itinerary claims. Do not mark the guide fully reviewed until the wider checks are complete.
