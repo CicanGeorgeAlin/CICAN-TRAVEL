@@ -133,3 +133,16 @@ Stage 72 completed as a source-validation pass. No production application code w
 - [ ] Browser/device, external-link, image-rights, destination freshness, legal/privacy and live Google Search Console checks remain outstanding.
 
 Stage 73 adds repeatable validation infrastructure; it does not itself prove the script has passed on GitHub Actions or validate browser behaviour.
+
+
+## Stage 74 GitHub Actions validation verification — 30 December 2026
+
+- [x] Confirmed the new `Site validation` workflow triggered on push.
+- [x] First run `52691889193` failed at the validation-script step because the destination-folder regular expression was over-escaped. The job log identified the exact syntax error.
+- [x] Corrected the validation script in commit `cd3229dc6ffd27f3d0b5f4e76c929b9e79b84e42`.
+- [x] Follow-up run `52691939080` completed with conclusion `success`; all job steps succeeded.
+- [x] Job log confirms: three JavaScript files passed syntax checks; 16 HTML pages were found; 12 unique destination slugs matched 12 guide folders; 158 local HTML `href`/`src` references resolved; final validation message reported all source checks passed.
+- [ ] This automated source test does not check remote URLs, CSS/image rendering, runtime interactions, browser console/network errors, keyboard/screen-reader behaviour or live-host responses.
+- [ ] Repeat validation after future structural changes and add browser/runtime tests when a reliable browser test environment is available.
+
+Stage 74 is complete: the repeatable GitHub Actions validation workflow has passed its corrected run. This does not change the overall website readiness estimate by itself; live browser/device and content/compliance work remains outstanding.
