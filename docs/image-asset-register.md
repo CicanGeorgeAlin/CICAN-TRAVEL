@@ -190,3 +190,13 @@
 - Candidate G: [Mountain silhouette at sunset](https://commons.wikimedia.org/wiki/File:Mountain_silhouette_at_sunset_in_Rio_de_Janeiro,_Brazil.jpg), Wilfredor own work, 18 June 2024, original 8,061 × 5,374 px, CC0 1.0. Opened 1,280 px preview; dark foreground and less obvious Rio identity make it secondary.
 - Candidate E is preferred for next crop testing due to 3:2 ratio, daylight, clear Sugarloaf subject and waterfront context. All three source pages identify own work and CC0 1.0; photographer credit remains recommended good practice.
 - No local files or browser crops; no production CSS/image URL changed. Candidate E is not production-approved. Overall website readiness remains **66%**. See `docs/stage-65-less-panoramic-rio-candidate-review.md`.
+
+
+## Stage 66 — Rio Candidate E high-resolution preview and responsive crop assessment (30 December 2026)
+
+- Reopened [Sugarloaf Mountain above the waterfront](https://commons.wikimedia.org/wiki/File:Sugarloaf_Mountain_above_the_waterfront,_Rio_de_Janeiro,_Brazil.jpg). Current page confirms Wilfredor own work, 11 September 2023, original 8,088 × 5,392 px (25.63 MB), CC0 1.0; file metadata and structured data repeat 3:2 dimensions.
+- Opened the 3,840 × 2,560 px and 1,280 × 853 px previews. Both show central dominant Sugarloaf, summit cable station/cables, forested slopes, waterfront buildings, shoreline and bay water.
+- Container download of 1,280 px preview failed; no local image bytes or browser screenshots.
+- Source ratio 1.5:1: hypothetical 16:9 cover crops ~15.6% of source height in total; hypothetical 4:5 cover crops ~40% of source width. Main central mountain should remain in a centred mobile crop, but side waterfront context will be reduced. These are geometry calculations, not live render measurements.
+- Actual Rio hero CSS rechecked: content-driven height, desktop padding 105px 10vw 90px, mobile 80px 7vw 65px; current image and dark gradient remain unchanged.
+- Candidate E is the strongest candidate so far and is approved for a controlled non-production implementation preview only, **not production**. Need actual browser screenshots, asset delivery and contrast checks. Overall website readiness remains **66%**. See `docs/stage-66-rio-candidate-e-high-resolution-crop-review.md`.
