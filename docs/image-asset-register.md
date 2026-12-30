@@ -208,3 +208,23 @@
 - Connected-tool inventory did not expose a suitable browser renderer or screenshot tool. No local image bytes, desktop/mobile browser screenshots or live crop/contrast measurements were produced.
 - No unrendered HTML fixture was presented as a tested preview: it would not verify actual image delivery, CSS crop, text placement or contrast.
 - Candidate E remains the preferred research candidate but is **not production-approved**. Existing production image URL and CSS remain unchanged. Overall website readiness remains **66%**. See `docs/stage-67-rio-preview-route-reproducibility-check.md`.
+
+
+## Stage 68 — Production hero-image provenance inventory (30 December 2026)
+
+- Re-read the current production CSS rules in `assets/css/dublin-guide.css` and `assets/css/city-guides.css`. The nine destination hero backgrounds currently use these Unsplash CDN photo IDs:
+  - Dublin: `photo-1590089415225-401ed6f9db8e`
+  - Tokyo: `photo-1542051841857-5f90071e7989`
+  - New York City: `photo-1534430480872-3498386e7856`
+  - Mexico City: `photo-1518105779142-d975f22f1b0a`
+  - Sydney: `photo-1506973035872-a4ec16b8e8d9`
+  - Queenstown: `photo-1507699622108-4be3abd695ad`
+  - Rio de Janeiro: `photo-1483729558449-99ef09a8c325`
+  - Cape Town: `photo-1580060839134-75a5edca2e99`
+  - Marrakech: `photo-1539020140153-e479b8c22e70`
+- Compared those production IDs against this asset register: none of the nine existing production hero entries currently has a recorded matching Unsplash photo-page URL, photographer name/profile, source-page description, or asset-specific review record in this register. This is a documentation/provenance gap; it does not prove that the images are unlicensed or that the source pages do not exist.
+- The previous stages document extensive candidate research for replacement Rio images, but those candidates are not the same asset as the currently deployed Rio hero. Do not transfer their photographer, licence or approval details to the production asset.
+- Unsplash's general licence guidance and API attribution guidance are distinct: this site currently uses direct CDN image URLs in CSS, and no evidence in this audit establishes that it uses the Unsplash API. Do not infer API-specific obligations from the mere use of an Unsplash image URL. The exact source page and applicable terms for each production image still need to be recorded. Unsplash's own guidance explains attribution recommendations and its API-specific link requirements: https://help.unsplash.com/en/articles/2511315-guideline-attribution and https://unsplash.com/documentation.
+- **Decision:** all nine existing hero assets remain **PROVENANCE PENDING**. No CSS URL, live attribution or image selection changed. Paris, Rome and Bangkok remain on gradient-only hero backgrounds as previously recorded; no destination photo was invented or assigned.
+- **Next action:** resolve each exact production photo ID to its original Unsplash photo page, record creator/profile and page description, capture the applicable licence evidence, then separately verify actual image pixels and responsive browser crops. Keep every item pending until those checks are completed.
+- Overall website readiness remains **67%**. This audit improves the evidence register but does not close the visual, rights or browser-QA gates.
