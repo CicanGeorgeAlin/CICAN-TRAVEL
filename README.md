@@ -154,3 +154,12 @@
 - Checked the connected tool inventory: no suitable browser-rendering or screenshot-testing tool was exposed. No local image bytes or rendered desktop/mobile screenshots were obtained.
 - A source-level mockup or crop calculation would not verify real image delivery, responsive crop, text placement or contrast, so no browser-test claim is made.
 - Candidate E remains research-only and **not production-approved**. Existing Rio image URL/CSS remain unchanged. Overall website readiness remains **66%**. See [Stage 67 report](docs/stage-67-rio-preview-route-reproducibility-check.md).
+
+
+### Site-wide audit — 30 December 2026
+- Reviewed all 16 HTML pages, 12 destination routes, shared JavaScript/CSS, legal notices, sitemap/robots and current readiness records.
+- Latest GitHub Pages workflow run `52682152383` for commit `5ebb053bb1c584a593d6a9c9f009d41e60a56332` completed successfully; build, report and deploy jobs all succeeded.
+- Source checks found one H1/main landmark and viewport/canonical metadata on each page, no duplicate IDs or missing in-page fragment targets, and safe `noopener`/`noreferrer` on all inspected new-tab links.
+- Found literal backslash-n text in `assets/css/city-guides.css` and `assets/css/dublin-guide.css`, and no destination-specific hero background rules for Bangkok, Paris or Rome.
+- Live browser/device testing could not be completed because the audit environment could not resolve the GitHub Pages host. This does not prove the site is offline.
+- Revised overall readiness estimate: **64%**. No production code was changed. Full findings and weighted scoring: [Site-wide audit](docs/site-wide-audit-2026-12-30.md).
