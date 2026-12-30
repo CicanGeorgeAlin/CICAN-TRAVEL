@@ -174,3 +174,10 @@ The repository includes a 16-URL sitemap, a robots.txt sitemap reference and can
 - Updated the guide with the garden's online-only official ticketing rule, published opening hours/last entry and stated accessibility information; added current published airport bus 19 and taxi fare/timetable details, distinguishing the airport fare from the ordinary city-bus fare.
 - Added `docs/stage-95-marrakech-visitor-information-audit.md`. This is a focused factual update, not a full destination or live browser/device audit.
 - Overall website readiness remains **67%**; legal, image-rights, Search Console, wider accessibility and browser/device verification gates remain open.
+
+
+### Stage 96 — Sydney visitor-information audit
+- Checked official sources for Sydney Opera House standard/stair-free tours, Bondi–Coogee route conditions, Royal Botanic Garden opening/accessibility, Opal fares/contactless rules and Sydney Airport transport.
+- Updated `destinations/sydney/index.html` with the standard Opera House tour's stair demands and stair-free alternative, the coastal walk's distance/time/terrain/accessibility limitations, Garden entry/hours/accessibility, current published adult Opal caps and airport station access fee plus bus alternatives.
+- Added `docs/stage-96-sydney-visitor-information-audit.md`. This is a focused partial review, not a full Sydney guide certification or browser/device test.
+- Overall website readiness remains **67%**; legal/commercial, image-rights, complete destination verification, Search Console and browser/device gates remain open.
