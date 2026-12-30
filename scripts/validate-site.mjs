@@ -154,6 +154,59 @@ const robotsValid = robotsLines.includes("User-agent: *") &&
 report("robots.txt sitemap reference", robotsValid,
   robotsValid ? "crawl allowance and exact sitemap URL present" : "missing or conflicting crawl/sitemap directives");
 
+
+// Live-host checks run only in the GitHub Actions push workflow, not on pull requests.
+// Retry because the Pages deployment workflow may still be publishing after a push.
+if (process.env.LIVE_SITE_CHECK === "1") {
+  const liveChecks = [
+    {
+      label: "Live homepage",
+      url: siteBase,
+      validate: (body) => /<title[^>]*>\s*[^<]+<\/title>/i.test(body) &&
+        /<h1\b/i.test(body),
+    },
+    {
+      label: "Live sitemap",
+      url: siteBase + "sitemap.xml",
+      validate: (body) => body.includes("<urlset") &&
+        (body.match(/<loc>/g) || []).length === 16,
+    },
+    {
+      label: "Live robots.txt",
+      url: siteBase + "robots.txt",
+      validate: (body) => body.includes("User-agent: *") &&
+        body.includes("Allow: /") &&
+        body.includes("Sitemap: " + siteBase + "sitemap.xml"),
+    },
+  ];
+
+  for (const check of liveChecks) {
+    let passed = false;
+    let detail = "no successful response";
+    for (let attempt = 1; attempt <= 20; attempt++) {
+      try {
+        const response = await fetch(check.url, {
+          redirect: "follow",
+          cache: "no-store",
+          signal: AbortSignal.timeout(15000),
+        });
+        const body = await response.text();
+        detail = "HTTP " + response.status + " at " + response.url;
+        if (response.ok && check.validate(body)) {
+          passed = true;
+          detail += "; expected content found";
+          break;
+        }
+        if (response.ok) detail += "; response content did not match expectations";
+      } catch (error) {
+        detail = error.name + ": " + error.message;
+      }
+      if (attempt < 20) await new Promise((resolve) => setTimeout(resolve, 15000));
+    }
+    report(check.label, passed, detail);
+  }
+}
+
 if (failures.length) {
   console.error("\nValidation failed: " + failures.length + " check(s).");
   process.exitCode = 1;
