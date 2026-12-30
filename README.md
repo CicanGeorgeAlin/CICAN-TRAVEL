@@ -188,3 +188,10 @@ The repository includes a 16-URL sitemap, a robots.txt sitemap reference and can
 - Updated `destinations/queenstown/index.html` with current published adult bus fares and accepted payment methods, airport bus fare/payment rules, Ben Lomond distance/duration/elevation and winter equipment warnings, Skyline upper-terminal redevelopment context, and winter road-safety advice.
 - Added `docs/stage-97-queenstown-visitor-information-audit.md`. This is a focused partial review, not a full Queenstown guide certification or browser/device test.
 - Overall website readiness remains **67%**; legal/commercial, image-rights, complete destination verification, Search Console and browser/device gates remain open.
+
+
+### Stage 98 — Rio de Janeiro visitor-information audit
+- Checked official Corcovado Train ticket/access and works notices, Rio Botanical Garden visiting hours/ticket pricing, MetrôRio fare/contactless payment information and RIOgaleão's metro/BRT transfer guidance.
+- Updated `destinations/rio-de-janeiro/index.html` with the Corcovado Train's published adult ticket and schedule information, escalator replacement/capacity/stair restrictions, Botanical Garden foreign visitor admission and opening hours, MetrôRio fare/contactless payment and Galeão BRT/metro connection details.
+- Added `docs/stage-98-rio-de-janeiro-visitor-information-audit.md`. This is a focused partial review, not a full Rio guide certification or browser/device test.
+- Overall website readiness remains **67%**; legal/commercial, image-rights, complete destination verification, Search Console and browser/device gates remain open.
