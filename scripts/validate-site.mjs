@@ -91,7 +91,7 @@ report("Local HTML href/src references", failures.length === 0,
   localReferenceCount + " references checked across " + htmlFiles.length + " pages");
 
 
-const siteBase = "https://cicangeorgealin.github.io/CICAN-TRAVEL/";
+const siteBase = "https://cicantravel.com/";
 const sitemapPath = path.join(root, "sitemap.xml");
 const robotsPath = path.join(root, "robots.txt");
 const sitemap = await readFile(sitemapPath, "utf8");
