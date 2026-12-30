@@ -24,7 +24,7 @@ This register records the current maintenance gap in the 12 destination guides. 
 | New York City | 13 | Recheck required |
 | Mexico City | 11 | Recheck required |
 | Sydney | 12 | Partial review — Stage 96 (30 Dec 2026); Opera House, coastal walk, Botanic Garden and selected transport details checked |
-| Queenstown | 13 | Recheck required |
+| Queenstown | 13 | Partial review — Stage 97 (30 Dec 2026); Orbus fares, airport bus, Ben Lomond safety, Skyline redevelopment and winter road advice checked |
 | Rio de Janeiro | 12 | Recheck required |
 | Cape Town | 11 | Recheck required |
 | Marrakech | 13 | Partial review — Stage 95 (30 Dec 2026); transport and Jardin Majorelle visitor details checked |
@@ -120,3 +120,14 @@ Sydney remains **partially reviewed**. Other attraction and neighbourhood claims
 ## Next review
 
 Stage 97: Queenstown. Prioritise official attraction and conservation access, transport/payment and airport connections, outdoor/weather safety, route/track conditions, itinerary dependencies and source-link checks. Do not mark the guide fully reviewed until the wider checks are complete.
+
+
+## Stage 97 — Queenstown partial visitor-information review (30 December 2026)
+
+Checked official Orbus fare/payment information, Queenstown Airport public-bus information, Department of Conservation Ben Lomond Track guidance, Skyline Queenstown's redevelopment update and Queenstown Lakes District Council winter road advice. The guide now distinguishes cash and registered Bee Card fares for ordinary and airport bus journeys, warns that bank cards are not accepted as bus fare payment, describes Ben Lomond as an advanced full-day alpine hike with winter equipment requirements, notes Skyline's ongoing upper-terminal redevelopment, and links to current winter road safety guidance.
+
+Queenstown remains **partially reviewed**. Other attraction and neighbourhood claims, complete link checks, all itinerary details, live/browser/device testing and on-site accessibility remain outstanding. See `docs/stage-97-queenstown-visitor-information-audit.md`.
+
+## Next review
+
+Stage 98: Rio de Janeiro. Prioritise official attraction operating/access information, transport and payment methods, airport connections, outdoor and beach safety, visitor requirements and itinerary claims. Do not mark the guide fully reviewed until the wider checks are complete.
