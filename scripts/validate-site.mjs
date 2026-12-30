@@ -217,6 +217,35 @@ if (process.env.LIVE_SITE_CHECK === "1") {
     }
     report(check.label, passed, detail);
   }
+
+  // Check every URL advertised in the sitemap, not just the sitemap file itself.
+  const pageResults = await Promise.all(sitemapUrls.map(async (url) => {
+    let detail = "no successful response";
+    for (let attempt = 1; attempt <= 3; attempt++) {
+      try {
+        const response = await fetch(url, {
+          redirect: "follow",
+          cache: "no-store",
+          signal: AbortSignal.timeout(15000),
+        });
+        const body = await response.text();
+        detail = "HTTP " + response.status + " at " + response.url;
+        if (response.ok && /<title[^>]*>\s*[^<]+<\/title>/i.test(body) && /<h1\b/i.test(body)) {
+          return { url, passed: true, detail: detail + "; title and H1 found" };
+        }
+        if (response.ok) detail += "; expected page title or H1 missing";
+      } catch (error) {
+        detail = error.name + ": " + error.message;
+      }
+      if (attempt < 3) await new Promise((resolve) => setTimeout(resolve, 3000));
+    }
+    return { url, passed: false, detail };
+  }));
+  for (const result of pageResults) {
+    report("Live sitemap page: " + new URL(result.url).pathname, result.passed, result.detail);
+  }
+  report("Live sitemap page coverage", pageResults.every((result) => result.passed),
+    pageResults.filter((result) => result.passed).length + "/" + pageResults.length + " sitemap URLs returned valid HTML");
 }
 
 if (failures.length) {
