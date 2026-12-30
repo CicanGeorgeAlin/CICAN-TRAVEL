@@ -456,3 +456,31 @@ Official evidence reviewed:
 - Tokyo Metro airport ticket information: https://www.tokyometro.jp/en/ticket/airport_bus/index.html
 
 Stage 91 conclusion: Tokyo's guide now explains key museum opening/admission rules, the scope and current published prices of the tourist subway pass, and practical accessibility caveats. This remains a focused verification, not a complete guide audit. No readiness increase is awarded until the changed files pass validation and are confirmed deployed.
+
+
+## Stage 92 — Bangkok visitor-information verification — 30 December 2026
+
+- [x] Reviewed the Bangkok guide's major temple, rail, river-transport and airport-transfer notes against official venue, operator and airport information.
+- [x] Grand Palace and Wat Phra Kaew: confirmed the official visitor page lists foreign admission at ฿500, including Wat Phra Kaew and the Queen Sirikit Museum of Textiles; ticket sales are listed 08:30–15:30. The same official page gives daily visiting hours to 16:30 but also contains a separate notice with an earlier closing time. The guide explicitly flags this inconsistency and directs visitors to the official calendar and same-day access information rather than asserting a single unqualified closing time.
+- [x] Grand Palace dress rules: added a reminder to follow the official restrictions on sleeveless tops, short/torn/tight clothing and other listed unsuitable attire.
+- [x] Wat Pho: confirmed official visitor hours 08:00–19:30 and foreign admission ฿300; added respectful dress and footwear guidance from the temple's visitor plan.
+- [x] Wat Arun: confirmed published daily hours 08:00–18:00 and adult admission ฿200; guide now distinguishes the temple admission from the separate river-crossing ferry.
+- [x] BTS and MRT: clarified that they are separate systems with distinct ticketing and fare rules; guide avoids implying a universal integrated card. Links to official route/fare information and the river operator are provided.
+- [x] Chao Phraya Express Boat: linked the operator's current timetable, published from 23 November 2026, so visitors can check route, operating-day and fare details rather than relying on stale third-party timetables.
+- [x] Suvarnabhumi Airport Rail Link: confirmed the Airport Rail Link station is on Level B1 of the terminal and the airport authority lists operating hours 05:30–24:00. Added these practical details and an official transport link.
+- [x] Accessibility: expanded the caution about uneven temple surfaces, thresholds, steps and variable step-free access; advises checking specific venue entrances, lifts and facilities.
+- [x] Updated the Bangkok guide with these source-grounded visitor and transport details.
+- [ ] This is a focused review, not a complete audit of every Bangkok statement, every attraction closure, all route fares/payment changes, all river piers or all accessibility conditions.
+- [ ] Live deployment and automated validation pending.
+
+Official evidence reviewed:
+- Grand Palace practical information: https://www.royalgrandpalace.th/en/visit/practical-information/
+- Wat Pho visitor plan: https://www.watpho.com/en/contact/plan
+- Wat Pho visitor information: https://www.watpho.com/en/home
+- Wat Arun visitor information: https://www.wat-arun.com/
+- BTS route map and fares: https://www.bts.co.th/eng/routemap.html
+- MRT map: https://metro.bemplc.co.th/MRT-System-Map?lang=en
+- Chao Phraya Express Boat current timetable: https://www.chaophrayaexpressboat.com/chaophrayaexpressboat?lang=en
+- Suvarnabhumi Airport official transport guide: https://suvarnabhumi.airportthai.co.th/service/airport-guide/detail/Transportation_BKK?lang=en
+
+Stage 92 conclusion: Bangkok's guide now gives current official admission and opening information for three major temple sites, flags an inconsistency in the Grand Palace's own published closing information, and improves the precision of rail, river and airport guidance. This remains a focused verification, not a full guide audit. No readiness increase is awarded until the changed files pass validation and are confirmed deployed.
