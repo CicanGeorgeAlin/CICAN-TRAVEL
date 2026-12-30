@@ -25,7 +25,7 @@ This register records the current maintenance gap in the 12 destination guides. 
 | Mexico City | 11 | Recheck required |
 | Sydney | 12 | Partial review — Stage 96 (30 Dec 2026); Opera House, coastal walk, Botanic Garden and selected transport details checked |
 | Queenstown | 13 | Partial review — Stage 97 (30 Dec 2026); Orbus fares, airport bus, Ben Lomond safety, Skyline redevelopment and winter road advice checked |
-| Rio de Janeiro | 12 | Recheck required |
+| Rio de Janeiro | 12 | Partial review — Stage 98 (30 Dec 2026); Corcovado access/works, Botanical Garden tickets/hours, MetrôRio fare/payment and Galeão BRT/metro connection checked |
 | Cape Town | 11 | Recheck required |
 | Marrakech | 13 | Partial review — Stage 95 (30 Dec 2026); transport and Jardin Majorelle visitor details checked |
 
@@ -131,3 +131,14 @@ Queenstown remains **partially reviewed**. Other attraction and neighbourhood cl
 ## Next review
 
 Stage 98: Rio de Janeiro. Prioritise official attraction operating/access information, transport and payment methods, airport connections, outdoor and beach safety, visitor requirements and itinerary claims. Do not mark the guide fully reviewed until the wider checks are complete.
+
+
+## Stage 98 — Rio de Janeiro partial visitor-information review (30 December 2026)
+
+Checked official Corcovado Train ticketing and construction/accessibility notices, Rio Botanical Garden government visitor hours and ticket prices, MetrôRio fare/contactless payment information and RIOgaleão's metro/BRT connection guidance. The guide now records the published Corcovado Train adult fare and departure window, escalator replacement works through the estimated end of May 2027, reduced visitor capacity and final stair approach; the Botanical Garden's foreign visitor admission and weekly opening hours; the MetrôRio single fare and contactless card brands; and the BRT/metro route options from Galeão.
+
+Rio remains **partially reviewed**. Beach safety/conditions, Tijuca National Park access and trail claims, Sugarloaf visitor arrangements, other museums and attractions, complete link checks, itinerary details, live/browser/device testing and on-site accessibility remain outstanding. See `docs/stage-98-rio-de-janeiro-visitor-information-audit.md`.
+
+## Next review
+
+Stage 99: Cape Town. Prioritise official attraction operating/access information, transport and payment methods, airport connections, outdoor and beach safety, visitor requirements and itinerary claims. Do not mark the guide fully reviewed until the wider checks are complete.
