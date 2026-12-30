@@ -1,7 +1,7 @@
 # Google Search Console readiness — CICAN TRAVEL
 
 Date: 30 December 2026
-Property: `https://cicangeorgealin.github.io/CICAN-TRAVEL/`
+Property: `https://cicantravel.com/`
 
 ## Current status
 
@@ -25,9 +25,9 @@ However, this audit environment could not resolve/open the live GitHub Pages hos
 - [x] No `noindex` directive found in the 16 reviewed HTML pages.
 - [ ] Verify the live homepage returns HTTP 200 over HTTPS.
 - [ ] Verify the live sitemap URL returns HTTP 200 and valid XML:
-  `https://cicangeorgealin.github.io/CICAN-TRAVEL/sitemap.xml`
+  `https://cicantravel.com/sitemap.xml`
 - [ ] Verify the live robots URL returns HTTP 200:
-  `https://cicangeorgealin.github.io/CICAN-TRAVEL/robots.txt`
+  `https://cicantravel.com/robots.txt`
 - [ ] Verify each sitemap URL resolves to the intended page and canonical URL.
 - [ ] Complete critical source fixes from the site-wide audit and deploy them.
 - [ ] Confirm Google can access the pages without login, blocking or accidental noindex.
