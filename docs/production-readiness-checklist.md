@@ -269,3 +269,26 @@ Stage 81 conclusion: the production homepage, sitemap and robots.txt are now ind
 - [ ] Sitemap submission, Search Console processing status, URL inspections and Google indexing remain unconfirmed.
 
 Stage 82 conclusion: the launch procedure and exact property/sitemap details are documented. The remaining ownership step requires the user's unique Google verification tag from Search Console; do not claim verification or submission until the user completes the account-side action and evidence is checked.
+
+
+## Stage 83 — Google Search Console HTML file published — 30 December 2026
+
+- [x] Received the user's Google-provided verification file and preserved its exact one-line content.
+- [x] Published it at the repository root under the exact required filename: `googleafc25749e78b58e9.html`.
+- [x] Commit: `4aeaf48dcb9e32b7a43ef65cd98baf0b5fc0f6a4`.
+- [x] GitHub Pages deployment run `52732000507` completed successfully (build, deploy and report-build-status).
+- [x] Initial validator failure was diagnosed: it incorrectly counted Google's verification file as a seventeenth ordinary HTML page and required a canonical URL for it. This was a validator classification issue, not a missing verification file.
+
+## Stage 84 — Verification-file validation and ownership confirmation — 30 December 2026
+
+- [x] Updated `scripts/validate-site.mjs` to exclude the Google verification file from the 16-page site inventory while validating its exact filename and content separately.
+- [x] Added a live HTTP/content check for the Google verification URL.
+- [x] Latest source validation run `52732436068` passed.
+- [x] Latest Pages deployment run `52732434179` passed.
+- [x] Validation log confirms HTTP 200 and expected content for the live verification file, homepage, sitemap and robots.txt.
+- [x] All source checks passed: 3 JavaScript syntax checks, 16 HTML pages, 12 destination routes, 158 local references, sitemap structure and 16 URLs, all sitemap targets, 16 canonical URLs and robots.txt.
+- [x] User reports Google Search Console ownership verification is now successful.
+- [ ] Sitemap submission inside Search Console has not yet been confirmed.
+- [ ] Search Console sitemap processing, URL inspection results and Google indexing remain unconfirmed.
+
+Stage 84 conclusion: the verification file is deployed and independently confirmed live, and the user has confirmed Search Console ownership verification. The next Search Console task is to submit the sitemap and later inspect its processing status. Google indexing and rankings are not implied by ownership verification or sitemap submission.
