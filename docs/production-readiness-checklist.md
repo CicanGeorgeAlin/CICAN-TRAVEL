@@ -255,3 +255,17 @@ Stage 80 conclusion: GitHub Pages deployment is confirmed successful for the Sta
 - [ ] Google Search Console ownership verification, sitemap submission and indexing remain unconfirmed.
 
 Stage 81 conclusion: the production homepage, sitemap and robots.txt are now independently confirmed accessible with HTTP 200 from a GitHub-hosted runner. This clears the basic technical live-access gate for proceeding with Search Console ownership verification and sitemap submission; it does not prove Google has indexed the pages.
+
+
+## Stage 82 — Google Search Console launch preparation — 30 December 2026
+
+- [x] Reviewed Google's current official ownership verification guidance and sitemap report instructions.
+- [x] Confirmed the correct property scope for this GitHub Pages project is the URL-prefix property `https://cicangeorgealin.github.io/CICAN-TRAVEL/`.
+- [x] Inspected the current root `index.html`: no `google-site-verification` meta tag is present.
+- [x] Added `docs/google-search-console-launch.md` with the exact property URL, HTML-tag verification procedure, sitemap submission steps, representative URL inspections and completion criteria.
+- [x] Confirmed the current public sitemap URL and its 16-entry source inventory; Stage 81 runner test independently returned HTTP 200 for sitemap and robots.txt.
+- [x] Pages deployment for Stage 81 code commit `1549cdcc7d6bc26dad3499cd688e3e761fb80b6d` has its `deploy` job completed successfully in run `52731552057`; report-build-status was still running when checked.
+- [ ] Ownership verification is not performed or confirmed in this workflow. The unique Google-provided HTML meta tag is account-specific and must be obtained from the user's Search Console verification wizard before inserting it. No placeholder token was added.
+- [ ] Sitemap submission, Search Console processing status, URL inspections and Google indexing remain unconfirmed.
+
+Stage 82 conclusion: the launch procedure and exact property/sitemap details are documented. The remaining ownership step requires the user's unique Google verification tag from Search Console; do not claim verification or submission until the user completes the account-side action and evidence is checked.
