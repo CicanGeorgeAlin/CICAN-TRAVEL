@@ -209,3 +209,9 @@ The repository includes a 16-URL sitemap, a robots.txt sitemap reference and can
 - Updated `destinations/paris/index.html` with the Eiffel Tower's 11 January 2027 fare-change warning and access caveat, Louvre EEA/non-EEA admission and booking guidance, Musée d'Orsay renovation/opening reminder, 2026/2027 Metro-Train-RER fare distinction, and €14 airport rail ticket scope.
 - Added `docs/stage-100-paris-visitor-information-audit.md`. This is a focused partial review, not a full Paris guide certification or browser/device test.
 - Overall website readiness remains **67%**; legal/commercial, image-rights, complete destination verification, Search Console and browser/device gates remain open.
+
+
+### Stage 101 — Rome visitor-information audit
+- Updated the Rome guide using official sources for Colosseum ticketing/hours, Vatican Museums schedules/fares, Trevi Fountain visitor access, ATAC tickets/contactless payment and airport transfers.
+- Added `docs/stage-101-rome-visitor-information-audit.md`. This is a focused partial review, not full destination certification or browser/device testing.
+- Overall website readiness remains **67%**; production gates remain open.
