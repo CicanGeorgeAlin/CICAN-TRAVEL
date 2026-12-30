@@ -378,3 +378,30 @@ Official evidence reviewed:
 - Irish Rail accessibility: https://www.irishrail.ie/travel-information/access-dart/
 
 Stage 88 conclusion: the Dublin guide's major reviewed seasonal closures and practical visitor details are consistent with official sources. One Leap Visitor Card airport-travel statement was corrected. No overall readiness increase is awarded until the edit is deployed and broader destination verification continues.
+
+
+## Stage 89 — Paris visitor-information verification — 30 December 2026
+
+- [x] Checked the Paris guide's landmark, museum, visitor reservation, transport-fare and accessibility claims against official operator pages.
+- [x] Eiffel Tower official site currently lists seasonal opening times, ticket rates and advance online ticket availability; the guide's advice to select an official timed visit in advance remains appropriate.
+- [x] Louvre official page confirms Tuesday closure, last entry one hour before closing, and recommends timed reservations including for visitors eligible for free admission.
+- [x] Notre-Dame official FAQ confirms free entry, optional free timed reservations, published visitor hours and accessibility of the cathedral interior and treasury; warns against paid third-party ticket resellers.
+- [x] Musée d'Orsay official visit page confirms current schedules and last-entry details, and states that reception-area renovation works run from 10 March 2026 until summer 2028; access conditions should be checked.
+- [x] Île-de-France Mobilités official 2026 fare page and RATP fare page confirm the 2026 Metro-Train-RER full fare is €2.55, reduced fare €1.30, with a new €2.60 full fare from 1 January 2027. The Paris guide does not hardcode fares and directs visitors to current official fare information.
+- [x] RATP accessibility information confirms the Paris Metro is not generally wheelchair accessible; only line 14 is independently accessible across the line, with a limited number of other stations. The guide appropriately advises checking station accessibility and alternate modes.
+- [x] Updated the Paris guide's Notre-Dame note to explain free entry and optional free official timed reservation, and warn against unofficial paid resellers.
+- [x] Updated the Louvre note to state Tuesday closure and recommend timed-entry booking.
+- [x] Updated the Musée d'Orsay note to flag reception-area renovations through summer 2028 and advise checking access conditions.
+- [x] Commit: `f5484be15db060da45e30c321b83dae5c6590e5c`.
+- [ ] Deployment and live metadata/content validation pending.
+- [ ] This is a focused claim review, not verification of every Paris guide statement or all 10 unique external URLs.
+
+Official evidence reviewed:
+- Eiffel Tower: https://www.toureiffel.paris/en/rates-opening-times and https://ticket.toureiffel.paris/en
+- Louvre: https://www.louvre.fr/en/visit/hours-admission/
+- Notre-Dame: https://www.notredamedeparis.fr/en/faq/opening-hours/ and https://www.notredamedeparis.fr/en/visit/reservation-free/
+- Musée d'Orsay: https://www.musee-orsay.fr/en/visit
+- Île-de-France Mobilités: https://www.iledefrance-mobilites.fr/en/tarifs-titre-de-transport-en-commun-2026
+- RATP: https://www.ratp.fr/aide-contact/questions/preparer-mon-trajet/information-trafic/gares-stations-accessibles
+
+Stage 89 conclusion: Paris's key visitor access, ticketing and transport notes now reflect official current guidance, with three practical guide improvements committed. This is not a full guide audit or a claim that every Paris source link has been tested.
