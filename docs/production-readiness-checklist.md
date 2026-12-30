@@ -56,3 +56,20 @@ The source repository and automated GitHub Pages deployment have passed the chec
 - [x] Rechecked all 16 HTML pages for viewport metadata, English document language, exactly one H1, a main landmark, duplicate IDs and broken in-page anchors; all source checks passed.
 - [ ] Live mobile browser and physical-device rendering/interaction remains unverified.
 - [ ] Screen-reader, keyboard-only, network-throttling, image-loading and browser-console tests remain outstanding.
+
+
+## Site-wide audit findings — 30 December 2026
+
+- [x] Latest GitHub Pages workflow run `52682152383` for head commit `5ebb053bb1c584a593d6a9c9f009d41e60a56332`: build, status-report and deploy jobs all succeeded.
+- [x] Source audit across 16 HTML pages: viewport/canonical metadata, one H1 and one main landmark per page; no duplicate IDs or unresolved in-page fragments.
+- [x] All inspected `target="_blank"` links include `noopener` or `noreferrer`; homepage inline images have non-empty alt text.
+- [ ] Replace literal backslash-n sequences in `assets/css/city-guides.css` and `assets/css/dublin-guide.css`; run a CSS parser/linter and verify focus-visible styling.
+- [ ] Add intentional destination-specific hero backgrounds or designed fallbacks for Bangkok, Paris and Rome.
+- [ ] Complete image source/licence/permission records and verify visual match for all remote assets; Rio Candidate E remains unapproved for production.
+- [ ] Complete current factual/source review of the 11 destination guides other than Dublin; Dublin remains partially reviewed.
+- [ ] Add operator legal identity and public contact details; review privacy notice against actual data processing and consent requirements.
+- [ ] Verify all external links, live sitemap/robots and social previews.
+- [ ] Complete real browser desktop/mobile, image/network, keyboard, screen-reader and slow-network tests.
+- [ ] Keep affiliate activation disabled until partner approvals/terms, dashboard-generated URLs, attribution tests, disclosures and privacy requirements are complete.
+
+The live site could not be opened from the audit environment because of DNS/access limitations. Do not interpret that as proof of site outage. See `docs/site-wide-audit-2026-12-30.md` for the weighted readiness calculation (**64%**) and full findings.
