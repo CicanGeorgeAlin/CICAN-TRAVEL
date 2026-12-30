@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://cicangeorgealin.github.io/CICAN-TRAVEL/sitemap.xml
+Sitemap: https://cicantravel.com/sitemap.xml
