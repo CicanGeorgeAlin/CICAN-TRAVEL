@@ -26,7 +26,7 @@ This register records the current maintenance gap in the 12 destination guides. 
 | Sydney | 12 | Partial review — Stage 96 (30 Dec 2026); Opera House, coastal walk, Botanic Garden and selected transport details checked |
 | Queenstown | 13 | Partial review — Stage 97 (30 Dec 2026); Orbus fares, airport bus, Ben Lomond safety, Skyline redevelopment and winter road advice checked |
 | Rio de Janeiro | 12 | Partial review — Stage 98 (30 Dec 2026); Corcovado access/works, Botanical Garden tickets/hours, MetrôRio fare/payment and Galeão BRT/metro connection checked |
-| Cape Town | 11 | Recheck required |
+| Cape Town | 11 | Partial review — Stage 99 (30 Dec 2026); Table Mountain Cableway fares/weather, Robben Island tours, MyCiTi payment, airport authorised transport and beach/hiking safety checked |
 | Marrakech | 13 | Partial review — Stage 95 (30 Dec 2026); transport and Jardin Majorelle visitor details checked |
 
 ## Priority for the next editorial review
@@ -142,3 +142,14 @@ Rio remains **partially reviewed**. Beach safety/conditions, Tijuca National Par
 ## Next review
 
 Stage 99: Cape Town. Prioritise official attraction operating/access information, transport and payment methods, airport connections, outdoor and beach safety, visitor requirements and itinerary claims. Do not mark the guide fully reviewed until the wider checks are complete.
+
+
+## Stage 99 — Cape Town partial visitor-information review (30 December 2026)
+
+Checked official Table Mountain Aerial Cableway ticket/operating information, Robben Island Museum tour schedule/fare and visitor FAQ, City of Cape Town MyCiTi card/payment guidance, Cape Town International Airport authorised transport information, and City beach, rip-current, shark and hiking safety guidance. The guide now records the published 2026–27 adult online Cableway fare and weather caveat; international Robben Island adult/child fares, seasonal ferry departure pattern, approximate tour duration and early-arrival instruction; MyConnect card and cash-loading distinction; airport advice to use authorised transport; and specific beach/rip-current/hiking safety precautions.
+
+Cape Town remains **partially reviewed**. Kirstenbosch admission/access, V&A facilities, Cape Peninsula/SANParks entry and trail/road conditions, further public transport fares, complete source-link checks, full itinerary details, live/browser/device testing and on-site accessibility remain outstanding. See `docs/stage-99-cape-town-visitor-information-audit.md`.
+
+## Next review
+
+Stage 100: Paris. Prioritise official attraction operating/access information and booking, public transport fares/payment and airport connections, visitor safety, accessibility and itinerary claims. Do not mark the guide fully reviewed until the wider checks are complete.
