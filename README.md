@@ -163,3 +163,7 @@
 - Found literal backslash-n text in `assets/css/city-guides.css` and `assets/css/dublin-guide.css`, and no destination-specific hero background rules for Bangkok, Paris or Rome.
 - Live browser/device testing could not be completed because the audit environment could not resolve the GitHub Pages host. This does not prove the site is offline.
 - Revised overall readiness estimate: **64%**. No production code was changed. Full findings and weighted scoring: [Site-wide audit](docs/site-wide-audit-2026-12-30.md).
+
+
+### Google Search Console readiness
+The repository includes a 16-URL sitemap, a robots.txt sitemap reference and canonical metadata across all 16 reviewed HTML pages. Live-host verification and Search Console ownership/submission have not yet been confirmed. See [Google Search Console readiness](docs/google-search-console-readiness.md) for the exact submission gate and post-submission monitoring plan.
