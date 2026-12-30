@@ -405,3 +405,31 @@ Official evidence reviewed:
 - RATP: https://www.ratp.fr/aide-contact/questions/preparer-mon-trajet/information-trafic/gares-stations-accessibles
 
 Stage 89 conclusion: Paris's key visitor access, ticketing and transport notes now reflect official current guidance, with three practical guide improvements committed. This is not a full guide audit or a claim that every Paris source link has been tested.
+
+
+## Stage 90 — Rome visitor-information verification — 30 December 2026
+
+- [x] Reviewed the Rome guide's principal attraction, ticketing, public-transport and accessibility claims against current official operator and government pages.
+- [x] Colosseum Archaeological Park: confirmed seasonal opening hours and last-entry times are date-dependent; the published 2027 schedule changes across the year. Colosseum entry requires a reserved time slot, with tickets released 30 days before the visit date.
+- [x] Combined Colosseum–Forum–Palatine ticket: confirmed the listed full price is €18, reduced price €2 for eligible EU visitors aged 18–24, a 75-minute Colosseum visit, one Colosseum entry at the booked time, and Forum–Palatine entry within the stated 24-hour window around that booking. Guide now describes the time-slot and route rules without implying the ticket is a single unrestricted visit.
+- [x] Vatican Museums: confirmed normal Monday–Saturday hours of 08:00–20:00, final entry 18:00, ordinary Sunday closure with a last-Sunday exception, and a published 2026–2027 closure calendar. Official online ticket sales are through the Vatican Museums' own ticket portal; the guide now points visitors to official hours and ticket information.
+- [x] St Peter's Basilica: confirmed free general entry, optional paid timed reservation, and published winter opening hours of 07:00–19:00 for 26 October 2026–28 March 2027. Official FAQ confirms dress expectations, security checks and accessible entrance arrangements.
+- [x] Pantheon: confirmed daily published opening hours 09:00–19:00, last entry 18:30, current full admission €7 and reduced admission €2, with free-entry categories. Official guidance says tickets are sold through Musei Italiani or on site, visits are in order of arrival and no official skip-the-line option exists; access/ticket sales can be affected by worship.
+- [x] ATAC BIT: confirmed current listed price €1.50 and validity of 100 minutes from first validation; on the Metro it covers one journey subject to transfer rules, not unlimited Metro journeys during the validity period.
+- [x] ATAC accessibility: confirmed the operator's current statement that 100% of its bus fleet has boarding platforms and wheelchair areas; four Line A stations are exceptions to the stated Metro accessibility provision: Spagna, Barberini, Repubblica and Vittorio Emanuele. The guide now cautions that live lift outages and venue-specific access still need checking.
+- [x] Updated the Rome guide with these practical details and direct official links.
+- [ ] This is a focused review of the major attractions and transport claims, not verification of every sentence, every external URL, all seasonal exceptions or all accessibility conditions.
+- [ ] Live deployment and automated validation pending.
+
+Official evidence reviewed:
+- Colosseum opening times and tickets: https://colosseo.it/en/opening-times-and-tickets/
+- Colosseum combined ticket: https://colosseo.it/en/tickets/colosseum-roman-forum-palatine/
+- Vatican Museums hours and closures: https://www.museivaticani.va/content/museivaticani/en/info/orari-musei-vaticani.html
+- Vatican Museums prices and tickets: https://www.museivaticani.va/content/museivaticani/en/organizza-visita/tariffe-e-biglietti.html
+- St Peter's opening hours: https://www.basilicasanpietro.va/en/opening-hours
+- St Peter's FAQ: https://www.basilicasanpietro.va/en/help/the-basilica
+- Pantheon / Ministry of Culture: https://cultura.gov.it/luogo/pantheon
+- ATAC BIT: https://www.atac.roma.it/en/tickets-and-passes/bit
+- ATAC accessibility: https://www.atac.roma.it/en/utility/transport-accessibility
+
+Stage 90 conclusion: the Rome guide now contains more specific, source-grounded booking, seasonal-hours, ticket-validity and accessibility guidance. The guide remains subject to deployment checks and a wider claim/source audit. No readiness increase is awarded until the changed files pass validation and are confirmed live.
