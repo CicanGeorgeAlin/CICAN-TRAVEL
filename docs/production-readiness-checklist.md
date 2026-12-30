@@ -215,3 +215,14 @@ Stage 78 automated source-validation milestone: passed. Overall production readi
 - [ ] Google Search Console ownership, sitemap submission and indexing remain unconfirmed.
 
 Stage 79 conclusion: source validation is green; live deployment/accessibility remains unverified due tool/network access limitations. Do not mark the GSC submission gate as passed.
+
+
+## Stage 80 — verify latest Pages deployment — 30 December 2026
+
+- [x] Confirmed Pages workflow run `52729717377` for commit `11c59bf9ccb5a641d71845faf370f4f8b638b2f9` completed with overall conclusion `success`.
+- [x] Inspected the individual jobs: `build`, `report-build-status`, and `deploy` all completed successfully. The `Build with Jekyll` and `Deploy to GitHub Pages` steps both report success.
+- [x] Confirmed that the earlier Pages run `52729586037` was superseded/cancelled during deployment; the later run above is the successful deployment for the Stage 79 checklist commit.
+- [ ] Independent public HTTP checks remain unavailable: direct inspection attempts for the homepage, sitemap and robots.txt still report that the GitHub Pages host is inaccessible from this audit environment. This is not evidence that the site is offline.
+- [ ] Browser rendering, live asset loading, live sitemap response and Google Search Console ownership/submission remain unverified.
+
+Stage 80 conclusion: the latest GitHub Pages build and deployment are confirmed successful. The public site's live HTTP behaviour still needs an independent external check. GSC submission gate remains pending; overall readiness estimate remains 64%.
