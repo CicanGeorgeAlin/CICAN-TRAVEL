@@ -158,3 +158,16 @@ Stage 74 is complete: the repeatable GitHub Actions validation workflow has pass
 - [ ] Browser visual/interaction testing and verification that the deployed response matches the latest repository content remain outstanding.
 
 Stage 75 is partially complete: GitHub confirms successful deployment, and repository SEO files are structurally present. Live-host verification remains blocked by DNS/access limitations in this audit environment.
+
+
+## Stage 76 SEO source-validation automation — 30 December 2026
+
+- [x] Extended `scripts/validate-site.mjs` with sitemap XML structural checks.
+- [x] Added checks for exactly 16 unique sitemap URLs, expected site origin/path, and matching local repository HTML targets.
+- [x] Added canonical consistency checks across all 16 HTML pages against the expected GitHub Pages URL.
+- [x] Added robots.txt checks for crawl allowance and exactly one matching sitemap directive.
+- [x] Existing JavaScript syntax, HTML inventory, destination catalogue and local href/src checks remain in place.
+- [ ] GitHub Actions validation run `52729134901` for commit `ee7283ec61933e5197fa2c859ca465b79958600a` was queued at the time of this record; results must be checked before treating the new checks as passed.
+- [ ] These are repository-source checks only. They do not prove live HTTP status, actual Googlebot access, sitemap fetchability or Search Console ownership/submission.
+
+Stage 76 implementation is committed; automated execution is pending.
