@@ -73,3 +73,20 @@ The source repository and automated GitHub Pages deployment have passed the chec
 - [ ] Keep affiliate activation disabled until partner approvals/terms, dashboard-generated URLs, attribution tests, disclosures and privacy requirements are complete.
 
 The live site could not be opened from the audit environment because of DNS/access limitations. Do not interpret that as proof of site outage. See `docs/site-wide-audit-2026-12-30.md` for the weighted readiness calculation (**64%**) and full findings.
+
+
+## Google Search Console readiness — added 30 December 2026
+
+- [x] Repository sitemap contains 16 canonical page URLs.
+- [x] robots.txt references the sitemap and allows crawling.
+- [x] Canonical tags exist on all 16 reviewed HTML pages.
+- [x] No noindex directive found in the 16 reviewed HTML pages.
+- [ ] Verify live homepage HTTPS response.
+- [ ] Verify live sitemap.xml and robots.txt return HTTP 200 and valid content.
+- [ ] Verify representative destination URLs resolve and canonicalise correctly.
+- [ ] Complete critical source fixes and deploy them.
+- [ ] Verify site ownership in Google Search Console.
+- [ ] Submit the sitemap in Search Console.
+- [ ] Monitor indexing, crawl errors, canonical selection and search performance.
+
+See `docs/google-search-console-readiness.md` for the submission gate and post-submission procedure. Current status: repository foundations are present, but live host checks could not be completed from the audit environment. Do not claim GSC verification, submission or indexing until confirmed in the account.
