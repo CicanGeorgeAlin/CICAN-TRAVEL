@@ -345,3 +345,36 @@ Stage 86 conclusion: the directory search snippet now better represents its actu
 - [ ] Next source audit should verify the most time-sensitive practical claims against the linked official source, record review date and evidence, and replace weak or outdated references where needed.
 
 Stage 87 conclusion: all 12 guides have an external source foundation, but source freshness and claim-level provenance remain incomplete. No readiness increase is awarded for link counting alone.
+
+
+## Stage 88 — Dublin claim-level visitor information verification — 30 December 2026
+
+- [x] Compared the Dublin guide's time-sensitive attraction and transport statements with current official source pages.
+- [x] Confirmed Trinity's visitor closure from 24 December 2026 to 3 January 2027 and scheduled return on 4 January 2027 against Visit Trinity.
+- [x] Confirmed Dublin Castle's reopening on 4 January 2027 and published post-reopening hours (09:45–17:45; last admission 17:15) against Heritage Ireland / OPW.
+- [x] Confirmed Christ Church Cathedral's published hours and 45-minute last-tour-admission rule against its official visitor page.
+- [x] Confirmed Saint Patrick's Cathedral's published visitor hours, admission information and wheelchair-accessibility statement against its official visit page.
+- [x] Confirmed Phoenix Park's 24-hour main-gate access, free park admission, People’s Flower Gardens hours and seasonal Visitor Centre schedule against the official Phoenix Park site.
+- [x] Confirmed Guinness Storehouse's indicative opening hours and special December/January Saturday last-admission note against its official arrival page; guide appropriately directs visitors to check booking-date hours.
+- [x] Confirmed EPIC's recommended 90-minute visit and published opening information; the official pages show differing last-entry wording (5pm on ticket page versus 4:30pm standard FAQ, with special late-entry ticket conditions). The guide appropriately avoids presenting a single unqualified last-entry time and tells visitors to verify the booking conditions.
+- [x] Confirmed TFI Leap Visitor Card coverage and exclusions against Leap Card's official Visitor Card page.
+- [x] Found a factual over-caution in the guide's airport transport-card paragraph: it implied airport use depended on ticket/operator without noting the official Leap Card FAQ says the Visitor Card can be used to/from the airport at the start and end of the trip without additional charge.
+- [x] Corrected the Dublin guide's Leap Visitor Card paragraph to reflect the official FAQ, while advising visitors to check the current airport route and ticket terms.
+- [x] Confirmed the Dublin Bus wheelchair size limit (70cm wide × 120cm long) against TFI's official wheelchair-space guidance.
+- [x] Confirmed Irish Rail's current guidance to contact a hub station at least four hours before travel for DART/commuter assistance.
+- [ ] This is a focused review of the claims listed above, not a full verification of every statement, all external links, every attraction's date-specific exceptions, or the remaining 11 guides.
+- [ ] Live deployment and automated validation for the Dublin edit pending at the time of this record.
+
+Official evidence reviewed:
+- Visit Trinity: https://www.visittrinity.ie/book-now/
+- Heritage Ireland / OPW Dublin Castle: https://heritageireland.ie/places-to-visit/dublin-castle/
+- Christ Church Cathedral: https://christchurchcathedral.ie/opening-hours/
+- Saint Patrick's Cathedral: https://www.stpatrickscathedral.ie/visit
+- Phoenix Park: https://www.phoenixpark.ie/opening-hours/
+- Guinness Storehouse: https://www.guinness-storehouse.com/en/getting-here
+- EPIC: https://epicchq.com/visit/tickets-and-tours/ and https://epicchq.com/contact/faqs/
+- Leap Visitor Card: https://about.leapcard.ie/leap-visitor-card and https://about.leapcard.ie/faqs
+- TFI wheelchair space: https://www.transportforireland.ie/support/booking-a-wheelchair-space/
+- Irish Rail accessibility: https://www.irishrail.ie/travel-information/access-dart/
+
+Stage 88 conclusion: the Dublin guide's major reviewed seasonal closures and practical visitor details are consistent with official sources. One Leap Visitor Card airport-travel statement was corrected. No overall readiness increase is awarded until the edit is deployed and broader destination verification continues.
