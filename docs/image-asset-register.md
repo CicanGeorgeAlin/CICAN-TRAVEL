@@ -200,3 +200,11 @@
 - Source ratio 1.5:1: hypothetical 16:9 cover crops ~15.6% of source height in total; hypothetical 4:5 cover crops ~40% of source width. Main central mountain should remain in a centred mobile crop, but side waterfront context will be reduced. These are geometry calculations, not live render measurements.
 - Actual Rio hero CSS rechecked: content-driven height, desktop padding 105px 10vw 90px, mobile 80px 7vw 65px; current image and dark gradient remain unchanged.
 - Candidate E is the strongest candidate so far and is approved for a controlled non-production implementation preview only, **not production**. Need actual browser screenshots, asset delivery and contrast checks. Overall website readiness remains **66%**. See `docs/stage-66-rio-candidate-e-high-resolution-crop-review.md`.
+
+
+## Stage 67 — Rio Candidate E preview-route reproducibility check (30 December 2026)
+
+- Re-fetched Stage 66 evidence and retried the exact 1,280 px Commons thumbnail URL. The available web inspection route returned an inaccessible-page error; this is a tool-route limitation, not evidence that the asset is unavailable to ordinary browsers.
+- Connected-tool inventory did not expose a suitable browser renderer or screenshot tool. No local image bytes, desktop/mobile browser screenshots or live crop/contrast measurements were produced.
+- No unrendered HTML fixture was presented as a tested preview: it would not verify actual image delivery, CSS crop, text placement or contrast.
+- Candidate E remains the preferred research candidate but is **not production-approved**. Existing production image URL and CSS remain unchanged. Overall website readiness remains **66%**. See `docs/stage-67-rio-preview-route-reproducibility-check.md`.
