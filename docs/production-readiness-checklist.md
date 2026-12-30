@@ -146,3 +146,15 @@ Stage 73 adds repeatable validation infrastructure; it does not itself prove the
 - [ ] Repeat validation after future structural changes and add browser/runtime tests when a reliable browser test environment is available.
 
 Stage 74 is complete: the repeatable GitHub Actions validation workflow has passed its corrected run. This does not change the overall website readiness estimate by itself; live browser/device and content/compliance work remains outstanding.
+
+
+## Stage 75 live-host and deployment verification — 30 December 2026
+
+- [x] Confirmed GitHub Pages build/deployment run `52728534805` for current commit `19f0fd1c759ca06b7ee092c37d06e35e8ee8926a` completed successfully.
+- [x] Inspected the deployment jobs: `build`, `deploy` and `report-build-status` all completed with success.
+- [x] Re-fetched the repository's `index.html`, `destinations/index.html`, representative Dublin guide, `sitemap.xml` and `robots.txt`; source files are present and sitemap lists 16 URLs. robots.txt allows crawling and references the expected sitemap URL.
+- [ ] Live HTTP status, redirects, TLS/host response, served sitemap XML and served robots.txt remain unverified. Direct live-host requests from the audit environment failed at DNS resolution / were inaccessible to the available browser inspection service. This is an environment limitation, not evidence that the site is down.
+- [ ] Search Console ownership verification and sitemap submission remain unconfirmed. Do not mark the site ready for GSC submission until live responses are checked in a normal browser or another network environment.
+- [ ] Browser visual/interaction testing and verification that the deployed response matches the latest repository content remain outstanding.
+
+Stage 75 is partially complete: GitHub confirms successful deployment, and repository SEO files are structurally present. Live-host verification remains blocked by DNS/access limitations in this audit environment.
