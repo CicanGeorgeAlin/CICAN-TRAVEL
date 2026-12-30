@@ -8,6 +8,8 @@ on:
       - "assets/**"
       - "destinations/**"
       - "scripts/**"
+      - "sitemap.xml"
+      - "robots.txt"
       - ".github/workflows/validate.yml"
   pull_request:
     branches: [main]
