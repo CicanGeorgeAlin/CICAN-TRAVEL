@@ -238,3 +238,20 @@ Stage 80 conclusion: the latest GitHub Pages build and deployment are confirmed 
 - [ ] Google Search Console ownership verification, sitemap submission and indexing remain unconfirmed.
 
 Stage 80 conclusion: GitHub Pages deployment is confirmed successful for the Stage 79 commit. Public live-host accessibility and Search Console readiness still require an independent external check.
+
+
+## Stage 81 — independent live-site HTTP verification — 30 December 2026
+
+- [x] Extended `scripts/validate-site.mjs` with optional live checks using Node's built-in HTTPS fetch from a GitHub Actions runner.
+- [x] Live checks are enabled on pushes and skipped for pull requests to avoid testing an unpublished preview as the production site.
+- [x] Added bounded retries to allow time for GitHub Pages deployment to finish.
+- [x] Updated `.github/workflows/validate.yml` to enable live checks for push-triggered runs.
+- [x] Successful workflow run `52731484036` for commit `1549cdcc7d6bc26dad3499cd688e3e761fb80b6d`.
+- [x] Runner independently received HTTP 200 from the live homepage: `https://cicangeorgealin.github.io/CICAN-TRAVEL/`; expected HTML title and H1 were present.
+- [x] Runner independently received HTTP 200 from live `sitemap.xml`; expected urlset structure and 16 location entries were present.
+- [x] Runner independently received HTTP 200 from live `robots.txt`; crawl allowance and exact sitemap directive were present.
+- [x] All prior source checks passed in the same run: JavaScript syntax, 16-page inventory, 12 destination routes, 158 local references, sitemap inventory and targets, 16 canonical URLs and robots source rules.
+- [ ] This is a live HTTP/content smoke test, not a full visual browser, responsive, keyboard, screen-reader, performance or cross-device test.
+- [ ] Google Search Console ownership verification, sitemap submission and indexing remain unconfirmed.
+
+Stage 81 conclusion: the production homepage, sitemap and robots.txt are now independently confirmed accessible with HTTP 200 from a GitHub-hosted runner. This clears the basic technical live-access gate for proceeding with Search Console ownership verification and sitemap submission; it does not prove Google has indexed the pages.
