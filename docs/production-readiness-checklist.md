@@ -306,3 +306,17 @@ Stage 84 conclusion: the verification file is deployed and independently confirm
 - [ ] This does not confirm Googlebot fetch, sitemap processing inside Search Console, indexing, ranking, or full visual/browser accessibility.
 
 Stage 85 conclusion: all 16 URLs advertised by the sitemap are independently reachable from the GitHub Actions runner and return expected HTML. This clears a useful site-side availability check; the Search Console "could not be read" report still needs to be rechecked after Google's next processing attempt.
+
+
+## Stage 86 — Search metadata review and directory snippet improvement — 30 December 2026
+
+- [x] Reviewed title, meta description, robots meta and Open Graph title fields across all 16 HTML pages.
+- [x] Confirmed each reviewed page has a distinct title and Open Graph title; no explicit `noindex` robots directive was present in the pages reviewed (default indexing behavior therefore remains in effect unless blocked elsewhere).
+- [x] Confirmed the destination directory already described the 12-guide collection and its practical contents in visible page copy.
+- [x] Improved the destination directory's search description, Open Graph description and Twitter description to accurately describe the 12 guides, six regions, practical travel information, neighbourhoods, transport tips and two-day itineraries.
+- [x] Updated `destinations/index.html` in commit `2b1824b75ff0f27ab77e714f604d18b45dbe6d37`.
+- [ ] Deployment and live metadata fetch-back for this commit pending.
+- [ ] Google Search Console URL Inspection for homepage, destination directory and selected destination guides remains an account-side task; no inspection or indexing result is claimed.
+- [ ] The remaining guide pages still require full factual freshness and source verification; metadata presence alone is not evidence of content quality or rankings.
+
+Stage 86 conclusion: the directory search snippet now better represents its actual guide collection. This is a focused metadata improvement, not evidence of improved rankings or indexing.
