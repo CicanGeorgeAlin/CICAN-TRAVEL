@@ -83,6 +83,71 @@ for (const htmlFile of htmlFiles) {
 report("Local HTML href/src references", failures.length === 0,
   localReferenceCount + " references checked across " + htmlFiles.length + " pages");
 
+
+const siteBase = "https://cicangeorgealin.github.io/CICAN-TRAVEL/";
+const sitemapPath = path.join(root, "sitemap.xml");
+const robotsPath = path.join(root, "robots.txt");
+const sitemap = await readFile(sitemapPath, "utf8");
+const robots = await readFile(robotsPath, "utf8");
+
+const xmlWellFormed = /^\\s*<\\?xml version=["']1\\.0["'] encoding=["']UTF-8["']\\?>\\s*<urlset\\s+xmlns=["']https:\\/\\/www\\.sitemaps\\.org\\/schemas\\/sitemap\\/0\\.9["']>\\s*(?:<url>\\s*<loc>[^<>]+<\\/loc>\\s*<\\/url>\\s*)+<\\/urlset>\\s*$/i.test(sitemap);
+const sitemapUrls = [...sitemap.matchAll(/<loc>([^<>]+)<\\/loc>/g)].map((match) => match[1].trim());
+const uniqueSitemapUrls = new Set(sitemapUrls);
+report("Sitemap XML structure", xmlWellFormed, xmlWellFormed ? "valid expected urlset structure" : "unexpected or malformed XML structure");
+report("Sitemap URL inventory", xmlWellFormed && sitemapUrls.length === 16 && uniqueSitemapUrls.size === 16,
+  sitemapUrls.length + " URLs; " + uniqueSitemapUrls.size + " unique; expected 16");
+
+let sitemapTargetsValid = true;
+for (const value of sitemapUrls) {
+  let targetUrl;
+  try { targetUrl = new URL(value); }
+  catch { sitemapTargetsValid = false; report("Sitemap URL", false, "invalid URL: " + value); continue; }
+  if (targetUrl.origin !== new URL(siteBase).origin ||
+      !targetUrl.pathname.startsWith(new URL(siteBase).pathname) ||
+      targetUrl.search || targetUrl.hash) {
+    sitemapTargetsValid = false;
+    report("Sitemap URL", false, "outside canonical site or contains query/fragment: " + value);
+    continue;
+  }
+  const suffix = targetUrl.pathname.slice(new URL(siteBase).pathname.length);
+  const localPath = suffix === "" ? "index.html" :
+    (suffix.endsWith("/") ? suffix + "index.html" : suffix);
+  const target = path.resolve(root, localPath);
+  let exists = false;
+  try { exists = (await stat(target)).isFile(); } catch {}
+  if (!exists) {
+    sitemapTargetsValid = false;
+    report("Sitemap URL target", false, value + " -> missing " + localPath);
+  }
+}
+report("Sitemap URL targets", sitemapTargetsValid, "all sitemap URLs map to repository HTML pages");
+
+let canonicalValid = true;
+for (const file of htmlFiles) {
+  const source = await readFile(file, "utf8");
+  const matches = [...source.matchAll(/<link\\b(?=[^>]*\\brel=["']canonical["'])[^>]*\\bhref=["']([^"']+)["'][^>]*>/gi)];
+  const relativePath = relative(file);
+  const expectedSuffix = relativePath === "index.html" ? "" :
+    (relativePath.endsWith("/index.html") ? relativePath.slice(0, -"index.html".length) :
+      relativePath);
+  const expected = siteBase + expectedSuffix;
+  if (matches.length !== 1 || matches[0][1] !== expected) {
+    canonicalValid = false;
+    report("Canonical URL: " + relativePath, false,
+      matches.length + " canonical tags; expected " + expected);
+  }
+}
+report("Canonical URL consistency", canonicalValid, htmlFiles.length + " HTML pages checked");
+
+const expectedSitemapDirective = "Sitemap: " + siteBase + "sitemap.xml";
+const robotsLines = robots.split(/\\r?\\n/).map((line) => line.trim()).filter(Boolean);
+const robotsValid = robotsLines.includes("User-agent: *") &&
+  robotsLines.includes("Allow: /") &&
+  robotsLines.filter((line) => /^Sitemap:/i.test(line)).length === 1 &&
+  robotsLines.includes(expectedSitemapDirective);
+report("robots.txt sitemap reference", robotsValid,
+  robotsValid ? "crawl allowance and exact sitemap URL present" : "missing or conflicting crawl/sitemap directives");
+
 if (failures.length) {
   console.error("\nValidation failed: " + failures.length + " check(s).");
   process.exitCode = 1;
