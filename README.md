@@ -167,3 +167,10 @@
 
 ### Google Search Console readiness
 The repository includes a 16-URL sitemap, a robots.txt sitemap reference and canonical metadata across all 16 reviewed HTML pages. Live-host verification and Search Console ownership/submission have not yet been confirmed. See [Google Search Console readiness](docs/google-search-console-readiness.md) for the exact submission gate and post-submission monitoring plan.
+
+
+### Stage 95 — Marrakech visitor-information audit
+- Rechecked the official Jardin Majorelle visitor notice and Visit Marrakech transport page.
+- Updated the guide with the garden's online-only official ticketing rule, published opening hours/last entry and stated accessibility information; added current published airport bus 19 and taxi fare/timetable details, distinguishing the airport fare from the ordinary city-bus fare.
+- Added `docs/stage-95-marrakech-visitor-information-audit.md`. This is a focused factual update, not a full destination or live browser/device audit.
+- Overall website readiness remains **67%**; legal, image-rights, Search Console, wider accessibility and browser/device verification gates remain open.
