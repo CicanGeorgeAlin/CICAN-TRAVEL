@@ -23,7 +23,8 @@ async function walk(dir) {
 
 const files = await walk(root);
 const relative = (file) => path.relative(root, file).split(path.sep).join("/");
-const htmlFiles = files.filter((file) => file.endsWith(".html"));
+const googleVerificationPath = "googleafc25749e78b58e9.html";
+const htmlFiles = files.filter((file) => file.endsWith(".html") && relative(file) !== googleVerificationPath);
 const jsFiles = files.filter((file) => file.endsWith(".js"));
 
 for (const file of jsFiles) {
@@ -32,6 +33,12 @@ for (const file of jsFiles) {
     (check.stderr || check.stdout).trim().split("\n")[0] || "");
 }
 report("HTML page inventory", htmlFiles.length === 16, htmlFiles.length + " pages found; expected 16");
+const googleVerificationFile = path.join(root, googleVerificationPath);
+let googleVerificationContent = "";
+try { googleVerificationContent = await readFile(googleVerificationFile, "utf8"); } catch {}
+const googleVerificationValid = googleVerificationContent.trim() === "google-site-verification: " + googleVerificationPath;
+report("Google verification file", googleVerificationValid,
+  googleVerificationValid ? "exact filename and content present" : "missing or content does not match Google-provided file");
 
 const catalogue = await readFile(path.join(root, "assets/js/destinations.js"), "utf8");
 const slugs = [...catalogue.matchAll(/\bslug\s*:\s*["']([^"']+)["']/g)].map((match) => match[1]);
@@ -170,6 +177,11 @@ if (process.env.LIVE_SITE_CHECK === "1") {
       url: siteBase + "sitemap.xml",
       validate: (body) => body.includes("<urlset") &&
         (body.match(/<loc>/g) || []).length === 16,
+    },
+    {
+      label: "Live Google verification file",
+      url: siteBase + googleVerificationPath,
+      validate: (body) => body.trim() === "google-site-verification: " + googleVerificationPath,
     },
     {
       label: "Live robots.txt",
