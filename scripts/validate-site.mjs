@@ -90,7 +90,15 @@ const robotsPath = path.join(root, "robots.txt");
 const sitemap = await readFile(sitemapPath, "utf8");
 const robots = await readFile(robotsPath, "utf8");
 
-const xmlWellFormed = /^\s*<\?xml version=["']1\.0["'] encoding=["']UTF-8["']\?>\s*<urlset\s+xmlns=["']https:\/\/www\.sitemaps\.org\/schemas\/sitemap\/0\.9["']>\s*(?:<url>\s*<loc>[^<>]+<\/loc>\s*<\/url>\s*)+<\/urlset>\s*$/i.test(sitemap);
+const urlOpenCount = (sitemap.match(/<url>/g) || []).length;
+const urlCloseCount = (sitemap.match(/<\/url>/g) || []).length;
+const locOpenCount = (sitemap.match(/<loc>/g) || []).length;
+const locCloseCount = (sitemap.match(/<\/loc>/g) || []).length;
+const xmlWellFormed = sitemap.trim().startsWith('<?xml version="1.0" encoding="UTF-8"?>') &&
+  sitemap.includes('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">') &&
+  sitemap.trim().endsWith('</urlset>') &&
+  urlOpenCount > 0 && urlOpenCount === urlCloseCount &&
+  locOpenCount === locCloseCount && locOpenCount === urlOpenCount;
 const sitemapUrls = [...sitemap.matchAll(/<loc>([^<>]+)<\/loc>/g)].map((match) => match[1].trim());
 const uniqueSitemapUrls = new Set(sitemapUrls);
 report("Sitemap XML structure", xmlWellFormed, xmlWellFormed ? "valid expected urlset structure" : "unexpected or malformed XML structure");
