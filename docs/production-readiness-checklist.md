@@ -96,3 +96,17 @@ See `docs/google-search-console-readiness.md` for the submission gate and post-s
 
 - [x] GitHub Pages workflow run `52684543906` for commit `3d286e258686340cca4b8652da56863ae0b37686` completed successfully.
 - [ ] Live homepage, destination directory and representative destination guide browser smoke tests remain outstanding; successful workflow completion is not proof of correct browser rendering.
+
+
+## Stage 71 source audit — 30 December 2026
+
+- [x] Re-fetched all 12 destination guide HTML files, the destination directory, the destination catalogue and both shared interaction scripts from the default branch.
+- [x] All 12 destination guides contain exactly one H1; their six internal guide-navigation fragment links resolve; no duplicate IDs were found.
+- [x] All inspected external links opened in a new tab include `rel="noopener"` or `rel="noreferrer"`.
+- [x] Confirmed each destination hero class has a corresponding CSS selector: Dublin's hero is defined in `dublin-guide.css`; the other 11 are defined in `city-guides.css`.
+- [x] Directory catalogue has 12 entries whose slugs match the 12 guide folders. Search/filter implementation and menu/search event handlers were reviewed at source level.
+- [ ] All destination guides currently contain no inline `<img>` elements; the hero visuals are CSS backgrounds. This is not automatically a defect, but it means guide image loading, image rights and meaningful image alternatives require a separate asset/visual review.
+- [ ] Live browser interaction is still not verified. Source inspection cannot prove that search, filters, menu behaviour, CSS rendering, external resources or responsive layouts work in real browsers.
+- [ ] Add automated JS syntax and route/link checks to a repeatable validation workflow; manually inspect the homepage search's region/country matching behaviour and test edge cases.
+
+Stage 71 is a source-level audit only. No production code was changed. The next milestone is a repeatable automated validation pass (JavaScript syntax, catalogue-to-folder route consistency and internal-link resolution), followed by browser/device smoke tests when a reliable live-browser path is available.
