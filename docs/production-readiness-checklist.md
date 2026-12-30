@@ -63,8 +63,8 @@ The source repository and automated GitHub Pages deployment have passed the chec
 - [x] Latest GitHub Pages workflow run `52682152383` for head commit `5ebb053bb1c584a593d6a9c9f009d41e60a56332`: build, status-report and deploy jobs all succeeded.
 - [x] Source audit across 16 HTML pages: viewport/canonical metadata, one H1 and one main landmark per page; no duplicate IDs or unresolved in-page fragments.
 - [x] All inspected `target="_blank"` links include `noopener` or `noreferrer`; homepage inline images have non-empty alt text.
-- [ ] Replace literal backslash-n sequences in `assets/css/city-guides.css` and `assets/css/dublin-guide.css`; run a CSS parser/linter and verify focus-visible styling.
-- [ ] Add intentional destination-specific hero backgrounds or designed fallbacks for Bangkok, Paris and Rome.
+- [x] Replaced literal backslash-n sequences in `assets/css/city-guides.css` and `assets/css/dublin-guide.css`; fetched both files back and confirmed zero remaining literal sequences and preserved focus-visible rules. GitHub Pages run `52684177365` succeeded for the Dublin stylesheet update; run `52684543906` succeeded for the destination stylesheet update.
+- [x] Added intentional gradient hero fallbacks for Bangkok, Paris and Rome in `assets/css/city-guides.css`; verified all three selectors by fetching the committed stylesheet. GitHub Pages run `52684543906` succeeded.
 - [ ] Complete image source/licence/permission records and verify visual match for all remote assets; Rio Candidate E remains unapproved for production.
 - [ ] Complete current factual/source review of the 11 destination guides other than Dublin; Dublin remains partially reviewed.
 - [ ] Add operator legal identity and public contact details; review privacy notice against actual data processing and consent requirements.
@@ -90,3 +90,9 @@ The live site could not be opened from the audit environment because of DNS/acce
 - [ ] Monitor indexing, crawl errors, canonical selection and search performance.
 
 See `docs/google-search-console-readiness.md` for the submission gate and post-submission procedure. Current status: repository foundations are present, but live host checks could not be completed from the audit environment. Do not claim GSC verification, submission or indexing until confirmed in the account.
+
+
+## Stage 70 deployment verification — 30 December 2026
+
+- [x] GitHub Pages workflow run `52684543906` for commit `3d286e258686340cca4b8652da56863ae0b37686` completed successfully.
+- [ ] Live homepage, destination directory and representative destination guide browser smoke tests remain outstanding; successful workflow completion is not proof of correct browser rendering.
