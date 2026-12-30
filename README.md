@@ -195,3 +195,10 @@ The repository includes a 16-URL sitemap, a robots.txt sitemap reference and can
 - Updated `destinations/rio-de-janeiro/index.html` with the Corcovado Train's published adult ticket and schedule information, escalator replacement/capacity/stair restrictions, Botanical Garden foreign visitor admission and opening hours, MetrôRio fare/contactless payment and Galeão BRT/metro connection details.
 - Added `docs/stage-98-rio-de-janeiro-visitor-information-audit.md`. This is a focused partial review, not a full Rio guide certification or browser/device test.
 - Overall website readiness remains **67%**; legal/commercial, image-rights, complete destination verification, Search Console and browser/device gates remain open.
+
+
+### Stage 99 — Cape Town visitor-information audit
+- Checked official Table Mountain Cableway ticket prices/operating conditions, Robben Island Museum tour fares/schedules/visitor FAQ, City of Cape Town MyCiTi card/payment guidance, Cape Town International Airport authorised transport information and City beach/hiking safety advice.
+- Updated `destinations/cape-town/index.html` with current published Cableway online adult fare and weather caveat, Robben Island non-South African ticket prices/seasonal departures/duration/early arrival, MyCiTi MyConnect payment requirements, airport authorised transport advice and specific beach/rip-current/hiking safety guidance.
+- Added `docs/stage-99-cape-town-visitor-information-audit.md`. This is a focused partial review, not a full Cape Town guide certification or browser/device test.
+- Overall website readiness remains **67%**; legal/commercial, image-rights, complete destination verification, Search Console and browser/device gates remain open.
