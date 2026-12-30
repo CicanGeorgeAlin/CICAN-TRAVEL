@@ -511,3 +511,31 @@ Official evidence reviewed:
 - MTA accessibility: https://www.mta.info/accessibility
 
 Stage 93 conclusion: New York City's guide now explains the authorised Statue of Liberty ferry and ticket distinctions, The Met's current admission rules, OMNY fare capping, JFK AirTrain charges, LaGuardia's free Q70 bus and practical accessibility checks. This remains a focused verification, not a complete guide audit. No readiness increase is awarded until the changed files pass validation and are confirmed deployed.
+
+
+## Stage 93 — New York City visitor-information verification — 30 December 2026
+
+- [x] Reviewed key attraction, public transport, airport transfer and accessibility statements against official National Park Service, venue, MTA/OMNY and airport operator sources.
+- [x] Statue of Liberty and Ellis Island: confirmed the islands are accessed only by Statue City Cruises, the NPS-authorised ferry operator. NPS does not charge a separate island admission fee; ferry transport is paid. The official operator lists general admission from $26, with pedestal/crown options requiring specific ticket access. NPS recommends advance purchase and warns against unauthorised ticket sellers. Guide now states these distinctions and links to the NPS and official ferry provider.
+- [x] The Metropolitan Museum of Art: confirmed current adult general admission $30, free admission for children 12 and under, and pay-what-you-wish eligibility for New York State residents and qualifying students from NY, NJ and CT. Confirmed Wednesday closure and date-specific opening hours; guide now links directly to the current plan-your-visit page rather than hardcoding hours that may change.
+- [x] OMNY / MTA: confirmed standard subway and local bus fare $3.00 and a $35 seven-day cap for subway and local bus travel. Fare-cap benefit requires using the same physical card or device on every ride; a physical bank card and its mobile-wallet version are treated as separate payment methods. The cap does not cover every transit service. Guide now explains the practical payment rule and links to OMNY/MTA.
+- [x] JFK: confirmed AirTrain terminal-to-terminal rides are free, while journeys to/from Jamaica or Howard Beach are currently $8.75. AirTrain connects to subway and LIRR; its stations are accessible. Guide now explains the separate AirTrain charge and transfer points.
+- [x] LaGuardia: confirmed the Q70 LGA Link is free and connects Terminals B and C to Jackson Heights–Roosevelt Avenue and 74 St–Broadway transit hubs; official airport information also confirms MTA bus accessibility. Guide now gives the free Q70 connection and direct airport link.
+- [x] Accessibility: expanded guide advice to use MTA's accessible station map, trip planner and live elevator/escalator status rather than assuming all subway stations are step-free.
+- [x] Updated the New York City guide with the above practical details and direct official links.
+- [ ] This is a focused review, not a complete audit of every guide statement, every attraction, all seasonal schedules, all borough transit disruptions, Newark airport transfer options or every accessibility route.
+- [ ] Live deployment and automated validation pending.
+
+Official evidence reviewed:
+- NPS Statue of Liberty fees and authorised ferry: https://www.nps.gov/stli/planyourvisit/fees.htm
+- NPS Statue of Liberty visit planning: https://www.nps.gov/stli/planyourvisit/index.htm
+- Statue City Cruises: https://statuecitycruises.com/en-us/
+- The Met plan your visit: https://www.metmuseum.org/plan-your-visit
+- OMNY weekly fare cap: https://omny.info/fares
+- OMNY fare cap FAQ: https://omny.info/faq/fare-cap
+- MTA subway and bus fares: https://www.mta.info/fares-tolls/subway-bus
+- JFK AirTrain: https://www.jfkairport.com/transportation/airtrain
+- LaGuardia public transport: https://www.laguardiaairport.com/transportation/public-transport
+- MTA accessibility: https://www.mta.info/accessibility
+
+Stage 93 conclusion: New York City's guide now explains the authorised Statue of Liberty ferry and ticket distinctions, The Met's current admission rules, OMNY fare capping, JFK AirTrain charges, LaGuardia's free Q70 bus and practical accessibility checks. This remains a focused verification, not a complete guide audit. No readiness increase is awarded until the changed files pass validation and are confirmed deployed.
