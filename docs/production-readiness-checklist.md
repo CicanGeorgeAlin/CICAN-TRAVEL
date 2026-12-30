@@ -433,3 +433,26 @@ Official evidence reviewed:
 - ATAC accessibility: https://www.atac.roma.it/en/utility/transport-accessibility
 
 Stage 90 conclusion: the Rome guide now contains more specific, source-grounded booking, seasonal-hours, ticket-validity and accessibility guidance. The guide remains subject to deployment checks and a wider claim/source audit. No readiness increase is awarded until the changed files pass validation and are confirmed live.
+
+
+## Stage 91 — Tokyo visitor-information verification — 30 December 2026
+
+- [x] Reviewed the Tokyo guide's museum, major attraction, subway ticket and accessibility notes against official Tokyo visitor, museum and transport operator information.
+- [x] Tokyo National Museum: confirmed standard collection exhibition hours of 09:30–17:00, last admission 30 minutes before closing, normal Monday closure with holiday exceptions, and adult collection admission of ¥1,000. Special exhibitions and gallery schedules can differ; guide now links directly to the current hours, admissions and closures page.
+- [x] Tokyo Skytree: checked the Tokyo official visitor guide's published schedule, including day/season variation and last entry 60 minutes before closing. Guide now directs visitors to check the date-specific schedule rather than publishing a single fixed daily opening time.
+- [x] Tokyo Subway Ticket: confirmed through Toei Transportation that the ticket provides unlimited travel on both Toei Subway and Tokyo Metro for 24, 48 or 72 hours, with published adult prices ¥1,000, ¥1,500 and ¥2,000 respectively. GO TOKYO confirms that JR lines are not covered by the subway pass. Guide now makes this operator boundary explicit.
+- [x] Accessibility: checked GO TOKYO's accessibility guide, which describes elevators, accessible toilets and wheelchair spaces on much of the rail network, while advising advance route planning. Guide now cautions that transfers, exits, corridors and individual facilities can complicate a step-free journey.
+- [x] Updated the Tokyo guide with the above practical details and direct official links.
+- [ ] This is a focused review, not verification of every Tokyo guide claim, all attraction rules, all external URLs, every fare product, all station lift status or date-specific disruption.
+- [ ] Live deployment and automated validation pending.
+
+Official evidence reviewed:
+- Tokyo National Museum visitor information: https://www.tnm.jp/modules/r_free_page/index.php?id=113&lang=en
+- Tokyo National Museum FAQ: https://www.tnm.jp/modules/r_free_page/?id=156&lang=en
+- Tokyo Skytree visitor information (GO TOKYO): https://www.gotokyo.org/en/spot/6/index.html
+- Tokyo Subway Ticket (Toei Transportation): https://www.kotsu.metro.tokyo.jp/eng/tickets/
+- Tokyo subway guide (GO TOKYO): https://www.gotokyo.org/en/plan/getting-around/subways/index.html
+- Tokyo accessibility guide (GO TOKYO): https://www.gotokyo.org/en/plan/accessibility/
+- Tokyo Metro airport ticket information: https://www.tokyometro.jp/en/ticket/airport_bus/index.html
+
+Stage 91 conclusion: Tokyo's guide now explains key museum opening/admission rules, the scope and current published prices of the tourist subway pass, and practical accessibility caveats. This remains a focused verification, not a complete guide audit. No readiness increase is awarded until the changed files pass validation and are confirmed deployed.
