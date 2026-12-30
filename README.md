@@ -215,3 +215,11 @@ The repository includes a 16-URL sitemap, a robots.txt sitemap reference and can
 - Updated the Rome guide using official sources for Colosseum ticketing/hours, Vatican Museums schedules/fares, Trevi Fountain visitor access, ATAC tickets/contactless payment and airport transfers.
 - Added `docs/stage-101-rome-visitor-information-audit.md`. This is a focused partial review, not full destination certification or browser/device testing.
 - Overall website readiness remains **67%**; production gates remain open.
+
+
+### Stage 102 — Tokyo visitor-information audit
+- Checked official Tokyo National Museum hours/admission/holiday notices, Meiji Jingu seasonal opening, Tokyo Metro/Toei tourist ticket details, GO TOKYO IC-card/contactless guidance and airport overview.
+- Updated `destinations/tokyo/index.html` with verified museum hours/price/closure guidance, Meiji Jingu seasonal access, Tokyo Subway Ticket coverage/prices, IC-card options and contactless exclusions. Removed a generic observation-deck last-entry claim that needed venue-specific verification.
+- Added `docs/stage-102-tokyo-visitor-information-audit.md` and updated the destination freshness register.
+- This is a focused partial review, not full Tokyo guide certification or browser/device testing. Airport fares/routes, Tokyo Skytree ticketing, further attraction details, accessibility and full link checks remain open.
+- Overall website readiness remains **67%**; production gates remain open.
