@@ -90,8 +90,8 @@ const robotsPath = path.join(root, "robots.txt");
 const sitemap = await readFile(sitemapPath, "utf8");
 const robots = await readFile(robotsPath, "utf8");
 
-const xmlWellFormed = /^\\s*<\\?xml version=["']1\\.0["'] encoding=["']UTF-8["']\\?>\\s*<urlset\\s+xmlns=["']https:\\/\\/www\\.sitemaps\\.org\\/schemas\\/sitemap\\/0\\.9["']>\\s*(?:<url>\\s*<loc>[^<>]+<\\/loc>\\s*<\\/url>\\s*)+<\\/urlset>\\s*$/i.test(sitemap);
-const sitemapUrls = [...sitemap.matchAll(/<loc>([^<>]+)<\\/loc>/g)].map((match) => match[1].trim());
+const xmlWellFormed = /^\s*<\?xml version=["']1\.0["'] encoding=["']UTF-8["']\?>\s*<urlset\s+xmlns=["']https:\/\/www\.sitemaps\.org\/schemas\/sitemap\/0\.9["']>\s*(?:<url>\s*<loc>[^<>]+<\/loc>\s*<\/url>\s*)+<\/urlset>\s*$/i.test(sitemap);
+const sitemapUrls = [...sitemap.matchAll(/<loc>([^<>]+)<\/loc>/g)].map((match) => match[1].trim());
 const uniqueSitemapUrls = new Set(sitemapUrls);
 report("Sitemap XML structure", xmlWellFormed, xmlWellFormed ? "valid expected urlset structure" : "unexpected or malformed XML structure");
 report("Sitemap URL inventory", xmlWellFormed && sitemapUrls.length === 16 && uniqueSitemapUrls.size === 16,
@@ -125,7 +125,7 @@ report("Sitemap URL targets", sitemapTargetsValid, "all sitemap URLs map to repo
 let canonicalValid = true;
 for (const file of htmlFiles) {
   const source = await readFile(file, "utf8");
-  const matches = [...source.matchAll(/<link\\b(?=[^>]*\\brel=["']canonical["'])[^>]*\\bhref=["']([^"']+)["'][^>]*>/gi)];
+  const matches = [...source.matchAll(/<link\b(?=[^>]*\brel=["']canonical["'])[^>]*\bhref=["']([^"']+)["'][^>]*>/gi)];
   const relativePath = relative(file);
   const expectedSuffix = relativePath === "index.html" ? "" :
     (relativePath.endsWith("/index.html") ? relativePath.slice(0, -"index.html".length) :
@@ -140,7 +140,7 @@ for (const file of htmlFiles) {
 report("Canonical URL consistency", canonicalValid, htmlFiles.length + " HTML pages checked");
 
 const expectedSitemapDirective = "Sitemap: " + siteBase + "sitemap.xml";
-const robotsLines = robots.split(/\\r?\\n/).map((line) => line.trim()).filter(Boolean);
+const robotsLines = robots.split(/\r?\n/).map((line) => line.trim()).filter(Boolean);
 const robotsValid = robotsLines.includes("User-agent: *") &&
   robotsLines.includes("Allow: /") &&
   robotsLines.filter((line) => /^Sitemap:/i.test(line)).length === 1 &&
