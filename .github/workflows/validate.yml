@@ -35,5 +35,7 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: "22"
-      - name: Run source validation
+      - name: Run source and live-site validation
+        env:
+          LIVE_SITE_CHECK: ${{ github.event_name != 'pull_request' && '1' || '0' }}
         run: node scripts/validate-site.mjs
