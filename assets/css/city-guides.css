@@ -6,4 +6,6 @@
 .rio-hero{background:linear-gradient(90deg,rgba(8,15,10,.88),rgba(8,15,10,.32)),url("https://images.unsplash.com/photo-1483729558449-99ef09a8c325?auto=format&fit=crop&w=2200&q=88") center 48%/cover}
 .cape-town-hero{background:linear-gradient(90deg,rgba(8,15,10,.88),rgba(8,15,10,.32)),url("https://images.unsplash.com/photo-1580060839134-75a5edca2e99?auto=format&fit=crop&w=2200&q=88") center 48%/cover}
 .marrakech-hero{background:linear-gradient(90deg,rgba(8,15,10,.88),rgba(8,15,10,.34)),url("https://images.unsplash.com/photo-1539020140153-e479b8c22e70?auto=format&fit=crop&w=2200&q=88") center 48%/cover}
-\n/* Keyboard accessibility for destination guides */\n:where(a,button,input,[tabindex]):focus-visible{outline:3px solid #879b55;outline-offset:4px}\n
+
+/* Keyboard accessibility for destination guides */
+:where(a,button,input,[tabindex]):focus-visible{outline:3px solid #879b55;outline-offset:4px}
