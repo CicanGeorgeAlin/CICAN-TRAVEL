@@ -53,6 +53,12 @@ const sameRoutes = slugs.length === 12 &&
 report("Destination catalogue routes", sameRoutes,
   slugs.length + " unique catalogue slugs; " + guideFolders.length + " guide folders");
 
+const directoryHtml = await readFile(path.join(root, "destinations", "index.html"), "utf8");
+const directoryLinks = [...directoryHtml.matchAll(/href=["']\\.\\/([^/"']+)\\//g)].map((match) => match[1]);
+const directoryHasEveryGuide = slugs.every((slug) => directoryLinks.includes(slug));
+report("Crawlable destination directory links", directoryHasEveryGuide,
+  directoryLinks.length + " static destination links; expected all " + slugs.length);
+
 const ignoredSchemes = /^(?:[a-z][a-z0-9+.-]*:|\/\/)/i;
 let localReferenceCount = 0;
 for (const htmlFile of htmlFiles) {
