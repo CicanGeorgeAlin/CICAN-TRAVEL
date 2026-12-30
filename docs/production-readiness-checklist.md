@@ -320,3 +320,28 @@ Stage 85 conclusion: all 16 URLs advertised by the sitemap are independently rea
 - [ ] The remaining guide pages still require full factual freshness and source verification; metadata presence alone is not evidence of content quality or rankings.
 
 Stage 86 conclusion: the directory search snippet now better represents its actual guide collection. This is a focused metadata improvement, not evidence of improved rankings or indexing.
+
+
+## Stage 87 — Destination guide source-link inventory — 30 December 2026
+
+- [x] Reviewed external reference links across all 12 destination guides.
+- [x] Every guide contains links to relevant official or authoritative visitor, attraction, transport, heritage, museum, park or government sources.
+- [x] Inventory found 178 external-link occurrences and 147 unique URLs across the 12 guides.
+- [x] Per-guide inventory:
+  - Dublin: 41 occurrences, 37 unique URLs, 18 domains.
+  - Paris: 12 occurrences, 10 unique URLs, 8 domains.
+  - Rome: 13 occurrences, 12 unique URLs, 7 domains.
+  - Tokyo: 14 occurrences, 13 unique URLs, 7 domains.
+  - Bangkok: 13 occurrences, 12 unique URLs, 7 domains.
+  - New York City: 13 occurrences, 10 unique URLs, 9 domains.
+  - Mexico City: 11 occurrences, 7 unique URLs, 5 domains.
+  - Sydney: 12 occurrences, 12 unique URLs, 10 domains.
+  - Queenstown: 13 occurrences, 7 unique URLs, 6 domains.
+  - Rio de Janeiro: 12 occurrences, 11 unique URLs, 5 domains.
+  - Cape Town: 11 occurrences, 10 unique URLs, 8 domains.
+  - Marrakech: 13 occurrences, 6 unique URLs, 6 domains.
+- [x] Identified higher repeated-link counts in Queenstown and Marrakech, and comparatively low unique-source counts in Mexico City and Marrakech, as priorities for deeper editorial review.
+- [ ] This was a source-link inventory only. It does not confirm that all 147 URLs currently resolve, that their contents support every associated statement, or that attraction hours, ticket rules, fares, closures and access information are current.
+- [ ] Next source audit should verify the most time-sensitive practical claims against the linked official source, record review date and evidence, and replace weak or outdated references where needed.
+
+Stage 87 conclusion: all 12 guides have an external source foundation, but source freshness and claim-level provenance remain incomplete. No readiness increase is awarded for link counting alone.
