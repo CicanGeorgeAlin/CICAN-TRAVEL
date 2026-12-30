@@ -9,3 +9,6 @@
 
 /* Keyboard accessibility for destination guides */
 :where(a,button,input,[tabindex]):focus-visible{outline:3px solid #879b55;outline-offset:4px}
+.bangkok-hero{background:radial-gradient(ellipse at 78% 24%,rgba(191,133,61,.38),transparent 34%),linear-gradient(120deg,#172b2a 0%,#34524c 48%,#8a6546 100%);}
+.paris-hero{background:radial-gradient(ellipse at 78% 25%,rgba(202,177,142,.34),transparent 34%),linear-gradient(120deg,#202a3c 0%,#46566a 52%,#927f70 100%);}
+.rome-hero{background:radial-gradient(ellipse at 78% 24%,rgba(197,155,94,.36),transparent 34%),linear-gradient(120deg,#382c25 0%,#69513b 52%,#a28a69 100%);}
