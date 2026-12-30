@@ -147,3 +147,10 @@
 - Container download failed; no local image bytes or browser crop screenshots.
 - Source is 3:2. Hypothetical 16:9 cover crops ~15.6% of source height; 4:5 crops ~40% of source width. Central mountain should remain in a centred mobile crop, with less side context. Not live-render measurements.
 - Candidate E advances to controlled non-production preview only; not production-approved. Existing Rio image URL unchanged. Overall website readiness remains **66%**. See [Stage 66 report](docs/stage-66-rio-candidate-e-high-resolution-crop-review.md).
+
+
+### Stage 67 — Rio Candidate E preview-route reproducibility check
+- Re-fetched the Stage 66 report and retried the exact 1,280 px Wikimedia thumbnail URL. The available web inspection route returned an inaccessible-page error; this does not prove the image is unavailable to ordinary browsers.
+- Checked the connected tool inventory: no suitable browser-rendering or screenshot-testing tool was exposed. No local image bytes or rendered desktop/mobile screenshots were obtained.
+- A source-level mockup or crop calculation would not verify real image delivery, responsive crop, text placement or contrast, so no browser-test claim is made.
+- Candidate E remains research-only and **not production-approved**. Existing Rio image URL/CSS remain unchanged. Overall website readiness remains **66%**. See [Stage 67 report](docs/stage-67-rio-preview-route-reproducibility-check.md).
