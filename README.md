@@ -139,3 +139,11 @@
 - Candidate F: [Sugarloaf Cable Car](https://commons.wikimedia.org/wiki/File:Sugarloaf_Cable_Car,_Rio_de_Janeiro,_Brazil_24.jpg), 6,174 × 3,798 px, CC0 1.0; close-up cable-car cabin with passengers, better for attraction card than main hero.
 - Candidate G: [Mountain silhouette at sunset](https://commons.wikimedia.org/wiki/File:Mountain_silhouette_at_sunset_in_Rio_de_Janeiro,_Brazil.jpg), 8,061 × 5,374 px, CC0 1.0; dark foreground, secondary only.
 - Candidate E preferred for next crop test. No local files or browser crops; no production URL changed. Overall website readiness remains **66%**. See [Stage 65 report](docs/stage-65-less-panoramic-rio-candidate-review.md).
+
+
+### Stage 66 — Rio Candidate E high-resolution preview and crop assessment
+- Reopened the Commons page: Wilfredor own work, 11 September 2023, 8,088 × 5,392 px original, CC0 1.0.
+- Opened 3,840 × 2,560 and 1,280 × 853 previews. The central Sugarloaf Mountain, summit cable station/cables, forested slopes, waterfront buildings and bay are clearly visible.
+- Container download failed; no local image bytes or browser crop screenshots.
+- Source is 3:2. Hypothetical 16:9 cover crops ~15.6% of source height; 4:5 crops ~40% of source width. Central mountain should remain in a centred mobile crop, with less side context. Not live-render measurements.
+- Candidate E advances to controlled non-production preview only; not production-approved. Existing Rio image URL unchanged. Overall website readiness remains **66%**. See [Stage 66 report](docs/stage-66-rio-candidate-e-high-resolution-crop-review.md).
