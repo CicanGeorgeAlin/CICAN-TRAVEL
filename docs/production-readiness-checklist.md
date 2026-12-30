@@ -122,3 +122,14 @@ Stage 71 is a source-level audit only. No production code was changed. The next 
 - [ ] Convert these checks into a committed repeatable CI validation script/workflow in a later stage so future changes are checked automatically on every relevant push.
 
 Stage 72 completed as a source-validation pass. No production application code was changed.
+
+
+## Stage 73 repeatable source validation — 30 December 2026
+
+- [x] Added `scripts/validate-site.mjs` to check JavaScript syntax with Node, destination catalogue slug uniqueness and guide-folder consistency, HTML page inventory, and local `href`/`src` targets.
+- [x] Added `.github/workflows/validate.yml` to run the validation script on relevant pushes and pull requests to `main`, and on manual dispatch.
+- [x] Fetched both committed files back from the default branch and confirmed their contents are present.
+- [ ] GitHub Actions execution for the new validation workflow is not yet confirmed; the commit-run lookup returned no workflow run. Do not mark the automated CI checks as passed until a real run and its job result are visible.
+- [ ] Browser/device, external-link, image-rights, destination freshness, legal/privacy and live Google Search Console checks remain outstanding.
+
+Stage 73 adds repeatable validation infrastructure; it does not itself prove the script has passed on GitHub Actions or validate browser behaviour.
