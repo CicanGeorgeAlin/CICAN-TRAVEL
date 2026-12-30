@@ -292,3 +292,17 @@ Stage 82 conclusion: the launch procedure and exact property/sitemap details are
 - [ ] Search Console sitemap processing, URL inspection results and Google indexing remain unconfirmed.
 
 Stage 84 conclusion: the verification file is deployed and independently confirmed live, and the user has confirmed Search Console ownership verification. The next Search Console task is to submit the sitemap and later inspect its processing status. Google indexing and rankings are not implied by ownership verification or sitemap submission.
+
+
+## Stage 85 — Live sitemap destination coverage — 30 December 2026
+
+- [x] Extended `scripts/validate-site.mjs` to request every URL listed in `sitemap.xml` from the live GitHub Pages host.
+- [x] Each URL must return a successful HTTP response and HTML containing a page title and H1.
+- [x] Added bounded retries for transient host/deployment timing issues.
+- [x] Validation run `52733634573` completed its validation step successfully for commit `75acde60c98cd6e3b159cc035bcc52ebc888731a`.
+- [x] All 16 sitemap URLs returned HTTP 200 and expected HTML title/H1 content.
+- [x] Existing checks also passed: JavaScript syntax, 16-page inventory, exact Google verification file, 12 destination routes, 158 local references, sitemap XML and URL inventory, sitemap-to-repository targets, 16 canonical URLs and robots.txt.
+- [x] Live checks passed for homepage, sitemap, Google verification file and robots.txt.
+- [ ] This does not confirm Googlebot fetch, sitemap processing inside Search Console, indexing, ranking, or full visual/browser accessibility.
+
+Stage 85 conclusion: all 16 URLs advertised by the sitemap are independently reachable from the GitHub Actions runner and return expected HTML. This clears a useful site-side availability check; the Search Console "could not be read" report still needs to be rechecked after Google's next processing attempt.
