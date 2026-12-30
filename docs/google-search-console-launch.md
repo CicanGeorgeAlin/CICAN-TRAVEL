@@ -4,11 +4,11 @@ Last reviewed: 30 December 2026
 
 ## Verified site details
 
-- Public site: https://cicangeorgealin.github.io/CICAN-TRAVEL/
+- Public site: https://cicantravel.com/
 - Recommended Search Console property: URL-prefix property
-  `https://cicangeorgealin.github.io/CICAN-TRAVEL/`
-- Sitemap: https://cicangeorgealin.github.io/CICAN-TRAVEL/sitemap.xml
-- robots.txt: https://cicangeorgealin.github.io/CICAN-TRAVEL/robots.txt
+  `https://cicantravel.com/`
+- Sitemap: https://cicantravel.com/sitemap.xml
+- robots.txt: https://cicantravel.com/robots.txt
 - Current sitemap source contains 16 unique page URLs.
 - Live homepage, sitemap and robots.txt each returned HTTP 200 from a GitHub Actions runner in successful validation run `52731484036`.
 - Current homepage source does not contain a `google-site-verification` meta tag.
@@ -19,10 +19,10 @@ Last reviewed: 30 December 2026
 2. Sign in using the Google account that should own CICAN TRAVEL.
 3. Add a property if it is not already present.
 4. Choose **URL prefix**, not Domain, and enter exactly:
-   `https://cicangeorgealin.github.io/CICAN-TRAVEL/`
+   `https://cicantravel.com/`
 5. If this exact property already exists, select it instead of creating a duplicate.
 
-A URL-prefix property is appropriate because this is a GitHub Pages project path, not a custom domain with DNS records controlled by the project owner.
+Use the HTTPS URL-prefix property for the custom domain. The domain is registered with Wix and its DNS points to GitHub Pages; Wix remains the DNS provider.
 
 ## 2. Verify ownership with the HTML tag
 
@@ -57,10 +57,10 @@ Google's official Sitemaps report guide: https://support.google.com/webmasters/a
 
 Use URL Inspection for these representative URLs:
 
-- Homepage: https://cicangeorgealin.github.io/CICAN-TRAVEL/
-- Destination directory: https://cicangeorgealin.github.io/CICAN-TRAVEL/destinations/
-- Dublin guide: https://cicangeorgealin.github.io/CICAN-TRAVEL/destinations/dublin/
-- Paris guide: https://cicangeorgealin.github.io/CICAN-TRAVEL/destinations/paris/
+- Homepage: https://cicantravel.com/
+- Destination directory: https://cicantravel.com/destinations/
+- Dublin guide: https://cicantravel.com/destinations/dublin/
+- Paris guide: https://cicantravel.com/destinations/paris/
 
 For each URL, review:
 - Page fetch
