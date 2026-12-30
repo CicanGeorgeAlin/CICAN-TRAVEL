@@ -23,7 +23,7 @@ This register records the current maintenance gap in the 12 destination guides. 
 | Bangkok | 13 | Recheck required |
 | New York City | 13 | Recheck required |
 | Mexico City | 11 | Recheck required |
-| Sydney | 12 | Recheck required |
+| Sydney | 12 | Partial review — Stage 96 (30 Dec 2026); Opera House, coastal walk, Botanic Garden and selected transport details checked |
 | Queenstown | 13 | Recheck required |
 | Rio de Janeiro | 12 | Recheck required |
 | Cape Town | 11 | Recheck required |
@@ -109,3 +109,14 @@ This is a **partial review**, not a full guide certification. Other monument ope
 ## Next review
 
 Stage 96 should continue with Sydney, using the same evidence-first sequence: official attraction access and booking, transit/payment and airport connections, safety/seasonal conditions, itinerary dependencies, then a clearly scoped report. Do not mark the destination fully reviewed merely because one topic has been checked.
+
+
+## Stage 96 — Sydney partial visitor-information review (30 December 2026)
+
+Checked official Sydney Opera House tour/access pages, Waverley Council's Bondi–Coogee coastal walk page, Botanic Gardens of Sydney visitor/accessibility pages, and Transport for NSW Opal fare, contactless and airport-transport pages. The guide now distinguishes the standard Opera House tour from its stair-free option; records the coastal walk's distance, duration, terrain and limitations; adds Botanic Garden entry/hours/accessibility qualifications; explains adult Opal caps; and distinguishes the airport station access fee from ordinary network fares while listing official airport bus alternatives.
+
+Sydney remains **partially reviewed**. Other attraction and neighbourhood claims, complete link checks, all itinerary details, live/browser/device testing and on-site accessibility remain outstanding. See `docs/stage-96-sydney-visitor-information-audit.md`.
+
+## Next review
+
+Stage 97: Queenstown. Prioritise official attraction and conservation access, transport/payment and airport connections, outdoor/weather safety, route/track conditions, itinerary dependencies and source-link checks. Do not mark the guide fully reviewed until the wider checks are complete.
