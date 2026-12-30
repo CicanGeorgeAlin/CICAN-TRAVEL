@@ -171,3 +171,16 @@ Stage 75 is partially complete: GitHub confirms successful deployment, and repos
 - [ ] These are repository-source checks only. They do not prove live HTTP status, actual Googlebot access, sitemap fetchability or Search Console ownership/submission.
 
 Stage 76 implementation is committed; automated execution is pending.
+
+
+## Stage 77 — diagnose and repair SEO validator — 30 December 2026
+
+- [x] Inspected failed validation run `52729134901` and identified over-escaped regular-expression literals causing a JavaScript syntax error.
+- [x] Corrected the regular-expression literals in commit `501619fe8067383e914dddcc7c13b9478c4ee0e5`.
+- [x] Re-ran validation and inspected job output. Existing checks passed, as did sitemap target mapping, canonical consistency and robots.txt reference; sitemap structural check failed because its initial strict pattern did not match the repository's XML formatting.
+- [x] Replaced the strict sitemap pattern with structural checks for opening/closing urlset, matching url/loc tag counts and non-empty loc entries.
+- [ ] Validation run `52729408860` for the preceding correction was still in progress at the time of this record; final result must be checked before declaring Stage 77 passed.
+- [ ] A later correction commit `b4550099bdfee96998c53bbef971125129f8fdb6` further simplified the sitemap structure check. Its workflow run is pending.
+- [ ] No live-host HTTP or Google Search Console verification is implied by these repository tests.
+
+Stage 77 remains in verification until the latest Site validation run completes successfully.
