@@ -539,3 +539,31 @@ Official evidence reviewed:
 - MTA accessibility: https://www.mta.info/accessibility
 
 Stage 93 conclusion: New York City's guide now explains the authorised Statue of Liberty ferry and ticket distinctions, The Met's current admission rules, OMNY fare capping, JFK AirTrain charges, LaGuardia's free Q70 bus and practical accessibility checks. This remains a focused verification, not a complete guide audit. No readiness increase is awarded until the changed files pass validation and are confirmed deployed.
+
+
+## Stage 94 — Mexico City visitor-information verification — 30 December 2026
+
+- [x] Reviewed major museum/archaeological-site hours, visitor charges, transport fare and airport access statements against official INAH, museum, Metro and airport sources.
+- [x] Templo Mayor: INAH's current visitor listing gives Tuesday–Sunday 09:00–17:00 and admission MXN $105 for Mexican visitors / MXN $210 for foreign visitors. The museum and archaeological zone are presented as one visit; the site is normally closed Mondays. Guide now links to the English INAH listing.
+- [x] National Museum of Anthropology: INAH lists Tuesday–Sunday 09:00–18:00 and admission MXN $105 national / MXN $210 foreign visitors. The official listing includes accessibility services. Guide now provides the schedule and foreign admission, with a direct source link.
+- [x] Chapultepec Castle / National Museum of History: INAH lists Tuesday–Sunday 09:00–17:00 and MXN $105 national / MXN $210 foreign admission. Guide now notes Monday closure and the elevated approach to the castle.
+- [x] Frida Kahlo Museum: confirmed weekday-specific hours and Monday closure on the museum's official site; the museum directs visitors to its own official ticket portal and notes that some areas are wheelchair accessible. Guide now warns that accessibility is partial rather than implying full step-free access, and links to the official ticket portal.
+- [x] Mexico City Metro: official network information lists a MXN $5 single-journey fare and different opening hours by weekday: Monday–Friday 05:00–24:00, Saturday 06:00–24:00, Sundays/holidays 07:00–24:00. Guide now states these current published details and links to the Metro's official service page and map.
+- [x] AICM airport access: confirmed Metro Terminal Aérea station is by Terminal 1 and AICM's published Metro fare is MXN $5. Official airport information lists Metrobús access at both terminals.
+- [x] Airport Metrobús distinction: AICM's 2026 notices distinguish the Quetzalcóatl route between Amajac and the airport (MXN $30) from the inter-terminal Metrobús service (MXN $6 per trip from 16 November 2026). Guide now flags the distinction and warns that boarding points can change during airport works.
+- [x] Updated the Mexico City guide with official attraction, transport, airport and accessibility information.
+- [ ] This is a focused review, not a complete audit of every guide statement, all attraction temporary closures, every transport operator's current fare/payment arrangements, every airport transfer option or all accessibility routes.
+- [ ] Live deployment and automated validation pending.
+
+Official evidence reviewed:
+- Templo Mayor / INAH English visitor listing: https://lugares.inah.gob.mx/en/node/5573
+- National Museum of Anthropology / INAH: https://lugares.inah.gob.mx/es/node/4237
+- Chapultepec Castle / INAH: https://lugares.inah.gob.mx/es/node/4682
+- Frida Kahlo Museum: https://www.museofridakahlo.org.mx/
+- Official Frida Kahlo ticket portal: https://boletos.museofridakahlo.org.mx/es/tickets/museo-frida-kahlo-cdmx
+- Mexico City Metro network and fare: https://www.metro.cdmx.gob.mx/mapa-de-la-red-google
+- AICM Metro access: https://www.aicm.com.mx/passengers/services/service-providers/transportation/metro
+- AICM Metrobús airport route: https://www.aicm.com.mx/pasajeros-del-aibjcm-pueden-llegar-a-su-vuelo-en-metrobus/24-02-2026
+- AICM inter-terminal Metrobús fare notice (16 November 2026): https://www.aicm.com.mx/a-partir-del-16-de-noviembre-de-2026-el-servicio-de-metrobus-entre-terminales-del-aibjcm-cuesta-6-00-pesos
+
+Stage 94 conclusion: Mexico City's guide now contains specific official hours and admission for three major INAH sites, the Frida Kahlo Museum's current timed-entry and partial-accessibility caveats, Metro fare and hours, and an important distinction between two airport Metrobús fares. This remains a focused verification, not a complete guide audit. No readiness increase is awarded until the changed files pass validation and are confirmed deployed.
