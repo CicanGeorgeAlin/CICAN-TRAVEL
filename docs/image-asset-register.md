@@ -575,3 +575,15 @@
 - Candidate E remains the lead test candidate; Candidate F is secondary. Neither is production-approved. No production CSS or metadata changed.
 - Full record: docs/stage-97-queenstown-hero-responsive-crop-review.md.
 - Overall website readiness remains **67%**.
+
+
+## Stage 98 — Isolated Queenstown Candidate E preview (31 December 2026)
+
+- Added `previews/queenstown-candidate-e.html`, a separate non-production preview with desktop, tablet and mobile test panels, semantic alt text, browser-side image load/error indicators and a source credit.
+- The source is Vishal Makwana's Commons photograph, recorded as CC BY 2.0. The preview includes attribution/licence/change-notice wording.
+- The preview uses the Commons Special:FilePath redirect endpoint, not an unverified upload.wikimedia.org hash URL.
+- Preview source and Stage 98 record are committed and re-fetched. Browser image loading, actual visual crop, contrast and accessibility have not yet been verified.
+- Candidate E remains NOT APPROVED FOR PRODUCTION. Production Queenstown CSS, HTML and social metadata are unchanged.
+- Preview: https://cicangeorgealin.github.io/CICAN-TRAVEL/previews/queenstown-candidate-e.html
+- Full record: `docs/stage-98-queenstown-candidate-e-preview.md`.
+- Overall website readiness remains **67%**.
