@@ -245,10 +245,16 @@ if (process.env.LIVE_SITE_CHECK === "1") {
     const contentType = response.headers.get("content-type") || "";
     imageDetail = "HTTP " + response.status + " at " + response.url + "; content-type " + contentType;
     imagePassed = response.ok && contentType.toLowerCase().startsWith("image/");
+    if (response.status === 429) {
+      // Wikimedia rate limiting is inconclusive, not proof that the image is unavailable.
+      console.log("WARN Queenstown Candidate E image endpoint: Wikimedia rate-limited this runner (HTTP 429); endpoint availability not determined in this run");
+    } else {
+      report("Queenstown Candidate E image endpoint", imagePassed, imageDetail);
+    }
   } catch (error) {
     imageDetail = error.name + ": " + error.message;
+    report("Queenstown Candidate E image endpoint", false, imageDetail);
   }
-  report("Queenstown Candidate E image endpoint", imagePassed, imageDetail);
   // Check every URL advertised in the sitemap, not just the sitemap file itself.
   const pageResults = await Promise.all(sitemapUrls.map(async (url) => {
     let detail = "no successful response";
