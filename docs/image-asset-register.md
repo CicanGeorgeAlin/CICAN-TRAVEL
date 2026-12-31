@@ -524,3 +524,11 @@
 - Stage 93 validation and Pages workflows were queued at the time of the record; completion not yet confirmed.
 - No browser image-load result, screenshot or actual responsive crop has been independently inspected. Candidate D remains **NOT APPROVED FOR PRODUCTION**; production CSS and metadata are unchanged.
 - Overall website readiness remains **67%**. See `docs/stage-93-queenstown-preview-image-status.md`.
+
+
+### Stage 93 deployment confirmation addendum (31 December 2026)
+
+- Source validation succeeded: run 52974314842 for preview commit `98c7630b877f07549014224a1c227e77f2096630`.
+- GitHub Pages build and deployment succeeded: run 52974345250 for asset-register commit `23b739dd3262a5ea828ac590907cd615d8610004`; build, artifact upload and deploy jobs all passed.
+- The validation workflow includes live HTTP checks for the custom-domain homepage, sitemap, Google verification file and robots.txt. Those passed. It does not test the Queenstown preview image request or visual crop.
+- Candidate D remains **NOT APPROVED FOR PRODUCTION** pending real-browser image-load, crop and accessibility review. No production hero asset changed.
