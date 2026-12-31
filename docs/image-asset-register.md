@@ -598,3 +598,14 @@
 - Preview: https://cicangeorgealin.github.io/CICAN-TRAVEL/previews/queenstown-candidate-e.html
 - Full record: docs/stage-99-queenstown-candidate-e-deployment-qa.md.
 - Overall website readiness remains **67%**.
+
+
+## Stage 100 — Automated live preview and image-endpoint smoke checks (31 December 2026)
+
+- Extended `scripts/validate-site.mjs` with a live HTTP check for the deployed Candidate E preview HTML and a HEAD request to the Commons Special:FilePath endpoint. The latter follows redirects and requires a successful image/* content type.
+- The checks execute only in the existing live-site validation path; pull-request source-only behaviour is unchanged.
+- This verifies HTTP/source availability only, not browser rendering, actual crop, contrast or accessibility. The image request uses HEAD and does not fetch/decode the full image body.
+- Code commit: `d3716d41b5b1d38822425cda85c4cb65f860b838`. Workflow execution of the new checks is pending; do not mark them passed until the run reports results.
+- Candidate E remains NOT APPROVED FOR PRODUCTION; no production Queenstown page/CSS/metadata changed.
+- Full record: docs/stage-100-queenstown-preview-live-smoke-checks.md.
+- Overall website readiness remains **67%**.
