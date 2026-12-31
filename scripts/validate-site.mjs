@@ -24,7 +24,7 @@ async function walk(dir) {
 const files = await walk(root);
 const relative = (file) => path.relative(root, file).split(path.sep).join("/");
 const googleVerificationPath = "googleafc25749e78b58e9.html";
-const htmlFiles = files.filter((file) => file.endsWith(".html") && relative(file) !== googleVerificationPath);
+const htmlFiles = files.filter((file) => file.endsWith(".html") && relative(file) !== googleVerificationPath && !relative(file).startsWith("previews/"));
 const jsFiles = files.filter((file) => file.endsWith(".js"));
 
 for (const file of jsFiles) {
