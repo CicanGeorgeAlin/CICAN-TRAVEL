@@ -256,3 +256,17 @@
 - **Evidence decision:** no production hero image has reached independently confirmed source-page + creator + subject status in this stage. No licence, attribution or visual approval is inferred from third-party reuse. No production CSS or image URLs changed.
 - **Next action:** obtain the actual original image bytes or a first-party Unsplash photo-page record for each exact CDN ID, then compare visible subject and composition against the destination guide. Where provenance cannot be recovered, replace only after a separately reviewed, documented candidate is approved.
 - Overall website readiness remains **67%**. Stage 70 closes no production image approval gate.
+
+
+## Stage 71 — First-party traceability attempt and exact-ID search results (31 December 2026)
+
+- Rechecked the nine production CDN IDs using exact-ID web searches and the previously recorded credit pages. No first-party Unsplash photo-page record or actual image-byte inspection was obtained in this stage. Search-index matches are treated as leads only.
+- **Dublin** `photo-1590089415225-401ed6f9db8e`: BackpackerAtlas continues to state that photographer attribution is unidentified and the original source page cannot be identified from the CDN URL. No creator verified.
+- **Sydney** `photo-1506973035872-a4ec16b8e8d9`: CPD Council describes the exact ID as an aerial view of Sydney Harbour; another code example labels the same ID with credit “Photo by Dan Freeman”. This is a photographer lead, not a first-party source-page record. It is not sufficient to publish a verified credit. The Sydney/Auckland conflicting subject descriptions from Stage 70 remain unresolved.
+- **Cape Town** `photo-1580060839134-75a5edca2e99`: FitzUniverse continues to map the ID to Tobias Reich / Unsplash page `1GgWbP74phY`, while another credit source calls the exact ID Cape Coast Castle, Ghana. Original source page and visible subject were not independently inspected. Keep **CONFLICTED — DO NOT PUBLISH ATTRIBUTION**.
+- **Rio de Janeiro** `photo-1483729558449-99ef09a8c325`: a search result labels the CDN ID as an image attachment on a Brazilian travel article, but names the article author, not the photographer. This does not establish image authorship or licence. The earlier register's unidentified-photographer evidence remains the stronger conclusion.
+- **New York City** `photo-1534430480872-3498386e7856`: exact-ID matches occur on unrelated websites, including a financial-services website and an image carousel code sample. These do not identify the photographer or prove that the image depicts New York.
+- **Tokyo** `photo-1542051841857-5f90071e7989`, **Mexico City** `photo-1518105779142-d975f22f1b0a`, **Queenstown** `photo-1507699622108-4be3abd695ad`, and **Marrakech** `photo-1539020140153-e479b8c22e70`: no first-party photo page, verified photographer, or dependable exact-ID source record was surfaced in this pass.
+- **Decision:** no new creator attribution or licence claim is verified. All nine production image records remain pending; Cape Town remains explicitly conflicted. No production image URL, CSS, or attribution changed.
+- **Next action:** pursue first-party source-page recovery through image metadata/Unsplash page lookup or replace untraceable images with independently reviewed and documented candidates. Do not equate an image CDN response with proof of authorship, destination accuracy, or permission.
+- Overall website readiness remains **67%**. Stage 71 is an evidence log update, not an image approval milestone.
