@@ -587,3 +587,14 @@
 - Preview: https://cicangeorgealin.github.io/CICAN-TRAVEL/previews/queenstown-candidate-e.html
 - Full record: `docs/stage-98-queenstown-candidate-e-preview.md`.
 - Overall website readiness remains **67%**.
+
+
+## Stage 99 — Candidate E preview deployment and source-level QA (31 December 2026)
+
+- GitHub Pages run `52977058477` succeeded for asset-register commit `7f8501384b8e75d2503455ce34461f9c297c9300`; build, artifact upload and deploy jobs all passed.
+- Re-fetched the Candidate E preview HTML and checked its title, Commons Special:FilePath image source, three semantic alt attributes, desktop/tablet/mobile panel rules and browser-side image load/error status logic.
+- These are source-level checks only. The available web inspection environment could not open the deployed preview or Commons file page; actual browser image loading, responsive visual crops, contrast and accessibility remain unverified.
+- Candidate E remains NOT APPROVED FOR PRODUCTION. Production Queenstown CSS, HTML and social metadata remain unchanged.
+- Preview: https://cicangeorgealin.github.io/CICAN-TRAVEL/previews/queenstown-candidate-e.html
+- Full record: docs/stage-99-queenstown-candidate-e-deployment-qa.md.
+- Overall website readiness remains **67%**.
