@@ -564,3 +564,14 @@
 - Neither candidate is production-approved. Actual pixel composition, desktop/tablet/mobile crop, contrast/accessibility and live delivery still require review. No production CSS or image URL changed.
 - Full findings: `docs/stage-96-queenstown-wide-hero-candidate-comparison.md`.
 - Overall website readiness remains **67%**.
+
+
+## Stage 97 — Queenstown hero responsive crop geometry and visual-review gate (31 December 2026)
+
+- Calculated representative crop geometry for Candidate E (9,074 × 5,104 px, near 16:9): it fits a 16:9 desktop frame with negligible crop; a centred 4:5 portrait crop preserving full source height retains about 4,083 px of width and removes about 2,495 px from each side.
+- Candidate F (4,742 × 1,545 px, about 3.07:1) is much less flexible for portrait display; a 4:5 crop preserving full height retains only about 1,236 px of width.
+- These are mathematical examples, not screenshots or measured production container crops.
+- The current inspection environment did not provide a reliable rendered view of Candidate E's full-resolution pixels or a real-browser preview. Composition, actual responsive crop, text contrast, image delivery and accessibility remain unverified.
+- Candidate E remains the lead test candidate; Candidate F is secondary. Neither is production-approved. No production CSS or metadata changed.
+- Full record: docs/stage-97-queenstown-hero-responsive-crop-review.md.
+- Overall website readiness remains **67%**.
