@@ -492,3 +492,14 @@
 - The preview source was committed and then re-fetched from GitHub for content verification. This verifies the HTML source only; it does not yet verify that GitHub Pages has deployed it, that the Wikimedia image loads in a user's browser, or that its crops/contrast are acceptable.
 - **Decision:** a practical browser-based test route now exists without changing production. Candidate D remains **NOT APPROVED FOR PRODUCTION** until the preview is opened after deployment and reviewed at actual device widths; the real guide still needs separate final QA.
 - Overall website readiness remains **67%**. The preview page is a test aid, not a closed production QA gate.
+
+
+## Stage 91 — Preview workflow failure and validator correction (31 December 2026)
+
+- Checked the preview commit's GitHub Actions status. Validation run 52971928953 completed with **failure**; the paired deployment run 52971926847 was cancelled. The preview page source is present in GitHub, but public Pages delivery and image loading are not verified. The available page viewer could not open the preview URL; this is not proof of visitor-side failure.
+- Inspected `scripts/validate-site.mjs`. Its production HTML inventory counted every HTML file and expected exactly 16 production pages. Adding the standalone preview under `previews/` caused it to be counted as a seventeenth production page.
+- Corrected the validator to exclude `previews/` HTML files from the production page inventory. Re-fetched the validator and verified the exclusion is present.
+- Fix commit: `62e79dbf4ee6c840fc552040b76b6748532fb365`. Added `docs/stage-91-preview-validator-correction.md` documenting the failure, cause, correction and remaining limitations.
+- The correction has not yet been confirmed by a completed successful Actions run. No claim of passing validation or deployment is made.
+- No production Queenstown CSS, metadata, image URL, credit or accessibility content changed. Candidate D remains **NOT APPROVED FOR PRODUCTION**.
+- Overall website readiness remains **67%**. The next check is the Actions result for the validator correction, followed by public preview delivery and real-browser crop review.
