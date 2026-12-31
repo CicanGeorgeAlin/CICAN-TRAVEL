@@ -503,3 +503,13 @@
 - The correction has not yet been confirmed by a completed successful Actions run. No claim of passing validation or deployment is made.
 - No production Queenstown CSS, metadata, image URL, credit or accessibility content changed. Candidate D remains **NOT APPROVED FOR PRODUCTION**.
 - Overall website readiness remains **67%**. The next check is the Actions result for the validator correction, followed by public preview delivery and real-browser crop review.
+
+
+## Stage 92 — Latest Pages deployment confirmation and public preview access check (31 December 2026)
+
+- Rechecked the GitHub Actions history. The Pages build-and-deployment run for commit `6780dd9a01bdef772f7a032460c9dbbfef64487a` completed with **success** (run 52972110440). That commit includes the isolated Queenstown preview, validator correction and Stage 91 documentation. The intervening Pages run for commit `47940b9f40d9584e3fe789142bb99dd715ba803d` was cancelled, but the later successful run supersedes it.
+- Re-fetched `previews/queenstown-candidate-d.html` from the main branch and confirmed its source still references the exact Candidate D Wikimedia upload and includes desktop/tablet/mobile panels.
+- Attempted to open the deployed preview URL through the available page viewer; it returned inaccessible. Also attempted a direct HTTP request from the working container, but the container had no DNS/network resolution. These are inspection-environment limitations, not evidence that the GitHub Pages URL or Wikimedia image is broken for visitors.
+- **Deployment evidence:** GitHub Pages build/deployment completed successfully for the latest commit containing the preview. **Runtime evidence:** still unavailable; no HTTP response, browser screenshot, image request status or actual crop review was obtained.
+- No production Queenstown CSS, metadata, image URL, credit or accessibility content changed. Candidate D remains **NOT APPROVED FOR PRODUCTION** until a browser/device review confirms actual image delivery, crop and text contrast.
+- Overall website readiness remains **67%**. The next step is a real-device opening of the preview URL and review of desktop/tablet/mobile panels; if the user can open it, collect the observed result before any production change.
