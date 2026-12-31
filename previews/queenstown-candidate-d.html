@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Queenstown Candidate D — responsive image preview | CICAN TRAVEL</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f3ed;color:#172018;font-family:Arial,sans-serif}
+header{background:#101510;color:#fff;padding:22px 6vw}
+header strong{letter-spacing:.08em} header span{color:#d8f36a}
+main{max-width:1180px;margin:auto;padding:36px 22px 70px}
+h1{font-size:clamp(28px,5vw,46px);letter-spacing:-.04em;margin:0 0 10px}
+.intro{max-width:760px;line-height:1.6;color:#536052}
+.notice{background:#fff3d8;border-left:4px solid #b77b18;padding:13px 16px;margin:22px 0;line-height:1.5}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
+figure{margin:0;background:#fff;border:1px solid #d8dacf;padding:12px}
+figcaption{font-size:13px;line-height:1.5;padding-top:10px;color:#465044}
+.preview{position:relative;overflow:hidden;color:#fff;background:#263a35}
+.preview:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,15,10,.88),rgba(8,15,10,.32))}
+.preview .copy{position:relative;padding:clamp(24px,4vw,48px);max-width:590px}
+.eyebrow{font-size:10px;font-weight:bold;letter-spacing:.19em;color:#d8f36a;margin:0 0 22px}
+h2{font-size:clamp(35px,5vw,62px);line-height:.98;letter-spacing:-.06em;margin:0}
+h2 em{font-style:normal;color:#d8f36a}
+.copy p:not(.eyebrow){font-size:14px;line-height:1.7;max-width:420px;color:#e0e6dc}
+.copy small{display:inline-block;margin-top:8px;border:1px solid #d8f36a;padding:9px 12px;font-size:11px}
+.desktop .preview{min-height:360px;background-image:url("https://upload.wikimedia.org/wikipedia/commons/d/d3/Queenstown_and_Lake_Wakatipu.JPG");background-size:cover;background-position:center 48%}
+.mobile-test .preview{min-height:510px;background-image:url("https://upload.wikimedia.org/wikipedia/commons/d/d3/Queenstown_and_Lake_Wakatipu.JPG");background-size:cover;background-position:38% center}
+.mobile-test .copy{padding:34px 22px}
+.tablet .preview{min-height:420px;background-image:url("https://upload.wikimedia.org/wikipedia/commons/d/d3/Queenstown_and_Lake_Wakatipu.JPG");background-size:cover;background-position:45% center}
+.tablet .copy{max-width:520px}
+.note{font-size:12px;color:#657064;line-height:1.6;margin-top:28px}
+@media(max-width:760px){.grid{grid-template-columns:1fr}.desktop .preview{min-height:340px}.mobile-test .preview{min-height:510px}.tablet .preview{min-height:390px}}
+</style>
+</head>
+<body>
+<header><strong>CICAN <span>TRAVEL</span></strong> · IMAGE QA PREVIEW</header>
+<main>
+<h1>Queenstown — Candidate D</h1>
+<p class="intro">A non-production preview of the Wikimedia Commons photograph “Queenstown and Lake Wakatipu.JPG”. Compare the crop and text placement in these illustrative hero layouts. The panels use the source image directly and do not alter the live Queenstown page.</p>
+<div class="notice"><strong>Preview limitation:</strong> this page is a crop/layout test, not a pixel-identical copy of the live guide. The desktop, tablet and mobile panels use test heights and focal positions. If the image does not load, the source URL is not being delivered to this browser; do not treat that as a live-site failure.</div>
+<div class="grid">
+<figure class="desktop"><div class="preview"><div class="copy"><p class="eyebrow">OCEANIA · NEW ZEALAND · SOUTH ISLAND GUIDE</p><h2>Queenstown<br><em>Discover more.</em></h2><p>An alpine lakeside town framed by the Southern Alps, known for outdoor adventures, scenic journeys, food and wine.</p><small>Explore the guide ↓</small></div></div><figcaption><strong>Desktop test</strong> — wide crop, centred at 48%. Check whether the town, lake and mountain layers remain visible behind the content.</figcaption></figure>
+<figure class="tablet"><div class="preview"><div class="copy"><p class="eyebrow">OCEANIA · NEW ZEALAND · SOUTH ISLAND GUIDE</p><h2>Queenstown<br><em>Discover more.</em></h2><p>An alpine lakeside town framed by the Southern Alps, known for outdoor adventures, scenic journeys, food and wine.</p><small>Explore the guide ↓</small></div></div><figcaption><strong>Tablet test</strong> — intermediate crop with a slightly left-biased focal position.</figcaption></figure>
+<figure class="mobile-test"><div class="preview"><div class="copy"><p class="eyebrow">OCEANIA · NEW ZEALAND · SOUTH ISLAND GUIDE</p><h2>Queenstown<br><em>Discover more.</em></h2><p>An alpine lakeside town framed by the Southern Alps, known for outdoor adventures, scenic journeys, food and wine.</p><small>Explore the guide ↓</small></div></div><figcaption><strong>Mobile test</strong> — narrow portrait crop at 38% horizontal position. Compare town retention against the central lake/peninsula.</figcaption></figure>
+</div>
+<p class="note">Source: Floreana (M. Falk), “Queenstown and Lake Wakatipu.JPG”, Wikimedia Commons. <a href="https://commons.wikimedia.org/wiki/File:Queenstown_and_Lake_Wakatipu.JPG" target="_blank" rel="noopener">View source and provenance ↗</a>. The author has dedicated the photograph to the public domain. This preview is not an approval to use the image in production.</p>
+</main>
+</body>
+</html>
