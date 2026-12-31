@@ -553,3 +553,14 @@
 - Reconfirmed Candidate D's Commons file record: Floreana (M. Falk), own photograph dated 9 March 2012, 4,000 × 3,000 px, public-domain dedication by the author, described as Queenstown and Lake Wakatipu from beside the Skyline Restaurant: https://commons.wikimedia.org/wiki/File:Queenstown_and_Lake_Wakatipu.JPG
 - Candidate D remains **NOT APPROVED FOR PRODUCTION** pending real-browser image delivery, responsive crop, contrast and accessibility review.
 - See `docs/stage-95-queenstown-hero-source-identity.md`. Overall website readiness remains **67%**.
+
+
+## Stage 96 — Queenstown wide-format hero candidate comparison (31 December 2026)
+
+- Screened two Commons source records for Queenstown hero suitability.
+- Candidate E, `Queenstown from top of the Gondola.jpg`, is 9,074 × 5,104 px (near 16:9), credited to Vishal Makwana and licensed CC BY 2.0. Attribution and change indication are required.
+- Candidate F, `Lake Wakatipu from Queenstown gondola.jpg`, is 4,742 × 1,545 px (about 3.07:1), credited to Avenue and licensed CC BY-SA 3.0 (with GFDL also offered). Commons notes it is a six-photo stitched and retouched panorama.
+- Candidate E is the first candidate for responsive testing due to its higher resolution and more flexible landscape ratio. Candidate F remains a secondary panorama.
+- Neither candidate is production-approved. Actual pixel composition, desktop/tablet/mobile crop, contrast/accessibility and live delivery still require review. No production CSS or image URL changed.
+- Full findings: `docs/stage-96-queenstown-wide-hero-candidate-comparison.md`.
+- Overall website readiness remains **67%**.
