@@ -543,3 +543,13 @@
 - Source-level selector and rule coverage was checked. Remote image HTTP availability, subject accuracy, image rights and responsive visual crops were not established by this inventory.
 - No production CSS was changed. Queenstown's current hero remains under review; Candidate D is not production-approved.
 - See `docs/stage-94-destination-hero-background-inventory.md`. Overall website readiness remains **67%**.
+
+
+## Stage 95 — Queenstown hero source identity verification (31 December 2026)
+
+- Rechecked the production `.queenstown-hero` CSS source ID: `photo-1507699622108-4be3abd695ad`.
+- Independent photo-credit evidence maps that exact Unsplash ID to an Auckland skyline/Sky Tower photograph, not Queenstown: https://www.cpdcouncil.com.au/credits
+- This supports classifying the current Queenstown hero as a destination-subject mismatch. No production CSS was changed in this stage.
+- Reconfirmed Candidate D's Commons file record: Floreana (M. Falk), own photograph dated 9 March 2012, 4,000 × 3,000 px, public-domain dedication by the author, described as Queenstown and Lake Wakatipu from beside the Skyline Restaurant: https://commons.wikimedia.org/wiki/File:Queenstown_and_Lake_Wakatipu.JPG
+- Candidate D remains **NOT APPROVED FOR PRODUCTION** pending real-browser image delivery, responsive crop, contrast and accessibility review.
+- See `docs/stage-95-queenstown-hero-source-identity.md`. Overall website readiness remains **67%**.
