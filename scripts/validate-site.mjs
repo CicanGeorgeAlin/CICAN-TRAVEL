@@ -201,7 +201,7 @@ if (process.env.LIVE_SITE_CHECK === "1") {
       url: "https://cicangeorgealin.github.io/CICAN-TRAVEL/previews/queenstown-candidate-e.html",
       validate: (body) => body.includes("Queenstown from top of the Gondola.jpg") &&
         body.includes("Special:FilePath/Queenstown_from_top_of_the_Gondola.jpg") &&
-        (body.match(/<img\\b/g) || []).length === 3,
+        (body.match(/<img\b/g) || []).length === 3,
     },
   ];
 
