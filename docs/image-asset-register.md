@@ -482,3 +482,13 @@
 - Added `docs/queenstown-css-cover-geometry.md` with the cover calculation, exact source/CSS facts, and a four-viewport QA matrix (1440×900, 768×1024, 390×844, 360×800).
 - **Decision:** this is source and stylesheet analysis, not a live page rendering. Candidate D remains preferred but **NOT APPROVED FOR PRODUCTION**. No production CSS, page metadata, image URL, credit or asset changed.
 - Overall website readiness remains **67%**. Browser/device QA and reliable local acquisition remain open.
+
+
+## Stage 90 — Isolated browser crop preview created (31 December 2026)
+
+- Created `previews/queenstown-candidate-d.html`, a standalone, non-production HTML preview using the exact Wikimedia original-upload URL. It contains desktop, tablet and mobile test panels, each with a documented test height/focal position and the actual Queenstown hero heading/description treatment.
+- The preview is isolated from the production Queenstown page and does not modify `assets/css/city-guides.css`, `destinations/queenstown/index.html`, social metadata or live content.
+- The preview includes a clear warning that its panel heights and focal positions are illustrative and are not pixel-identical to the live guide. It also provides a link to the original Commons provenance page.
+- The preview source was committed and then re-fetched from GitHub for content verification. This verifies the HTML source only; it does not yet verify that GitHub Pages has deployed it, that the Wikimedia image loads in a user's browser, or that its crops/contrast are acceptable.
+- **Decision:** a practical browser-based test route now exists without changing production. Candidate D remains **NOT APPROVED FOR PRODUCTION** until the preview is opened after deployment and reviewed at actual device widths; the real guide still needs separate final QA.
+- Overall website readiness remains **67%**. The preview page is a test aid, not a closed production QA gate.
