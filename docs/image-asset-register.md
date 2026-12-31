@@ -242,3 +242,17 @@
 - **Result:** 1 stronger source-page lead (Cape Town), 3 traceability leads requiring confirmation (Dublin, Sydney, Tokyo), and 5 unresolved IDs. All nine production images remain **PROVENANCE PENDING**; no visual or browser-crop gate is closed.
 - **Next action:** directly validate the Cape Town Unsplash source page, then continue exact-ID resolution for the remaining assets. Keep all unverified records explicitly pending.
 - Overall website readiness remains **67%**. Stage 69 is research documentation, not production image approval.
+
+
+## Stage 70 — Conflicting image-credit evidence and source-page verification limit (31 December 2026)
+
+- Rechecked the strongest Cape Town lead against the exact deployed ID `photo-1580060839134-75a5edca2e99`.
+- FitzUniverse's public credits page maps that ID to Unsplash photo page `1GgWbP74phY` and names Tobias Reich. However, the same page's description says Table Mountain, stadium and University of Cape Town aerial view, while another public image-credit register maps the exact same CDN ID to **Cape Coast Castle, Ghana**. This is a material subject conflict. The original Unsplash photo page could not be opened through the available inspection route, so the creator, image subject and source-page mapping cannot yet be independently confirmed. Do not treat Tobias Reich as verified attribution for the CICAN Cape Town hero.
+- The Cape Town image credit conflict is recorded as **CONFLICTED — DO NOT PUBLISH ATTRIBUTION YET**. The production image remains unchanged.
+- Rechecked Sydney ID `photo-1506973035872-a4ec16b8e8d9`: CPD Council labels it Sydney Harbour, while another CPD Council credit list and additional pages label the same ID as Auckland. This confirms conflicting third-party destination labels, not the photographer or exact source page. Keep Sydney provenance pending.
+- Rechecked Rio ID `photo-1483729558449-99ef09a8c325`: BackpackerAtlas explicitly records the photographer as unidentified and the original source page as not identifiable from the image URL. A code example and other pages reuse the image ID, but do not establish original authorship. Keep Rio provenance pending.
+- Rechecked Tokyo ID `photo-1542051841857-5f90071e7989`: several unrelated travel pages embed the same CDN ID, but no authoritative original source-page/photographer record was established. Keep Tokyo provenance pending.
+- The searches for New York City, Mexico City, Queenstown and Marrakech did not produce a dependable original creator/source-page match. Keep all four pending.
+- **Evidence decision:** no production hero image has reached independently confirmed source-page + creator + subject status in this stage. No licence, attribution or visual approval is inferred from third-party reuse. No production CSS or image URLs changed.
+- **Next action:** obtain the actual original image bytes or a first-party Unsplash photo-page record for each exact CDN ID, then compare visible subject and composition against the destination guide. Where provenance cannot be recovered, replace only after a separately reviewed, documented candidate is approved.
+- Overall website readiness remains **67%**. Stage 70 closes no production image approval gate.
