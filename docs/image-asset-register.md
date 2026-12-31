@@ -461,3 +461,14 @@
 - No local source asset, responsive screenshot, browser delivery test or WCAG contrast result was available in this stage. Accordingly, no acceptance checkbox is represented as completed and the candidate remains **NOT APPROVED FOR PRODUCTION**.
 - **Stage decision:** production change is now specified and gated; visual/accessibility evidence remains the blocker. No CSS, HTML metadata, visible credit or image asset was changed.
 - Overall website readiness remains **67%**. Documentation of a gate does not close the underlying image QA work or imply production readiness.
+
+
+## Stage 88 — Candidate D crop geometry study and acquisition retry (31 December 2026)
+
+- Reopened the exact original Wikimedia upload and Commons file page. The image pixels were visible again in the inspection viewer. The Commons record specifies a 4,000 × 3,000 JPEG (4:3), 4.95 MB, photographed by Floreana (M. Falk) on 9 March 2012, and released into the public domain by its author.
+- The Commons page also displays source checksum metadata (SHA-1 `9949d91eaf66fbc6355fbbf18c1fa1a81c53c9f3`). This is recorded as source-page metadata only; no local file was downloaded and no project checksum was calculated.
+- Retried direct local acquisition through the available container download route. It failed again. No local original, derivative, optimised asset or browser crop preview exists.
+- Added `docs/queenstown-candidate-d-crop-study.md` with crop geometry derived from the verified source dimensions: desktop 16:9 retains 4,000 × 2,250 pixels; mobile 4:5 retains 2,400 × 3,000 pixels. The study identifies a left-biased mobile test window (x=480–2,880) as a hypothesis to compare against a centred crop, not a final focal setting.
+- The geometry analysis supports a plausible desktop composition and a potentially better left-biased mobile test. It does not substitute for an actual CSS render, page screenshot or accessibility measurement.
+- **Decision:** Candidate D remains preferred but **NOT APPROVED FOR PRODUCTION**. Existing Queenstown CSS and OG/Twitter metadata remain untouched. No local image, crop or derivative has been committed.
+- Overall website readiness remains **67%**. The acquisition and responsive visual QA gates remain open.
