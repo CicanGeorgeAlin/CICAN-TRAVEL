@@ -532,3 +532,14 @@
 - GitHub Pages build and deployment succeeded: run 52974345250 for asset-register commit `23b739dd3262a5ea828ac590907cd615d8610004`; build, artifact upload and deploy jobs all passed.
 - The validation workflow includes live HTTP checks for the custom-domain homepage, sitemap, Google verification file and robots.txt. Those passed. It does not test the Queenstown preview image request or visual crop.
 - Candidate D remains **NOT APPROVED FOR PRODUCTION** pending real-browser image-load, crop and accessibility review. No production hero asset changed.
+
+
+## Stage 94 — Destination hero background coverage inventory (31 December 2026)
+
+- Compared the hero class on all 12 destination guide HTML pages with their loaded production CSS.
+- Confirmed all 12 pages have a matching hero class and background treatment.
+- Nine destinations use photo URLs (Dublin plus Tokyo, New York City, Mexico City, Sydney, Queenstown, Rio de Janeiro, Cape Town and Marrakech).
+- Bangkok, Paris and Rome use deliberate CSS gradients; no photo is currently configured for those three.
+- Source-level selector and rule coverage was checked. Remote image HTTP availability, subject accuracy, image rights and responsive visual crops were not established by this inventory.
+- No production CSS was changed. Queenstown's current hero remains under review; Candidate D is not production-approved.
+- See `docs/stage-94-destination-hero-background-inventory.md`. Overall website readiness remains **67%**.
