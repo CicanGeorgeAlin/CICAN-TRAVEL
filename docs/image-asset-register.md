@@ -451,3 +451,13 @@
 - **Stage decision:** Candidate D is the **preferred source candidate, not production-approved**. The direct upload itself is reachable and the image content is verified; the website integration, live delivery, desktop/mobile crop, text contrast and attribution presentation remain untested. No CSS, image URL, OG/Twitter metadata, alt text or attribution changed.
 - **Next action:** Stage 87 should switch to a verifiable implementation-level task that does not require pretending to have browser screenshots: inspect the Queenstown guide's existing semantic structure and image metadata, define a precise production change checklist, and keep the hero untouched until a genuine browser/device preview or local source asset is available.
 - Overall website readiness remains **67%**. Stage 86 strengthens source availability evidence but does not close the production visual/accessibility gate.
+
+
+## Stage 87 — Queenstown hero production acceptance checklist (31 December 2026)
+
+- Added `docs/queenstown-hero-production-checklist.md` as a controlled pre-production gate for Candidate D. It records the exact Commons source identity and provenance requirements, original/derivative acquisition checks, responsive crop evidence, contrast/accessibility checks, coordinated CSS and social-metadata updates, deployment verification, and rollback criteria.
+- The checklist explicitly prevents a source-image preview from being treated as production browser evidence. It requires actual desktop and mobile page screenshots, local derivative verification, measured contrast, and a successful deployment of the exact change before approval.
+- Reconfirmed the current implementation targets: `.queenstown-hero` in `assets/css/city-guides.css` and `og:image`/`twitter:image` in `destinations/queenstown/index.html`. The current Unsplash URL remains in place. Candidate D has not been introduced into production.
+- No local source asset, responsive screenshot, browser delivery test or WCAG contrast result was available in this stage. Accordingly, no acceptance checkbox is represented as completed and the candidate remains **NOT APPROVED FOR PRODUCTION**.
+- **Stage decision:** production change is now specified and gated; visual/accessibility evidence remains the blocker. No CSS, HTML metadata, visible credit or image asset was changed.
+- Overall website readiness remains **67%**. Documentation of a gate does not close the underlying image QA work or imply production readiness.
