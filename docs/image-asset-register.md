@@ -620,3 +620,14 @@
 - Corrected workflow execution is pending; browser rendering, visual crop and accessibility remain unverified. Candidate E remains NOT APPROVED FOR PRODUCTION.
 - Full record: docs/stage-101-queenstown-validation-root-cause-fix.md.
 - Overall website readiness remains **67%**.
+
+
+## Stage 102 — Candidate E preview attribution and accessible load status (31 December 2026)
+
+- Confirmed Stage 101 Pages deployment succeeded (run `52982479600`) and its live validation passed the Candidate E preview/image endpoint checks.
+- Commons source record confirms Vishal Makwana, 24 December 2019, 9,074 × 5,104 px and CC BY 2.0; original Flickr source is recorded on the Commons page.
+- Updated all three preview image status indicators with `role="status"` and `aria-live="polite"`; added a direct CC BY 2.0 licence link and clarified no intentional image edits / no production approval.
+- Preview update commit: `f8a7b1624bb394e2d403bb5ad5a1740fd65906a0`.
+- This is source-level accessibility and attribution work only. New Pages deployment, browser screenshots, actual responsive crop, contrast and screen-reader testing remain outstanding. Candidate E remains NOT APPROVED FOR PRODUCTION.
+- Full record: docs/stage-102-queenstown-preview-attribution-accessibility.md.
+- Overall website readiness remains **67%**.
