@@ -14,8 +14,10 @@
 ## Verification
 
 - Re-fetched the preview from the repository after commit and confirmed the semantic image source, load/error handlers, and distinct crop positions are present.
-- The previous Stage 92 Pages deployment completed successfully: run 52972957638, commit `6ade7c96d19557e2439340d735a67bc5f8e29d6f`.
-- Validation and Pages workflows for this Stage 93 commit were queued at the time of this record. Their completion must be checked separately.
+- Stage 93 source validation completed successfully: [run 52974314842](https://github.com/CicanGeorgeAlin/CICAN-TRAVEL/actions/runs/52974314842), commit `98c7630b877f07549014224a1c227e77f2096630`.
+- Stage 93 GitHub Pages build and deployment completed successfully: [run 52974345250](https://github.com/CicanGeorgeAlin/CICAN-TRAVEL/actions/runs/52974345250), commit `23b739dd3262a5ea828ac590907cd615d8610004` (the asset-register documentation update).
+- The validation workflow includes live HTTP checks for the custom-domain homepage, sitemap, Google verification file and robots.txt. Its successful result confirms those checks passed; it does not verify the Queenstown preview image request or visual crop.
+- The Pages deployment's build, artifact upload and deploy jobs all completed successfully.
 - No browser screenshot, image-load result, or actual mobile/desktop crop has yet been independently observed. The preview still requires a real browser review.
 - No production Queenstown CSS, metadata, or hero asset was changed. Candidate D remains **NOT APPROVED FOR PRODUCTION**.
 
@@ -25,4 +27,4 @@ Overall website readiness remains **67%**. This preview improvement makes manual
 
 ## Next milestone
 
-Confirm the Stage 93 validation and Pages deployment results, then inspect the preview in a real browser and record image-load and crop outcomes before considering any production asset change.
+Inspect the deployed preview in a real browser and record image-load and crop outcomes before considering any production asset change.
