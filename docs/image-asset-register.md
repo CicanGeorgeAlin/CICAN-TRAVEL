@@ -631,3 +631,14 @@
 - This is source-level accessibility and attribution work only. New Pages deployment, browser screenshots, actual responsive crop, contrast and screen-reader testing remain outstanding. Candidate E remains NOT APPROVED FOR PRODUCTION.
 - Full record: docs/stage-102-queenstown-preview-attribution-accessibility.md.
 - Overall website readiness remains **67%**.
+
+
+## Stage 103 — Wikimedia rate-limit handling (31 December 2026)
+
+- Stage 102 Pages deployment succeeded (run `53037400797`). Its Site validation run `53037383790` failed only because Wikimedia Commons returned HTTP 429 to the image HEAD request; the preview HTML, core live endpoints and all 16 sitemap pages passed.
+- The same image endpoint returned HTTP 200 and image/jpeg in prior successful run `52982453367`, so the 429 is treated as transient external rate limiting, not proof of an unavailable image.
+- Updated `scripts/validate-site.mjs`: image/* success remains PASS; HTTP 429 is now a non-fatal WARN/inconclusive; other failures remain failures.
+- Validator commit: `1847474d2469da8e7bc250400043765a56516944`.
+- Updated workflow execution is pending. This change does not claim the image is loaded in a browser. Visual crop, contrast and accessibility remain unverified; Candidate E remains NOT APPROVED FOR PRODUCTION.
+- Full record: docs/stage-103-wikimedia-rate-limit-handling.md.
+- Overall website readiness remains **67%**.
