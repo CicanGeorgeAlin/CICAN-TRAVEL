@@ -513,3 +513,14 @@
 - **Deployment evidence:** GitHub Pages build/deployment completed successfully for the latest commit containing the preview. **Runtime evidence:** still unavailable; no HTTP response, browser screenshot, image request status or actual crop review was obtained.
 - No production Queenstown CSS, metadata, image URL, credit or accessibility content changed. Candidate D remains **NOT APPROVED FOR PRODUCTION** until a browser/device review confirms actual image delivery, crop and text contrast.
 - Overall website readiness remains **67%**. The next step is a real-device opening of the preview URL and review of desktop/tablet/mobile panels; if the user can open it, collect the observed result before any production change.
+
+
+## Stage 93 — Queenstown preview image loading and crop visibility (31 December 2026)
+
+- Reworked the non-production Candidate D preview to use semantic image elements with descriptive alt text, rather than CSS background images.
+- Added visible browser-side load/error status indicators and distinct desktop (48%), tablet (45%) and mobile (38%) focal positions.
+- Re-fetched the preview from GitHub and verified the image source, load/error handlers and crop-position rules.
+- Stage 92 Pages deployment completed successfully: run 52972957638, commit `6ade7c96d19557e2439340d735a67bc5f8e29d6f`.
+- Stage 93 validation and Pages workflows were queued at the time of the record; completion not yet confirmed.
+- No browser image-load result, screenshot or actual responsive crop has been independently inspected. Candidate D remains **NOT APPROVED FOR PRODUCTION**; production CSS and metadata are unchanged.
+- Overall website readiness remains **67%**. See `docs/stage-93-queenstown-preview-image-status.md`.
