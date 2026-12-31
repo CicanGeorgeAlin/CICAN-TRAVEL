@@ -283,3 +283,14 @@
 - **Decision:** Sydney image passes subject-only pixel inspection. Its rights/source and responsive presentation gates remain open. Cape Town and Rio remain pixel-inspection pending. The other six destination images have not been newly inspected in this stage. No production CSS, image URL, alt text, attribution or image selection changed.
 - **Next action:** continue pixel-level checks of the remaining six images where the inspection route permits; separately retrieve first-party creator/licence records and test live desktop/mobile crops before approving any image.
 - Overall website readiness remains **67%**. Stage 72 provides one subject-verification result but does not close the overall image approval gate.
+
+
+## Stage 73 — Additional production hero pixel-access test (31 December 2026)
+
+- Attempted to open the exact production CDN image URLs for Tokyo `photo-1542051841857-5f90071e7989`, New York City `photo-1534430480872-3498386e7856` and Mexico City `photo-1518105779142-d975f22f1b0a` at 1,200 px wide through the available image/web inspection route.
+- All three returned inaccessible-image errors from the inspection route. This is a tooling/access limitation only; it does not demonstrate that the production site or the CDN images are broken for ordinary visitors.
+- No actual pixels, image dimensions, focal points, desktop/mobile crops or text contrast could be inspected for these three images. No visual or licensing approval is granted.
+- The previous Stage 72 Sydney pixel inspection remains the only newly confirmed production-image subject result in this audit sequence. Sydney's photographer and first-party licence record remain unverified.
+- **Decision:** Tokyo, New York City and Mexico City remain **PIXEL REVIEW PENDING**; no production CSS or image URL changed. The inability to inspect these URLs is recorded rather than replaced with guesses based on search snippets or filenames.
+- **Next action:** test alternative first-party image-page routes for the remaining IDs; if direct CDN inspection remains blocked, request a browser screenshot or image upload for genuine visual review rather than claiming the image has been checked.
+- Overall website readiness remains **67%**. Stage 73 closes no additional production image approval gate.
