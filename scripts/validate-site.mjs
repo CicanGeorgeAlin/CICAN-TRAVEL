@@ -196,6 +196,13 @@ if (process.env.LIVE_SITE_CHECK === "1") {
         body.includes("Allow: /") &&
         body.includes("Sitemap: " + siteBase + "sitemap.xml"),
     },
+    {
+      label: "Live Queenstown Candidate E preview",
+      url: "https://cicangeorgealin.github.io/CICAN-TRAVEL/previews/queenstown-candidate-e.html",
+      validate: (body) => body.includes("Queenstown from top of the Gondola.jpg") &&
+        body.includes("Special:FilePath/Queenstown_from_top_of_the_Gondola.jpg") &&
+        (body.match(/<img\\b/g) || []).length === 3,
+    },
   ];
 
   for (const check of liveChecks) {
@@ -224,6 +231,24 @@ if (process.env.LIVE_SITE_CHECK === "1") {
     report(check.label, passed, detail);
   }
 
+  // Check the external image endpoint used by the non-production Queenstown preview.
+  let imagePassed = false;
+  let imageDetail = "no successful response";
+  const candidateImageUrl = "https://commons.wikimedia.org/wiki/Special:FilePath/Queenstown_from_top_of_the_Gondola.jpg";
+  try {
+    const response = await fetch(candidateImageUrl, {
+      method: "HEAD",
+      redirect: "follow",
+      cache: "no-store",
+      signal: AbortSignal.timeout(20000),
+    });
+    const contentType = response.headers.get("content-type") || "";
+    imageDetail = "HTTP " + response.status + " at " + response.url + "; content-type " + contentType;
+    imagePassed = response.ok && contentType.toLowerCase().startsWith("image/");
+  } catch (error) {
+    imageDetail = error.name + ": " + error.message;
+  }
+  report("Queenstown Candidate E image endpoint", imagePassed, imageDetail);
   // Check every URL advertised in the sitemap, not just the sitemap file itself.
   const pageResults = await Promise.all(sitemapUrls.map(async (url) => {
     let detail = "no successful response";
