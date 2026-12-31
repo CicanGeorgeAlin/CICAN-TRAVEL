@@ -609,3 +609,14 @@
 - Candidate E remains NOT APPROVED FOR PRODUCTION; no production Queenstown page/CSS/metadata changed.
 - Full record: docs/stage-100-queenstown-preview-live-smoke-checks.md.
 - Overall website readiness remains **67%**.
+
+
+## Stage 101 — Candidate E validation root-cause fix (31 December 2026)
+
+- Inspected failed validation run `52978972966`: all source checks, core live-site checks, image endpoint check (HTTP 200 image/jpeg), and all 16 sitemap-page checks passed. Only the preview content assertion failed.
+- Root cause: image-count regex was over-escaped (`/<img\\\\b/g` in the JavaScript source text) and therefore failed to count `<img>` tags correctly.
+- Corrected the expression to a real word-boundary regex, standardised all preview image panels on Commons Special:FilePath, and corrected the visible Candidate E photographer credit to Vishal Makwana.
+- Preview commit: `5c468998412ebd358c7bf529a8195b0f3c67d1e2`; validator commit: `951b575b06de2b8380abfea69eeaa823c4a77676`.
+- Corrected workflow execution is pending; browser rendering, visual crop and accessibility remain unverified. Candidate E remains NOT APPROVED FOR PRODUCTION.
+- Full record: docs/stage-101-queenstown-validation-root-cause-fix.md.
+- Overall website readiness remains **67%**.
