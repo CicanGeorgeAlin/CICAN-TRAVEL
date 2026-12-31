@@ -472,3 +472,13 @@
 - The geometry analysis supports a plausible desktop composition and a potentially better left-biased mobile test. It does not substitute for an actual CSS render, page screenshot or accessibility measurement.
 - **Decision:** Candidate D remains preferred but **NOT APPROVED FOR PRODUCTION**. Existing Queenstown CSS and OG/Twitter metadata remain untouched. No local image, crop or derivative has been committed.
 - Overall website readiness remains **67%**. The acquisition and responsive visual QA gates remain open.
+
+
+## Stage 89 — Actual CSS cover geometry and responsive risk assessment (31 December 2026)
+
+- Reopened the Commons file page and original upload. The image viewer again displayed the actual pixels; the page identifies the 4,000 × 3,000 JPEG and the author's public-domain dedication. A direct download into the working container failed again, so no local asset or derivative was produced.
+- Re-fetched `assets/css/destinations.css`, `assets/css/city-guides.css`, `assets/css/styles.css` and the Queenstown production checklist. Confirmed the destination hero is content-height-driven with desktop padding `105px 10vw 90px`, mobile padding `80px 7vw 65px`, and no fixed aspect ratio. The Queenstown rule remains `center 48%/cover`; no separate mobile focal position exists.
+- Identified a key limitation in the earlier Stage 88 illustration: 16:9 and 4:5 crop windows are not the actual CSS `cover` crop. Because hero height depends on text wrapping and viewport, the visible source bounds vary. A tall mobile hero may crop more horizontally than the 4:5 illustration suggests.
+- Added `docs/queenstown-css-cover-geometry.md` with the cover calculation, exact source/CSS facts, and a four-viewport QA matrix (1440×900, 768×1024, 390×844, 360×800).
+- **Decision:** this is source and stylesheet analysis, not a live page rendering. Candidate D remains preferred but **NOT APPROVED FOR PRODUCTION**. No production CSS, page metadata, image URL, credit or asset changed.
+- Overall website readiness remains **67%**. Browser/device QA and reliable local acquisition remain open.
