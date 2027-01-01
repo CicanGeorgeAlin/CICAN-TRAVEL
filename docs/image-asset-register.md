@@ -753,3 +753,13 @@
 - No broken photographic hero was detected. Next visual opportunity: source and compare candidate photos for Bangkok, Paris and Rome before deciding whether to replace their designed gradients. No production images changed in this stage.
 - Evidence: [11 destination browser screenshots](https://github.com/CicanGeorgeAlin/CICAN-TRAVEL/actions/runs/53201639635/artifacts/18426641167). Full report: `docs/stage-114-destination-hero-inventory-audit.md`.
 - Overall website readiness remains **68%**.
+
+
+## Stage 115 — Bangkok photographic hero candidate research and browser test (1 January 2027)
+
+- Candidate: `Wat Arun 2023.jpg`, photographer Radek Kucharski, captured 25 November 2023, original 6,711×3,775 px, CC BY 2.0. Commons source page confirms author, date, dimensions, Flickr source and licence: https://commons.wikimedia.org/wiki/File:Wat_Arun_2023.jpg.
+- Browser workflow `53202063052` passed. Candidate decoded at desktop/tablet/mobile (1440×900, 768×1024, 390×844); hero dimensions 1440×620, 768×544, 390×557; heading stayed within bounds.
+- Human review of captured screenshots: illuminated Wat Arun and riverfront are recognisable, composition suits the current dark hero treatment, and mobile crop remains legible/recognisable.
+- Decision: candidate passes technical and initial visual screening; production approval remains pending visible attribution/licence integration. Candidate applied only in test browser. Bangkok production gradient, CSS and social metadata unchanged.
+- Evidence: [Bangkok responsive candidate screenshots](https://github.com/CicanGeorgeAlin/CICAN-TRAVEL/actions/runs/53202063052/artifacts/18426092819). Full report: `docs/stage-115-bangkok-hero-candidate.md`.
+- Overall website readiness remains **68%**.
