@@ -24,6 +24,20 @@ try {
     }
 
     await page.locator(".preview img").first().waitFor({ state: "attached" });
+    // Pages deployment can run concurrently with this workflow. Wait for the
+    // updated contrast-layer CSS before capturing evidence, rather than saving
+    // a screenshot of the previous deployment.
+    let contrastLayerReady = false;
+    for (let attempt = 0; attempt < 12; attempt++) {
+      contrastLayerReady = await page.locator(".preview").first().evaluate((panel) => {
+        const overlay = getComputedStyle(panel, "::before");
+        const copy = getComputedStyle(panel.querySelector(".copy"));
+        return overlay.zIndex === "1" && copy.zIndex === "2";
+      });
+      if (contrastLayerReady) break;
+      await page.waitForTimeout(5000);
+      await page.reload({ waitUntil: "networkidle", timeout: 60000 });
+    }
     await page.waitForTimeout(1500);
     const evidence = await page.locator(".preview").evaluateAll((panels) =>
       panels.map((panel) => {
@@ -46,10 +60,10 @@ try {
         };
       })
     );
-    const ok = evidence.length === 3 && evidence.every((item) =>
+    const ok = contrastLayerReady && evidence.length === 3 && evidence.every((item) =>
       item.loaded && item.copyWithinPanel && item.panelWidth > 0 && item.panelHeight > 0
     );
-    console.log((ok ? "PASS " : "FAIL ") + viewport.name + " " + JSON.stringify(evidence));
+    console.log((ok ? "PASS " : "FAIL ") + viewport.name + " contrastLayerReady=" + contrastLayerReady + " " + JSON.stringify(evidence));
     if (!ok) failed = true;
     await page.screenshot({ path: "browser-evidence/queenstown-" + viewport.name + ".png", fullPage: true });
     await page.close();
