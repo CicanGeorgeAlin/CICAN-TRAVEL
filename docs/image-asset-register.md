@@ -682,3 +682,13 @@
 - Stage record: `docs/stage-107-queenstown-preview-regression-assertions.md`.
 - These source checks do not replace browser visual QA. Candidate E remains NOT APPROVED FOR PRODUCTION; production Queenstown page/CSS/social metadata unchanged.
 - Overall website readiness remains **67%**.
+
+
+## Stage 108 — Queenstown preview validator regex correction (1 January 2027)
+
+- Diagnosed Stage 107 Site validation failure: the live preview returned HTTP 200 but the image-tag assertion failed because its regular expression was over-escaped.
+- Corrected the image-tag word-boundary expression. Validator commit: `89dd37b00ca30262278c01d695c0dea4c07f50fd`.
+- Validation run `53121497712` and Pages deployment run `53121496198` were still in progress when recorded; no pass is claimed yet.
+- Browser visual QA remains outstanding. Candidate E remains NOT APPROVED FOR PRODUCTION; production Queenstown page/CSS/social metadata unchanged.
+- Full record: `docs/stage-108-queenstown-validator-regex-correction.md`.
+- Overall website readiness remains **67%**.
