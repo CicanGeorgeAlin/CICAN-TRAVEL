@@ -10,7 +10,7 @@ try{
   const response=await page.goto(url,{waitUntil:"networkidle",timeout:60000});
   if(!response?.ok()){console.log("FAIL "+v.name+" HTTP "+(response?.status()??"no response"));failed=true;await page.close();continue;}
   let deployed=false;
-  for(let attempt=0;attempt<12;attempt++){
+  for(let attempt=0;attempt<30;attempt++){
    deployed=await page.locator(".hero-image-credit").count()>0 && await page.locator(".bangkok-hero").evaluate(el=>getComputedStyle(el).backgroundImage.includes("Wat_Arun_2023"));
    if(deployed)break;
    await page.waitForTimeout(5000);await page.reload({waitUntil:"networkidle",timeout:60000});
