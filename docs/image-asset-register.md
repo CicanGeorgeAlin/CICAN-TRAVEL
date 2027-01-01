@@ -652,3 +652,13 @@
 - Updated workflow execution pending. Browser screenshots, visual crop, contrast and keyboard/screen-reader checks remain outstanding. Candidate E remains NOT APPROVED FOR PRODUCTION.
 - Full record: docs/stage-104-queenstown-preview-accessibility-assertions.md.
 - Overall website readiness remains **67%**.
+
+
+## Stage 105 — Candidate E preview structural accessibility and provenance audit (1 January 2027)
+
+- Re-fetched preview HTML and passed eight source-level checks: three images, descriptive alt text on all three, three ARIA live status elements, eager loading, load/error handlers, photographer attribution, CC BY 2.0 link and Commons source link.
+- Pages deployment run `53104307573` succeeded. Strengthened Site validation run `53104292290` passed the preview assertion; Wikimedia returned HTTP 429 in that run and was correctly marked warning/inconclusive. Previous Stage 103 run `53045941598` recorded HTTP 200 and image/jpeg.
+- Attempted page inspection of the deployed preview but the tool could not access it. No actual browser screenshot, image decoding, responsive crop, pixel contrast or assistive-technology test is claimed.
+- Candidate E remains NOT APPROVED FOR PRODUCTION; production Queenstown page/CSS/social metadata unchanged.
+- Full record: docs/stage-105-queenstown-preview-structural-audit.md.
+- Overall website readiness remains **67%**.
