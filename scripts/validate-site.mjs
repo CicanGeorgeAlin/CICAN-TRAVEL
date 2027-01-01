@@ -201,9 +201,16 @@ if (process.env.LIVE_SITE_CHECK === "1") {
       url: "https://cicangeorgealin.github.io/CICAN-TRAVEL/previews/queenstown-candidate-e.html",
       validate: (body) => body.includes("Queenstown from top of the Gondola.jpg") &&
         body.includes("Special:FilePath/Queenstown_from_top_of_the_Gondola.jpg") &&
-        (body.match(/<img\b/g) || []).length === 3 &&
+        body.includes('<meta name="viewport" content="width=device-width,initial-scale=1">') &&
+        (body.match(/<img\\b/g) || []).length === 3 &&
         (body.match(/alt="Queenstown and Lake Wakatipu/g) || []).length === 3 &&
         (body.match(/role="status" aria-live="polite"/g) || []).length === 3 &&
+        body.includes('<figure class="desktop">') &&
+        body.includes('<figure class="tablet">') &&
+        body.includes('<figure class="mobile-test">') &&
+        body.includes("img.addEventListener('load',update)") &&
+        body.includes("img.addEventListener('error',update)") &&
+        body.includes("img.naturalWidth>0") &&
         body.includes("Attribution: Vishal Makwana") &&
         body.includes("https://creativecommons.org/licenses/by/2.0/"),
     },
