@@ -202,7 +202,7 @@ if (process.env.LIVE_SITE_CHECK === "1") {
       validate: (body) => body.includes("Queenstown from top of the Gondola.jpg") &&
         body.includes("Special:FilePath/Queenstown_from_top_of_the_Gondola.jpg") &&
         body.includes('<meta name="viewport" content="width=device-width,initial-scale=1">') &&
-        (body.match(/<img\\b/g) || []).length === 3 &&
+        (body.match(/<img\b/g) || []).length === 3 &&
         (body.match(/alt="Queenstown and Lake Wakatipu/g) || []).length === 3 &&
         (body.match(/role="status" aria-live="polite"/g) || []).length === 3 &&
         body.includes('<figure class="desktop">') &&
