@@ -9,6 +9,12 @@ try{
   const page=await browser.newPage({viewport:{width:v.width,height:v.height}});
   const response=await page.goto(url,{waitUntil:"networkidle",timeout:60000});
   if(!response?.ok()){console.log("FAIL "+v.name+" HTTP "+(response?.status()??"no response"));failed=true;await page.close();continue;}
+  let deployed=false;
+  for(let attempt=0;attempt<12;attempt++){
+   deployed=await page.locator(".hero-image-credit").count()>0 && await page.locator(".bangkok-hero").evaluate(el=>getComputedStyle(el).backgroundImage.includes("Wat_Arun_2023"));
+   if(deployed)break;
+   await page.waitForTimeout(5000);await page.reload({waitUntil:"networkidle",timeout:60000});
+  }
   const result=await page.evaluate(async()=>{
    const hero=document.querySelector(".bangkok-hero");
    const background=getComputedStyle(hero).backgroundImage;
@@ -20,8 +26,8 @@ try{
    const rect=hero.getBoundingClientRect(),h=hero.querySelector("h1"),hr=h.getBoundingClientRect();
    return {loaded:image.complete&&image.naturalWidth>0,naturalWidth:image.naturalWidth,naturalHeight:image.naturalHeight,heroWidth:Math.round(rect.width),heroHeight:Math.round(rect.height),backgroundPosition:getComputedStyle(hero).backgroundPosition,headingWithinHero:hr.left>=rect.left-1&&hr.right<=rect.right+1&&hr.top>=rect.top-1&&hr.bottom<=rect.bottom+1,headingFontSize:getComputedStyle(h).fontSize,sourceUrl,creditVisible:!!credit&&credit.getBoundingClientRect().height>0,creditLinks:links};
   });
-  const ok=result.loaded&&result.headingWithinHero&&result.heroWidth>0&&result.heroHeight>0&&result.creditVisible&&result.creditLinks.length===2&&result.creditLinks.every(x=>x.visible);
-  console.log((ok?"PASS ":"FAIL ")+v.name+" "+JSON.stringify(result));if(!ok)failed=true;
+  const ok=deployed&&result.loaded&&result.headingWithinHero&&result.heroWidth>0&&result.heroHeight>0&&result.creditVisible&&result.creditLinks.length===2&&result.creditLinks.every(x=>x.visible);
+  console.log((ok?"PASS ":"FAIL ")+v.name+" deployed="+deployed+" "+JSON.stringify(result));if(!ok)failed=true;
   await page.screenshot({path:"browser-evidence/bangkok-production-"+v.name+".png",fullPage:true});await page.close();
  }
 }finally{await browser.close()} if(failed)process.exit(1);
