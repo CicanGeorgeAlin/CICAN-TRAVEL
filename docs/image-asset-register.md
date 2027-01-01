@@ -773,3 +773,12 @@
 - Browser checks at 1440×900, 768×1024 and 390×844 confirmed successful image decoding, visible attribution and both links, and heading within hero bounds. Evidence: [Bangkok production screenshots](https://github.com/CicanGeorgeAlin/CICAN-TRAVEL/actions/runs/53202775615/artifacts/18426044942).
 - **Bangkok hero approved and deployed.** Overall website readiness: **69%**.
 - Full report: `docs/stage-116-bangkok-hero-production-replacement.md`.
+
+
+## Stage 117 — Paris hero candidate research and responsive browser test (1 January 2027)
+
+- Candidate: `Eiffel Tower at evening.jpg`, photographer Javier Vieras, captured 4 March 2013, original 4,889×3,238 px, CC BY 2.0. Commons source confirms photographer, date, original Flickr source and licence: https://commons.wikimedia.org/wiki/File:Eiffel_Tower_at_evening.jpg.
+- Browser workflow `53203023390` passed; site validation `53203018353` passed; Pages workflow `53203021430` passed. Candidate decoded at desktop/tablet/mobile (1440×900, 768×1024, 390×844); hero dimensions 1440×620, 768×544, 390×557; heading stayed within bounds.
+- Evidence: [Paris candidate screenshots](https://github.com/CicanGeorgeAlin/CICAN-TRAVEL/actions/runs/53203023390/artifacts/18427335451).
+- Candidate passes technical responsive loading/layout checks. Production approval pending human screenshot review of Eiffel Tower prominence and mobile crop, followed by visible photographer/source/CC BY 2.0 attribution integration. Paris production gradient and metadata unchanged.
+- Full report: `docs/stage-117-paris-hero-candidate.md`. Overall website readiness remains **69%**.
