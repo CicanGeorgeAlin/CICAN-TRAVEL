@@ -24,18 +24,20 @@ try {
     }
 
     await page.locator(".queenstown-hero").waitFor({ state: "visible" });
-    // Apply Candidate E only inside this browser session. No production files
-    // or live CSS are changed by this visual comparison.
-    const candidateUrl = "https://commons.wikimedia.org/wiki/Special:FilePath/Queenstown_from_top_of_the_Gondola.jpg";
-    const evidence = await page.evaluate(async (src) => {
+    // Inspect the actual deployed production hero and its visible attribution.
+    const evidence = await page.evaluate(async () => {
       const hero = document.querySelector(".queenstown-hero");
+      const background = getComputedStyle(hero).backgroundImage;
+      const match = background.match(/url\(["']?(.*?)["']?\)/);
+      const sourceUrl = match?.[1] ?? "";
       const image = new Image();
-      image.src = src;
+      image.src = sourceUrl;
       try { await image.decode(); } catch {}
-      hero.style.backgroundImage = 'linear-gradient(90deg,rgba(8,15,10,.88),rgba(8,15,10,.32)),url("' + src + '")';
-      hero.style.backgroundPosition = "center 48%";
-      hero.style.backgroundSize = "cover";
       await new Promise((resolve) => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+      const credit = document.querySelector(".hero-image-credit");
+      const creditLinks = credit ? Array.from(credit.querySelectorAll("a")).map((a) => ({
+        text: a.textContent.trim(), href: a.href, visible: a.getBoundingClientRect().width > 0
+      })) : [];
       const rect = hero.getBoundingClientRect();
       const heading = hero.querySelector("h1");
       const copyRect = heading.getBoundingClientRect();
@@ -48,16 +50,20 @@ try {
         heroHeight: Math.round(rect.height),
         heroBackgroundPosition: style.backgroundPosition,
         heroBackgroundSize: style.backgroundSize,
+        sourceUrl,
+        creditVisible: !!credit && getComputedStyle(credit).display !== "none" && credit.getBoundingClientRect().height > 0,
+        creditLinks,
         headingWithinHero: copyRect.left >= rect.left - 1 && copyRect.right <= rect.right + 1 &&
           copyRect.top >= rect.top - 1 && copyRect.bottom <= rect.bottom + 1,
         headingFontSize: getComputedStyle(heading).fontSize,
         headingColor: getComputedStyle(heading).color,
       };
-    }, candidateUrl);
-    const ok = evidence.imageLoaded && evidence.headingWithinHero && evidence.heroWidth > 0 && evidence.heroHeight > 0;
-    console.log((ok ? "PASS " : "FAIL ") + viewport.name + " productionLayoutCandidateE " + JSON.stringify(evidence));
+    });
+    const ok = evidence.imageLoaded && evidence.headingWithinHero && evidence.heroWidth > 0 && evidence.heroHeight > 0 &&
+      evidence.creditVisible && evidence.creditLinks.length === 2 && evidence.creditLinks.every((link) => link.visible);
+    console.log((ok ? "PASS " : "FAIL ") + viewport.name + " productionHeroAndAttribution " + JSON.stringify(evidence));
     if (!ok) failed = true;
-    await page.screenshot({ path: "browser-evidence/queenstown-production-layout-" + viewport.name + ".png", fullPage: true });
+    await page.screenshot({ path: "browser-evidence/queenstown-production-attribution-" + viewport.name + ".png", fullPage: true });
     await page.close();
   }
 } finally {
