@@ -733,3 +733,13 @@
 - Decision: **visual fit PASS; production approval PENDING**. Visible attribution and CC BY 2.0 licence/source links for Vishal Makwana must be integrated and tested before replacing production CSS. No production hero or social metadata changed.
 - Evidence: [Stage 112 browser screenshots](https://github.com/CicanGeorgeAlin/CICAN-TRAVEL/actions/runs/53199129795/artifacts/18424849461). Full report: `docs/stage-112-queenstown-production-layout-candidate-e.md`.
 - Overall website readiness remains **67%**.
+
+
+## Stage 113 — Queenstown production hero replacement and attribution (1 January 2027)
+
+- Replaced the mismatched Auckland skyline hero with Vishal Makwana's “Queenstown from top of the Gondola.jpg” (9,074 × 5,104 px), under CC BY 2.0.
+- Added visible photographer/source attribution below the hero with links to the Commons file page and CC BY 2.0 licence. Updated Open Graph and Twitter large-image metadata to the same image source.
+- Browser workflow `53199548119`, site validation `53199548090` and Pages deployment `53199546499` all succeeded.
+- At desktop/tablet/mobile, image decoded successfully; attribution and both links were visible; heading stayed within hero bounds. Screenshot artifact: [Stage 113 browser evidence](https://github.com/CicanGeorgeAlin/CICAN-TRAVEL/actions/runs/53199548119/artifacts/18425409129).
+- **Candidate E approved and deployed as the Queenstown production hero.** Broader contrast/accessibility QA remains open. Overall website readiness: **68%**.
+- Full report: `docs/stage-113-queenstown-hero-replacement-attribution.md`.
