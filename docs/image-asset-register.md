@@ -711,3 +711,14 @@
 - Site validation run `53198243820` and Pages deployment run `53198245884` succeeded.
 - This confirms browser image decoding and panel geometry, not final landmark composition, WCAG contrast or assistive-technology compliance. Candidate E remains **NOT APPROVED FOR PRODUCTION** pending human screenshot review. Production Queenstown files unchanged.
 - Full record: `docs/stage-110-queenstown-browser-evidence.md`. Overall website readiness remains **67%**.
+
+
+## Stage 111 — Queenstown screenshot review and preview contrast correction (1 January 2027)
+
+- Inspected the actual Stage 110 desktop/tablet/mobile PNG screenshots. The initial preview had weak text legibility against bright sky/lake areas despite successful browser geometry checks.
+- Added explicit overlay/copy stacking (`z-index: 1/2`) in the isolated preview. Revised screenshots show stronger text contrast while retaining Queenstown town, lake, peninsula and mountain context at all three test viewports.
+- Updated browser automation to wait for the deployed contrast CSS before capture, preventing stale screenshots during concurrent Pages deployment.
+- Browser workflow run `53198760067` passed with `contrastLayerReady=true` at all viewports and all nine images decoded at 9,074 × 5,104 px. Site validation `53198760052` and Pages deployment `53198758361` succeeded.
+- New evidence artifact: [Queenstown responsive screenshots](https://github.com/CicanGeorgeAlin/CICAN-TRAVEL/actions/runs/53198760067/artifacts/18424089907).
+- Candidate E remains **PENDING FINAL PRODUCTION-CROP REVIEW** because this preview does not reproduce the production guide's exact CSS/content dimensions. No production Queenstown files changed. Overall website readiness remains **67%**.
+- Full record: `docs/stage-111-queenstown-visual-review-contrast-correction.md`.
