@@ -743,3 +743,13 @@
 - At desktop/tablet/mobile, image decoded successfully; attribution and both links were visible; heading stayed within hero bounds. Screenshot artifact: [Stage 113 browser evidence](https://github.com/CicanGeorgeAlin/CICAN-TRAVEL/actions/runs/53199548119/artifacts/18425409129).
 - **Candidate E approved and deployed as the Queenstown production hero.** Broader contrast/accessibility QA remains open. Overall website readiness: **68%**.
 - Full report: `docs/stage-113-queenstown-hero-replacement-attribution.md`.
+
+
+## Stage 114 — Destination hero inventory and browser-loading audit (1 January 2027)
+
+- Playwright audited 11 live destination pages at 1440×900; Queenstown was separately verified in Stage 113. Audit run `53201639635` passed; site validation `53201639602` passed; Pages deployment `53201637604` was in progress at recording time.
+- Eight photographic heroes (Tokyo, New York City, Mexico City, Dublin, Sydney, Rio de Janeiro, Cape Town and Marrakech) decoded successfully in Chromium.
+- Bangkok, Paris and Rome use intentional gradient/solid hero backgrounds, with no photographic asset. Audit script now explicitly labels these as `gradient-or-solid` instead of silently treating an empty image list as a photo pass.
+- No broken photographic hero was detected. Next visual opportunity: source and compare candidate photos for Bangkok, Paris and Rome before deciding whether to replace their designed gradients. No production images changed in this stage.
+- Evidence: [11 destination browser screenshots](https://github.com/CicanGeorgeAlin/CICAN-TRAVEL/actions/runs/53201639635/artifacts/18426641167). Full report: `docs/stage-114-destination-hero-inventory-audit.md`.
+- Overall website readiness remains **68%**.
