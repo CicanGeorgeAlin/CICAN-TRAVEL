@@ -763,3 +763,13 @@
 - Decision: candidate passes technical and initial visual screening; production approval remains pending visible attribution/licence integration. Candidate applied only in test browser. Bangkok production gradient, CSS and social metadata unchanged.
 - Evidence: [Bangkok responsive candidate screenshots](https://github.com/CicanGeorgeAlin/CICAN-TRAVEL/actions/runs/53202063052/artifacts/18426092819). Full report: `docs/stage-115-bangkok-hero-candidate.md`.
 - Overall website readiness remains **68%**.
+
+
+## Stage 116 — Bangkok production hero replacement and attribution (1 January 2027)
+
+- Replaced Bangkok's gradient hero with Radek Kucharski's `Wat Arun 2023.jpg` (6,711×3,775 px), CC BY 2.0.
+- Added visible photographer/source attribution and linked the Wikimedia Commons file page and CC BY 2.0 licence. Updated Open Graph and Twitter large-image metadata to the same photo.
+- Browser workflow `53202775615`, site validation `53202775656` and Pages deployment `53202774938` all succeeded.
+- Browser checks at 1440×900, 768×1024 and 390×844 confirmed successful image decoding, visible attribution and both links, and heading within hero bounds. Evidence: [Bangkok production screenshots](https://github.com/CicanGeorgeAlin/CICAN-TRAVEL/actions/runs/53202775615/artifacts/18426044942).
+- **Bangkok hero approved and deployed.** Overall website readiness: **69%**.
+- Full report: `docs/stage-116-bangkok-hero-production-replacement.md`.
