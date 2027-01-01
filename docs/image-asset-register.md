@@ -782,3 +782,14 @@
 - Evidence: [Paris candidate screenshots](https://github.com/CicanGeorgeAlin/CICAN-TRAVEL/actions/runs/53203023390/artifacts/18427335451).
 - Candidate passes technical responsive loading/layout checks. Production approval pending human screenshot review of Eiffel Tower prominence and mobile crop, followed by visible photographer/source/CC BY 2.0 attribution integration. Paris production gradient and metadata unchanged.
 - Full report: `docs/stage-117-paris-hero-candidate.md`. Overall website readiness remains **69%**.
+
+
+## Stage 118 — Paris production hero replacement and attribution (1 January 2027)
+
+- Human screenshot review confirmed the Eiffel Tower remains prominent and recognisable in desktop and mobile crops.
+- Replaced Paris gradient hero with Javier Vieras' `Eiffel Tower at evening.jpg` (4,889×3,238 px), CC BY 2.0.
+- Added visible photographer/source attribution and linked Commons source and CC BY 2.0 licence. Updated Open Graph and Twitter large-image metadata.
+- Browser workflow `53205116055`, site validation `53205116037` and Pages deployment `53205114715` all succeeded.
+- Browser checks at 1440×900, 768×1024 and 390×844 confirmed image decoding, visible attribution and both links, and heading within hero bounds. Evidence: [Paris production screenshots](https://github.com/CicanGeorgeAlin/CICAN-TRAVEL/actions/runs/53205116055/artifacts/18426848467).
+- **Paris hero approved and deployed.** Overall website readiness: **70%**.
+- Full report: `docs/stage-118-paris-hero-production-replacement.md`.
