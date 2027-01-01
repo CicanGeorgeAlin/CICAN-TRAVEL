@@ -642,3 +642,13 @@
 - Updated workflow execution is pending. This change does not claim the image is loaded in a browser. Visual crop, contrast and accessibility remain unverified; Candidate E remains NOT APPROVED FOR PRODUCTION.
 - Full record: docs/stage-103-wikimedia-rate-limit-handling.md.
 - Overall website readiness remains **67%**.
+
+
+## Stage 104 — Successful image endpoint verification and stronger preview assertions (1 January 2027)
+
+- Stage 103 Pages deployment run `53045957204` succeeded; Site validation run `53045941598` succeeded. Logs confirm preview HTTP 200, image endpoint HTTP 200 `image/jpeg`, all 16 sitemap pages valid and all source checks passed.
+- Strengthened the live preview assertion to require three image elements, three descriptive alt attributes, three accessible live status indicators, Vishal Makwana attribution and the CC BY 2.0 licence link.
+- Validator commit: `1feb956fd71c3f9106b5843140dae5038ebdf567`.
+- Updated workflow execution pending. Browser screenshots, visual crop, contrast and keyboard/screen-reader checks remain outstanding. Candidate E remains NOT APPROVED FOR PRODUCTION.
+- Full record: docs/stage-104-queenstown-preview-accessibility-assertions.md.
+- Overall website readiness remains **67%**.
