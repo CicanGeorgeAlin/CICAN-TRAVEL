@@ -722,3 +722,14 @@
 - New evidence artifact: [Queenstown responsive screenshots](https://github.com/CicanGeorgeAlin/CICAN-TRAVEL/actions/runs/53198760067/artifacts/18424089907).
 - Candidate E remains **PENDING FINAL PRODUCTION-CROP REVIEW** because this preview does not reproduce the production guide's exact CSS/content dimensions. No production Queenstown files changed. Overall website readiness remains **67%**.
 - Full record: `docs/stage-111-queenstown-visual-review-contrast-correction.md`.
+
+
+## Stage 112 — Candidate E tested in actual Queenstown guide layout (1 January 2027)
+
+- Playwright opened the live Queenstown destination page and overrode the hero background with Candidate E in-browser only. No production source files were changed.
+- Browser workflow `53199129795` passed; site validation `53199129573` and Pages deployment `53199127331` passed.
+- Candidate E decoded at 9,074 × 5,104 px at desktop, tablet and mobile. Actual hero dimensions: 1440×611, 768×535 and 390×548. Heading stayed within hero bounds.
+- Visual review of the captured screenshots: Queenstown town, Lake Wakatipu, peninsula and mountain context remain recognisable; desktop and mobile composition are suitable for further approval review. Candidate E is a better destination match than the current Auckland skyline image.
+- Decision: **visual fit PASS; production approval PENDING**. Visible attribution and CC BY 2.0 licence/source links for Vishal Makwana must be integrated and tested before replacing production CSS. No production hero or social metadata changed.
+- Evidence: [Stage 112 browser screenshots](https://github.com/CicanGeorgeAlin/CICAN-TRAVEL/actions/runs/53199129795/artifacts/18424849461). Full report: `docs/stage-112-queenstown-production-layout-candidate-e.md`.
+- Overall website readiness remains **67%**.
