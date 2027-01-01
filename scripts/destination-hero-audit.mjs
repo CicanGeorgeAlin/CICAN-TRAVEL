@@ -2,7 +2,7 @@ import { chromium } from "playwright";
 import { mkdir } from "node:fs/promises";
 
 const destinations = [
-  ["Tokyo","tokyo"],["New York City","new-york-city"],["Mexico City","mexico-city"],
+  ["Tokyo","tokyo"],["New York City","new-york-city"],["Mexico City","mexico-city"],["Dublin","dublin"],
   ["Sydney","sydney"],["Rio de Janeiro","rio-de-janeiro"],["Cape Town","cape-town"],
   ["Marrakech","marrakech"],["Bangkok","bangkok"],["Paris","paris"],["Rome","rome"]
 ];
@@ -28,9 +28,9 @@ try {
         try { await image.decode(); } catch {}
         return {src,loaded:image.complete && image.naturalWidth>0,width:image.naturalWidth,height:image.naturalHeight};
       }));
-      return { title: document.title, heroClass: hero.className, heroWidth:Math.round(hero.getBoundingClientRect().width),heroHeight:Math.round(hero.getBoundingClientRect().height),images };
+      return { title: document.title, heroClass: hero.className, heroWidth:Math.round(hero.getBoundingClientRect().width),heroHeight:Math.round(hero.getBoundingClientRect().height),heroType: images.length ? "photographic" : "gradient-or-solid",images };
     });
-    const ok = !result.error && result.images.every(x=>x.loaded);
+    const ok = !result.error && result.heroWidth > 0 && result.heroHeight > 0 && result.images.every(x=>x.loaded);
     console.log((ok?"PASS ":"FAIL ")+name+" "+JSON.stringify(result));
     if (!ok) failed = true;
     await page.screenshot({path:"browser-evidence/destination-"+slug+".png",fullPage:false});
