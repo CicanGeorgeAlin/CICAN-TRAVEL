@@ -672,3 +672,13 @@
 - No screenshot, visual crop, pixel contrast or assistive-technology result is claimed. Candidate E remains NOT APPROVED FOR PRODUCTION; production files unchanged.
 - Full record: docs/stage-106-queenstown-visual-qa-evidence-gate.md.
 - Overall website readiness remains **67%**.
+
+
+## Stage 107 — Responsive preview and image-status regression assertions (1 January 2027)
+
+- Strengthened the live Candidate E preview assertion to require the responsive viewport declaration, desktop/tablet/mobile panels, image load/error listeners and non-zero natural-width success condition.
+- Existing checks for three images, descriptive alt text, three polite status indicators, Vishal Makwana attribution and CC BY 2.0 remain in place.
+- Validator commit: `fc1329e1701fe16fd79a48299f13599769e36ac1`.
+- Stage record: `docs/stage-107-queenstown-preview-regression-assertions.md`.
+- These source checks do not replace browser visual QA. Candidate E remains NOT APPROVED FOR PRODUCTION; production Queenstown page/CSS/social metadata unchanged.
+- Overall website readiness remains **67%**.
