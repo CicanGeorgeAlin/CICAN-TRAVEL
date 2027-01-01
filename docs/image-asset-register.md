@@ -662,3 +662,13 @@
 - Candidate E remains NOT APPROVED FOR PRODUCTION; production Queenstown page/CSS/social metadata unchanged.
 - Full record: docs/stage-105-queenstown-preview-structural-audit.md.
 - Overall website readiness remains **67%**.
+
+
+## Stage 106 — Deployed preview access and visual QA evidence gate (1 January 2027)
+
+- Confirmed Stage 105 asset-register commit `9d44b1a48b31d7a96f785452c00d2c757cdd563a` deployed successfully via Pages run `53105143463`.
+- Attempted to open the live Candidate E preview through the page-inspection service; it returned an inaccessible-page error without page content or a rendered image. This is a tooling limitation, not evidence that the site is broken or working.
+- Formalised real-browser evidence requirements for 1440×900 desktop, 768×1024 tablet and 390×844 mobile: image status/natural width, landmark retention, focal crop, text contrast (WCAG 2.2 AA), overlap, visible source credit/licence, keyboard navigation and screen-reader status announcements.
+- No screenshot, visual crop, pixel contrast or assistive-technology result is claimed. Candidate E remains NOT APPROVED FOR PRODUCTION; production files unchanged.
+- Full record: docs/stage-106-queenstown-visual-qa-evidence-gate.md.
+- Overall website readiness remains **67%**.
