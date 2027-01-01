@@ -18,7 +18,7 @@ try{
   const result=await page.evaluate(async()=>{
    const hero=document.querySelector(".bangkok-hero");
    const background=getComputedStyle(hero).backgroundImage;
-   const match=background.match(/url\\(["']?(.*?)["']?\\)/);
+   const match=background.match(/url\(["']?(.*?)["']?\)/);
    const sourceUrl=match?.[1]??"";
    const image=new Image();image.src=sourceUrl;try{await image.decode()}catch{}
    const credit=document.querySelector(".hero-image-credit");
